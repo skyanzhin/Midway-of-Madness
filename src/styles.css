@@ -945,3 +945,32 @@ input, select, textarea { color: var(--text-primary); background: var(--inset); 
 .editor-gameplay-row { display: grid; grid-template-columns: auto 70px minmax(0, 1fr); gap: 8px; align-items: start; margin-top: 10px; }
 .editor-gameplay-row textarea { width: 100%; padding: 10px; font-size: 14px; line-height: 1.55; resize: vertical; }
 @media (max-width: 760px) { .editor-gameplay-row { grid-template-columns: auto 1fr; } .editor-gameplay-row textarea { grid-column: 1 / -1; } }
+
+@media (max-width: 900px) {
+  .build-layout { grid-template-columns: minmax(0, 1fr); }
+  .build-content, .build-nav { min-width: 0; }
+}
+
+@media (max-width: 640px) {
+  .build-layout { width: 100%; min-width: 0; gap: 0; }
+  .build-nav { display: block; width: 100%; margin-bottom: 16px; padding: 0; border: 0; background: transparent; }
+  .build-nav > span, .build-nav-link { display: none; }
+  .build-nav .button { width: 100%; margin: 0; font-size: 13px; }
+  .build-content { width: 100%; }
+  .build-content > *, .build-section-title > div, .starting-souvenir > span,
+  .skill-step > span:nth-last-child(2), .item-description,
+  .next-souvenir-card > span:not(.entity-icon), .cog-build-row > span:last-child { min-width: 0; }
+  .build-overview h1, .build-section-title h2, .build-section-title p,
+  .starting-souvenir, .skill-step, .item-description, .next-souvenir-card,
+  .cog-build-row { overflow-wrap: break-word; }
+  .augment-main { min-width: 0; flex: 1 1 150px; }
+  .augment-values { min-width: 0; flex-wrap: wrap; }
+  .compact-augment { min-width: 0; flex-wrap: wrap; }
+  .compact-augment > span { min-width: 0; }
+  .compact-augment > b { max-width: 100%; }
+  .item-priority { grid-template-columns: 45px minmax(0, 1fr); }
+  .item-tier { grid-column: 1 / -1; grid-row: 1; width: auto; min-width: 0; justify-self: start; }
+  .item-priority .entity-icon { grid-column: 1; grid-row: 2; }
+  .item-description { grid-column: 2; grid-row: 2; }
+  .game-text-line { overflow-wrap: break-word; }
+}
