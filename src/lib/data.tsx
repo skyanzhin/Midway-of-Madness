@@ -34,14 +34,18 @@ export function DataProvider({ children }: { children: ReactNode }) {
         const response = await fetch(`${import.meta.env.BASE_URL}data/game.json`);
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const original = await response.json();
-        if (!validateGameData(original)) throw new Error('Некорректная схема game.json');
+        if (!validateGameData(original) || !Array.isArray(original.synergies) || !Array.isArray(original.exploits)) throw new Error('Некорректная схема game.json');
         if (cancelled) return;
         const stored = localStorage.getItem(STORAGE_KEY);
         if (stored) {
           try {
             const custom = JSON.parse(stored);
             if (validateGameData(custom)) {
-              setData(custom);
+              setData({
+                ...custom,
+                synergies: original.synergies,
+                exploits: original.exploits,
+              });
               setHasLocalChanges(true);
               return;
             }
@@ -79,7 +83,11 @@ export function DataProvider({ children }: { children: ReactNode }) {
     },
     importData(value) {
       if (!validateGameData(value)) throw new Error('Файл не соответствует схеме данных версии 3.');
-      persist(value);
+      persist({
+        ...value,
+        synergies: Array.isArray(value.synergies) ? value.synergies : data?.synergies || [],
+        exploits: Array.isArray(value.exploits) ? value.exploits : data?.exploits || [],
+      });
     },
     resetData() {
       localStorage.removeItem(STORAGE_KEY);

@@ -21,7 +21,7 @@ export function BuildView({ hero, build }: { hero: Hero; build: ResolvedBuild })
 
   const openAbility = (ability: Ability) => setModal({
     name: ability.name,
-    eyebrow: isInnate(ability) ? 'Врождённая · доступна с 1 уровня, очки не тратятся' : ability.changed ? 'Изменено в режиме' : 'Способность героя',
+    eyebrow: isInnate(ability) ? 'Врожденная · доступна с 1 уровня, очки не тратятся' : ability.changed ? 'Изменено в режиме' : 'Способность героя',
     icon: ability.icon,
     description: ability.description,
     content: <div className="modal-details">
@@ -73,7 +73,7 @@ export function BuildView({ hero, build }: { hero: Hero; build: ResolvedBuild })
     <div className="build-layout">
       <aside className="build-nav">
         <span>Содержание билда</span>
-        <button type="button" className="build-nav-link" onClick={() => scrollToSection('build-start')}>Сувенир</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-skills')}>Способности</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-augments')}>Примочки</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-next')}>Следующие сувениры</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-items')}>Предметы</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-guide')}>Порядок действий</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-cogs')}>Шестерёнки</button>
+        <button type="button" className="build-nav-link" onClick={() => scrollToSection('build-start')}>Сувенир</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-skills')}>Способности</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-augments')}>Примочки</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-next')}>Следующие сувениры</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-items')}>Предметы</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-guide')}>Порядок действий</button><button type="button" className="build-nav-link" onClick={() => scrollToSection('build-cogs')}>Шестеренки</button>
         <button className="button button--secondary button--full" onClick={copyBuild}>{copied ? <Check /> : <Copy />} {copied ? 'Билд скопирован' : 'Скопировать билд'}</button>
         {copyError && <small className="error-text">Не удалось получить доступ к буферу обмена.</small>}
       </aside>
@@ -149,13 +149,13 @@ export function BuildView({ hero, build }: { hero: Hero; build: ResolvedBuild })
         </section>}
 
         <section id="build-cogs" className="build-section">
-          <SectionTitle number="07" title="Улучшения за шестерёнки" note="Узлы ветки открываются последовательно" />
-          <div className="cog-build-list">{build.cogUpgrades.map((upgrade) => <div className="cog-build-row" key={upgrade.points}><EntityIcon size="medium" /><span className="cog-points"><b>{upgrade.points}</b><small>очков</small></span><span><GameText text={upgrade.recommendation} /><small>{upgrade.gears} шестерёнок суммарно</small></span></div>)}</div>
+          <SectionTitle number="07" title="Улучшения за шестеренки" note="Узлы ветки открываются последовательно" />
+          <div className="cog-build-list">{build.cogUpgrades.map((upgrade) => <div className="cog-build-row" key={upgrade.points}><EntityIcon size="medium" /><span className="cog-points"><b>{upgrade.points}</b><small>очков</small></span><span><GameText text={upgrade.recommendation} /><small>{upgrade.gears} шестеренок суммарно</small></span></div>)}</div>
         </section>
 
         <section className="build-section compendium-section">
           <SectionTitle number="08" title="Все способности и таланты" note="Данные именно версии «Балагана безумия»" />
-          <details className="compendium-details"><summary>Показать {hero.abilities.length} способностей <ChevronRight /></summary><div className="ability-catalog">{hero.abilities.map((ability) => <button key={ability.id} onClick={() => openAbility(ability)}><EntityIcon src={ability.icon} /><span><b>{ability.name}</b><small>{isInnate(ability) ? 'Врождённая · с 1 уровня' : ability.changed ? 'Изменено в режиме' : 'Как в обычной Dota 2'}</small></span><ChevronRight /></button>)}</div></details>
+          <details className="compendium-details"><summary>Показать {hero.abilities.length} способностей <ChevronRight /></summary><div className="ability-catalog">{hero.abilities.map((ability) => <button key={ability.id} onClick={() => openAbility(ability)}><EntityIcon src={ability.icon} /><span><b>{ability.name}</b><small>{isInnate(ability) ? 'Врожденная · с 1 уровня' : ability.changed ? 'Изменено в режиме' : 'Как в обычной Dota 2'}</small></span><ChevronRight /></button>)}</div></details>
           <details className="compendium-details"><summary>Дерево талантов <ChevronRight /></summary><div className="talent-tree">{[...hero.talents].reverse().map((talent) => <div className="talent-row" key={talent.level}><TalentSide text={talent.left} hero={hero} onAbility={openAbility} /><b>{talent.level}</b><TalentSide text={talent.right} hero={hero} onAbility={openAbility} /></div>)}</div></details>
           <a className="source-link" href={hero.sourceUrl} target="_blank" rel="noreferrer">Официальная страница события <ExternalLink /></a>
         </section>

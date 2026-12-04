@@ -64,7 +64,7 @@ export function buildToText(hero: Hero, build: ResolvedBuild, data: GameData) {
     'Предметы:',
     ...build.itemPriority.map((priority) => `- ${data.items.find((item) => item.id === priority.itemId)?.name || priority.itemId} [${priority.tier}]: ${priority.reason}`),
     '',
-    'Улучшения за шестерёнки:',
+    'Улучшения за шестеренки:',
     ...build.cogUpgrades.map((upgrade) => `- ${upgrade.points} очков: ${upgrade.recommendation}`),
   ];
   return lines.filter(Boolean).join('\n');

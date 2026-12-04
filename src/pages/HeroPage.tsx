@@ -30,7 +30,7 @@ export function HeroPage() {
         <div className="hero-header-art"><EntityIcon src={hero.icon} alt={hero.name} size="hero" /></div>
         <div className="hero-header-content">
           <Link to="/" className="back-link"><ArrowLeft /> Все герои</Link>
-          <div className="eyebrow">{hero.primaryAttribute} · {hero.unlockedByDefault ? 'Доступен сразу' : '100 шестерёнок'}</div>
+          <div className="eyebrow">{hero.primaryAttribute} · {hero.unlockedByDefault ? 'Доступен сразу' : '100 шестеренок'}</div>
           <h1>{hero.name}</h1>
           <div className="hero-roles">{heroRoles(hero).map((role) => <span key={role}>{role}</span>)}</div>
           <Link to={`/hero/${hero.id}/compare`} className="compare-link">Сравнение рекомендуемых вариантов →</Link>
@@ -40,7 +40,7 @@ export function HeroPage() {
       </section>
 
       {!hero.available ? (
-        <div className="page locked-page"><LockKeyhole /><h2>Герой ещё не открыт в режиме</h2><p>Valve откроет этого героя с главой «Ритуал призыва». Каталог способностей и сувениров уже доступен, но рабочий билд пока не публикуется.</p><details className="compendium-details"><summary>Способности героя <ChevronRight /></summary><div className="ability-catalog">{hero.abilities.map((ability) => <div key={ability.id}><EntityIcon src={ability.icon} /><span><b>{ability.name}</b><GameText text={ability.description || ability.modeText} /></span></div>)}</div></details></div>
+        <div className="page locked-page"><LockKeyhole /><h2>Герой еще не открыт в режиме</h2><p>Valve откроет этого героя с главой «Ритуал призыва». Каталог способностей и сувениров уже доступен, но рабочий билд пока не публикуется.</p><details className="compendium-details"><summary>Способности героя <ChevronRight /></summary><div className="ability-catalog">{hero.abilities.map((ability) => <div key={ability.id}><EntityIcon src={ability.icon} /><span><b>{ability.name}</b><GameText text={ability.description || ability.modeText} /></span></div>)}</div></details></div>
       ) : (
         <>
           <section className="souvenir-picker page">

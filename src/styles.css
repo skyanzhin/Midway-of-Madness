@@ -974,3 +974,73 @@ input, select, textarea { color: var(--text-primary); background: var(--inset); 
   .item-description { grid-column: 2; grid-row: 2; }
   .game-text-line { overflow-wrap: break-word; }
 }
+
+.strategy-page .page-intro { max-width: 900px; padding-bottom: 28px; }
+.strategy-page .page-intro h1 { font-size: clamp(34px, 5vw, 54px); }
+.strategy-page .page-intro > p { max-width: 760px; font-size: 15px; }
+.strategy-filters { margin-bottom: 24px; }
+.strategy-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.strategy-card, .exploit-card { min-width: 0; padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.strategy-card-heading { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.strategy-card-heading h2, .exploit-card > h2 { margin: 0; font-family: var(--display); font-size: 24px; font-weight: 400; line-height: 1.35; }
+.team-size-badge { min-height: 34px; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; padding: 6px 11px; border: 1px solid var(--border-strong); border-radius: 6px; color: var(--gold); background: var(--burgundy); font-size: 14px; font-weight: 700; line-height: 1; white-space: nowrap; }
+.strategy-entities { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.strategy-entity { min-width: 0; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; padding: 4px 11px 4px 5px; border: 1px solid var(--line); border-radius: 10px; color: var(--text-primary); background: var(--inset); font-size: 12px; font-weight: 600; }
+a.strategy-entity:hover { color: var(--gold); border-color: var(--gold); }
+.strategy-entity > span:last-child { min-width: 0; overflow-wrap: break-word; }
+.strategy-entity--souvenir { color: var(--text-secondary); }
+.strategy-explanation { margin-top: 18px; }
+.strategy-explanation h3, .strategy-implementation h3 { margin: 0 0 9px; color: var(--gold); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.strategy-explanation .game-text, .exploit-summary { color: var(--text-secondary); font-size: 14px; line-height: 1.7; }
+.strategy-implementation { margin-top: 22px; }
+.strategy-steps { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.strategy-steps li { min-width: 0; display: flex; align-items: flex-start; gap: 11px; padding: 11px; border-radius: 10px; background: var(--inset); }
+.strategy-steps li > span:first-child { width: 26px; height: 26px; display: grid; place-items: center; flex: 0 0 26px; border-radius: 50%; color: var(--gold); background: var(--burgundy); font-size: 12px; font-weight: 700; }
+.strategy-steps .game-text { flex: 1; min-width: 0; color: var(--text-secondary); font-size: 13px; line-height: 1.6; }
+.exploit-list { display: grid; gap: 16px; }
+.exploit-card { position: relative; }
+.exploit-card--confirmed { border-color: #A8E04B55; }
+.exploit-card--unconfirmed { border-color: #C9A24B66; }
+.exploit-card--outdated { border-color: #E05C6E55; }
+.exploit-card-top { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 14px; }
+.exploit-card-top time { color: var(--text-muted); font-size: 12px; }
+.exploit-status { display: inline-flex; align-items: center; gap: 7px; padding: 5px 9px; border: 1px solid currentColor; border-radius: 6px; font-size: 11px; font-weight: 800; }
+.exploit-status svg { width: 15px; height: 15px; }
+.exploit-status--confirmed { color: var(--green); }
+.exploit-status--unconfirmed { color: var(--gold); }
+.exploit-status--outdated { color: var(--red); }
+.exploit-card > h2 { margin-bottom: 16px; }
+.exploit-summary { display: block; margin-top: 18px; font-size: 15px; }
+.exploit-card .source-link { font-size: 12px; }
+@media (max-width: 1000px) { .strategy-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .strategy-page .page-intro { padding: 34px 0 22px; }
+  .strategy-page .page-intro h1 { font-size: 30px; }
+  .strategy-page .page-intro > p { font-size: 14px; }
+  .strategy-filters { flex-wrap: wrap; overflow: visible; }
+  .strategy-card, .exploit-card { padding: 16px; }
+  .strategy-card-heading { align-items: center; flex-direction: row; gap: 10px; }
+  .strategy-card-heading h2, .exploit-card > h2 { font-size: 20px; }
+  .strategy-entity { max-width: 100%; }
+  .exploit-card-top { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .strategy-steps li { padding: 10px; }
+  .strategy-steps .game-text { font-size: 14px; }
+}
+
+.strategy-page .page-intro > p { font-size: 16px; }
+.strategy-page .strategy-filters .chip { min-height: 44px; padding-inline: 16px; font-size: 14px; }
+.strategy-page .team-size-badge { font-size: 15px; }
+.strategy-page .strategy-card-heading h2, .strategy-page .exploit-card > h2 { font-size: 26px; }
+.strategy-page .strategy-entity { font-size: 14px; }
+.strategy-page .strategy-explanation h3, .strategy-page .strategy-implementation h3 { font-size: 13px; }
+.strategy-page .strategy-explanation .game-text, .strategy-page .exploit-summary { font-size: 16px; }
+.strategy-page .strategy-steps .game-text { font-size: 16px; }
+.strategy-page .strategy-steps li > span:first-child { width: 30px; height: 30px; flex-basis: 30px; font-size: 14px; }
+.strategy-page .exploit-status { font-size: 13px; }
+.strategy-page .exploit-card-top time { font-size: 13px; }
+.strategy-page .source-link { font-size: 14px; }
+@media (max-width: 640px) {
+  .strategy-page .page-intro > p { font-size: 16px; }
+  .strategy-page .strategy-card-heading h2, .strategy-page .exploit-card > h2 { font-size: 22px; }
+  .strategy-page .strategy-steps .game-text { font-size: 16px; }
+}

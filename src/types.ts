@@ -150,6 +150,32 @@ export interface Source {
   url: string;
 }
 
+export interface HeroSynergy {
+  id: string;
+  name: string;
+  heroIds: string[];
+  souvenirIds: string[];
+  essence: string;
+  strength: string;
+  implementation: string[];
+}
+
+export type ExploitStatus = 'confirmed' | 'outdated' | 'unconfirmed';
+
+export interface Exploit {
+  id: string;
+  name: string;
+  status: ExploitStatus;
+  heroIds: string[];
+  souvenirIds: string[];
+  summary: string;
+  implementation: string[];
+  evidence: string;
+  sourceTitle: string;
+  sourceUrl: string;
+  checkedAt: string;
+}
+
 export interface GameData {
   schemaVersion: number;
   mode: {
@@ -168,6 +194,8 @@ export interface GameData {
   items: Item[];
   souvenirs: Souvenir[];
   upgradeBranches: UpgradeBranch[];
+  synergies: HeroSynergy[];
+  exploits: Exploit[];
 }
 
 export interface ResolvedBuild extends Build {

@@ -12,14 +12,14 @@ export function HomePage() {
   const { data } = useGameData();
   const [query, setQuery] = useState('');
   const [attribute, setAttribute] = useState('Все');
-  const [onlyAvailable, setOnlyAvailable] = useState(false);
+  const [showHidden, setShowHidden] = useState(false);
   const heroes = useMemo(() => {
     if (!data) return [];
     const normalized = query.trim().toLowerCase();
     return data.heroes.filter((hero) => (!normalized || hero.name.toLowerCase().includes(normalized))
       && (attribute === 'Все' || hero.primaryAttribute === attribute)
-      && (!onlyAvailable || hero.available));
-  }, [data, query, attribute, onlyAvailable]);
+      && (showHidden || hero.available));
+  }, [data, query, attribute, showHidden]);
 
   if (!data) return null;
   return (
@@ -43,7 +43,7 @@ export function HomePage() {
           <div className="filter-chips" aria-label="Фильтр по атрибуту">
             {ATTRIBUTES.map((entry) => <button className={attribute === entry ? 'chip is-active' : 'chip'} onClick={() => setAttribute(entry)} key={entry}>{entry}</button>)}
           </div>
-          <label className="availability-toggle"><input type="checkbox" checked={onlyAvailable} onChange={(event) => setOnlyAvailable(event.target.checked)} /><span>Только доступные</span></label>
+          <label className="availability-toggle"><input type="checkbox" checked={showHidden} onChange={(event) => setShowHidden(event.target.checked)} /><span>Показывать скрытых</span></label>
         </div>
         {heroes.length ? (
           <div className="hero-grid">
@@ -55,7 +55,7 @@ export function HomePage() {
                   <div className="hero-roles">{heroRoles(hero).map((role) => <span key={role}>{role}</span>)}</div>
                   <div className="hero-card-meta">
                     {hero.available ? <span>{hero.mainSouvenirIds.length} стартовых сувениров</span> : <span><LockKeyhole size={13} /> Скоро в режиме</span>}
-                    {!hero.unlockedByDefault && hero.available && <span>100 шестерёнок</span>}
+                    {!hero.unlockedByDefault && hero.available && <span>100 шестеренок</span>}
                     <ArrowRight className="hero-card-arrow" size={18} />
                   </div>
                 </div>
@@ -63,7 +63,7 @@ export function HomePage() {
             ))}
           </div>
         ) : (
-          <div className="empty-state"><Search /><h3>Герой не найден</h3><p>Измени запрос или сбрось фильтры.</p><button className="button button--secondary" onClick={() => { setQuery(''); setAttribute('Все'); setOnlyAvailable(false); }}>Сбросить фильтры</button></div>
+          <div className="empty-state"><Search /><h3>Герой не найден</h3><p>Измени запрос или сбрось фильтры.</p><button className="button button--secondary" onClick={() => { setQuery(''); setAttribute('Все'); setShowHidden(false); }}>Сбросить фильтры</button></div>
         )}
       </section>
       <aside className="data-note"><GameText text={data.mode.disclaimer} /></aside>

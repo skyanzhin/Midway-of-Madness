@@ -4,6 +4,7 @@ import path from 'node:path';
 const data = JSON.parse(readFileSync('public/data/game.json', 'utf8'));
 const errors = [];
 if (data.schemaVersion !== 3) errors.push('Ожидалась схема данных версии 3');
+if (/[Ёё]/.test(JSON.stringify(data))) errors.push('В видимых данных не должно быть букв Ё/ё');
 const unique = (values, label) => {
   if (new Set(values).size !== values.length) errors.push(`Дубликаты идентификаторов: ${label}`);
 };
@@ -11,7 +12,10 @@ const unique = (values, label) => {
 unique(data.heroes.map((hero) => hero.id), 'heroes');
 unique(data.items.map((item) => item.id), 'items');
 unique(data.souvenirs.map((souvenir) => souvenir.id), 'souvenirs');
+unique(data.synergies.map((synergy) => synergy.id), 'synergies');
+unique(data.exploits.map((exploit) => exploit.id), 'exploits');
 
+const heroIds = new Set(data.heroes.map((hero) => hero.id));
 const itemIds = new Set(data.items.map((item) => item.id));
 const souvenirIds = new Set(data.souvenirs.map((souvenir) => souvenir.id));
 for (const hero of data.heroes) {
@@ -24,7 +28,7 @@ for (const hero of data.heroes) {
   for (const step of hero.baseBuild.skillOrder) {
     if (!abilityIds.has(step.abilityId)) errors.push(`${hero.id}: нет способности ${step.abilityId}`);
     const ability = hero.abilities.find((entry) => entry.id === step.abilityId);
-    if (ability?.tags.some((tag) => tag.toLowerCase().includes('врожд'))) errors.push(`${hero.id}: врождённая способность попала в прокачку: ${ability.name}`);
+    if (ability?.tags.some((tag) => tag.toLowerCase().includes('врожд'))) errors.push(`${hero.id}: врожденная способность попала в прокачку: ${ability.name}`);
   }
   for (const priority of hero.baseBuild.augmentPriority) if (!augmentIds.has(priority.augmentId)) errors.push(`${hero.id}: нет примочки ${priority.augmentId}`);
   for (const priority of [...hero.baseBuild.itemPriority, ...hero.baseBuild.relicPriority]) if (!itemIds.has(priority.itemId)) errors.push(`${hero.id}: нет предмета билда ${priority.itemId}`);
@@ -46,11 +50,28 @@ for (const hero of data.heroes) {
     for (const step of build.skillOrder) {
       const ability = hero.abilities.find((entry) => entry.id === step.abilityId);
       if (!ability) errors.push(`${label}: способность вне пула ${step.abilityId}`);
-      if (ability?.tags.some((tag) => tag.toLowerCase().includes('врожд'))) errors.push(`${label}: врождёнка в прокачке ${ability.name}`);
+      if (ability?.tags.some((tag) => tag.toLowerCase().includes('врожд'))) errors.push(`${label}: врожденка в прокачке ${ability.name}`);
     }
     const regular = new Set(build.itemPriority.map((priority) => priority.itemId));
     for (const priority of build.relicPriority) if (regular.has(priority.itemId)) errors.push(`${label}: дублируется ${priority.itemId}`);
   }
+}
+
+for (const synergy of data.synergies) {
+  if (synergy.heroIds.length < 2 || synergy.heroIds.length > 4) errors.push(`${synergy.id}: связка должна содержать от 2 до 4 героев`);
+  if (!synergy.implementation.length) errors.push(`${synergy.id}: не заполнена реализация`);
+  for (const id of synergy.heroIds) if (!heroIds.has(id)) errors.push(`${synergy.id}: нет героя ${id}`);
+  for (const id of synergy.souvenirIds) if (!souvenirIds.has(id)) errors.push(`${synergy.id}: нет сувенира ${id}`);
+}
+for (const exploit of data.exploits) {
+  if (!['confirmed', 'outdated', 'unconfirmed'].includes(exploit.status)) errors.push(`${exploit.id}: неизвестный статус ${exploit.status}`);
+  if (!exploit.implementation.length || !exploit.evidence) errors.push(`${exploit.id}: не заполнена инструкция или проверка`);
+  for (const id of exploit.heroIds) {
+    const hero = data.heroes.find((entry) => entry.id === id);
+    if (!hero) errors.push(`${exploit.id}: нет героя ${id}`);
+    else if (!hero.available) errors.push(`${exploit.id}: герой еще недоступен ${id}`);
+  }
+  for (const id of exploit.souvenirIds) if (!souvenirIds.has(id)) errors.push(`${exploit.id}: нет сувенира ${id}`);
 }
 
 for (const entity of [...data.items, ...data.souvenirs, ...data.heroes, ...data.heroes.flatMap((hero) => hero.abilities)]) {
