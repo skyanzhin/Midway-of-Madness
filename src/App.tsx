@@ -10,6 +10,7 @@ import { NotFoundPage } from './pages/NotFoundPage';
 import { UpgradesPage } from './pages/UpgradesPage';
 import { SynergiesPage } from './pages/SynergiesPage';
 import { ExploitsPage } from './pages/ExploitsPage';
+import { RelicsPage } from './pages/RelicsPage';
 
 export function App() {
   const { data, error } = useGameData();
@@ -23,6 +24,7 @@ export function App() {
   else if (/^\/hero\/[^/]+\/compare$/.test(path)) page = <ComparePage />;
   else if (/^\/hero\/[^/]+$/.test(path)) page = <HeroPage />;
   else if (path === '/upgrades') page = <UpgradesPage />;
+  else if (path === '/relics') page = <RelicsPage />;
   else if (path === '/synergies') page = <SynergiesPage />;
   else if (path === '/exploits') page = <ExploitsPage />;
   else page = <NotFoundPage />;

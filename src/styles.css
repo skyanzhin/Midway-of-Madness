@@ -1044,3 +1044,65 @@ a.strategy-entity:hover { color: var(--gold); border-color: var(--gold); }
   .strategy-page .strategy-card-heading h2, .strategy-page .exploit-card > h2 { font-size: 22px; }
   .strategy-page .strategy-steps .game-text { font-size: 16px; }
 }
+
+.relic-recipe { display: block; margin-top: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--burgundy); }
+.relic-recipe > b { display: block; margin-bottom: 6px; color: var(--gold); font-size: 11px; text-transform: uppercase; letter-spacing: .07em; }
+.relic-recipe .game-text { color: var(--text-secondary); font-size: 13px; line-height: 1.6; }
+.item-description .relic-recipe { margin-top: 12px; }
+.relic-card { grid-template-columns: 48px minmax(0, 1fr); }
+.relic-card .entity-icon { grid-row: auto; }
+.relic-card-content { min-width: 0; }
+.relic-card-content > b { display: block; margin-bottom: 7px; font-size: 14px; }
+.relic-card-content > .game-text { display: block; }
+.relic-card-cost { display: block; margin-top: 10px; color: var(--text-muted); font-size: 12px; }
+.relics-page .page-intro { max-width: 900px; padding-bottom: 30px; }
+.relics-page .page-intro > p { max-width: 760px; font-size: 15px; }
+.relic-browser-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
+.relic-browser-controls .search-field { flex: 1; min-width: 220px; }
+.relic-hero-filter { display: flex; align-items: center; gap: 10px; color: var(--text-secondary); font-size: 13px; }
+.relic-hero-filter select { min-height: 46px; max-width: 230px; padding: 0 34px 0 12px; border-radius: 8px; }
+.relic-browser-controls > .result-count { flex: 0 0 auto; white-space: nowrap; }
+.relic-catalog-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.relic-catalog-card { min-width: 0; padding: 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.relic-catalog-heading { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+.relic-catalog-heading > div { min-width: 0; }
+.relic-catalog-heading h2 { margin: 0 0 8px; font-family: var(--display); font-size: 26px; font-weight: 400; line-height: 1.35; }
+.relic-price { display: inline-flex; align-items: center; gap: 7px; color: var(--gold); font-size: 14px; font-weight: 700; }
+.relic-price > svg { width: 16px; height: 16px; }
+.relic-catalog-section { margin-top: 20px; }
+.relic-catalog-section > h3, .relic-eligible-heroes > h3 { margin: 0 0 10px; color: var(--gold); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
+.relic-catalog-section > .game-text, .relic-catalog-section > p { color: var(--text-secondary); font-size: 14px; line-height: 1.7; }
+.relic-catalog-section > p { margin: 0; }
+.relic-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin: 0; padding: 0; list-style: none; }
+.relic-stats li { min-width: 0; padding: 9px 10px; border-radius: 8px; background: var(--inset); color: var(--text-secondary); font-size: 13px; line-height: 1.45; }
+.relic-craft { margin-top: 20px; }
+.relic-craft .relic-recipe { margin-top: 0; }
+.relic-craft .relic-recipe .game-text { font-size: 14px; }
+.relic-eligible-heroes { margin-top: 22px; }
+.relic-eligible-heroes > h3 { display: flex; align-items: center; gap: 7px; }
+.relic-eligible-heroes > h3 > svg { width: 16px; height: 16px; }
+.relic-eligible-heroes > h3 > span { margin-left: auto; color: var(--text-muted); }
+.relic-hero-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.relic-hero { min-width: 0; display: flex; align-items: center; gap: 9px; padding: 5px 9px 5px 5px; border: 1px solid var(--line); border-radius: 9px; color: var(--text-primary); background: var(--inset); font-size: 13px; }
+a.relic-hero:hover { color: var(--gold); border-color: var(--gold); }
+.relic-hero > span:last-child { min-width: 0; overflow-wrap: break-word; }
+.relic-hero.is-hidden { color: var(--text-muted); opacity: .75; }
+.relic-hidden-heroes { margin-top: 12px; }
+.relic-hidden-heroes > summary { display: flex; align-items: center; gap: 7px; margin-bottom: 10px; color: var(--text-muted); font-size: 12px; cursor: pointer; }
+.relic-hidden-heroes > summary > svg { width: 14px; height: 14px; }
+@media (max-width: 1100px) {
+  .relic-catalog-grid { grid-template-columns: minmax(0, 1fr); }
+  .site-header { gap: 16px; }
+  .main-nav a { padding-inline: 9px; font-size: 12px; }
+}
+@media (max-width: 640px) {
+  .relic-browser-controls { align-items: stretch; flex-direction: column; }
+  .relic-browser-controls .search-field { min-width: 0; }
+  .relic-hero-filter { align-items: stretch; flex-direction: column; }
+  .relic-hero-filter select { width: 100%; max-width: none; }
+  .relic-catalog-card { padding: 16px; }
+  .relic-catalog-heading h2 { font-size: 22px; }
+  .relic-stats, .relic-hero-grid { grid-template-columns: minmax(0, 1fr); }
+  .relic-catalog-section > .game-text, .relic-catalog-section > p { font-size: 15px; }
+  .relic-hero { font-size: 14px; }
+}

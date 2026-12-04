@@ -6,6 +6,7 @@ import { useGameData } from '../lib/data';
 import type { Ability, Augment, Hero, Item, ResolvedBuild, Souvenir } from '../types';
 import { EntityIcon } from './EntityIcon';
 import { GameText } from './GameText';
+import { formatRelicRecipe, RelicRecipe } from './RelicRecipe';
 import { InfoModal, type ModalData } from './InfoModal';
 
 function SectionTitle({ number, title, note }: { number: string; title: string; note?: string }) {
@@ -44,7 +45,7 @@ export function BuildView({ hero, build }: { hero: Hero; build: ResolvedBuild })
     content: <div className="modal-details">
       {item.stats.length > 0 && <ul className="stat-list">{item.stats.map((stat) => <li key={stat}><GameText text={stat} /></li>)}</ul>}
       {item.cost && <p className="modal-cost">Стоимость: <GameText text={`${item.cost} золота`} /></p>}
-      {item.recipe && <div className="recipe"><b>Рецепт</b><GameText text={item.recipe} /></div>}
+      {item.recipe && <div className="recipe"><b>Рецепт</b><GameText text={formatRelicRecipe(item.recipe)} /></div>}
     </div>,
   });
   const openSouvenir = (souvenir: Souvenir) => setModal({
@@ -129,13 +130,13 @@ export function BuildView({ hero, build }: { hero: Hero; build: ResolvedBuild })
             return <div className="item-stage" key={stage}><h3 className="item-stage-title">{stage === 'start' ? 'Старт и компоненты' : stage === 'mid' ? 'Основные покупки' : 'Поздний этап'}</h3><div className="item-priority-list">{priorities.map((priority) => {
               const item = data.items.find((entry) => entry.id === priority.itemId);
               if (!item) return null;
-              return <button className={priority.tier === 'Мимо' ? 'item-priority is-avoid' : 'item-priority'} key={priority.itemId} onClick={() => openItem(item)}><span className={`item-tier tier--${priority.tier}`}>{priority.tier}</span><EntityIcon src={item.icon} /><span className="item-description"><b>{item.name}</b><small>{priority.purchaseNote}</small><GameText text={priority.reason} /></span><ChevronRight /></button>;
+              return <button className={priority.tier === 'Мимо' ? 'item-priority is-avoid' : 'item-priority'} key={priority.itemId} onClick={() => openItem(item)}><span className={`item-tier tier--${priority.tier}`}>{priority.tier}</span><EntityIcon src={item.icon} /><span className="item-description"><b>{item.name}</b><small>{priority.purchaseNote}</small><GameText text={priority.reason} />{item.kind === 'relic' && <RelicRecipe recipe={item.recipe} />}</span><ChevronRight /></button>;
             })}</div></div>;
           })}
           {build.relicPriority.length > 0 && <><h3 className="subsection-title">Реликвии по приоритету</h3><div className="relic-grid">{build.relicPriority.map((priority) => {
             const item = data.items.find((entry) => entry.id === priority.itemId);
             if (!item) return null;
-            return <button className="relic-card" key={priority.itemId} onClick={() => openItem(item)}><EntityIcon src={item.icon} /><b>{item.name}</b><GameText text={priority.reason} /></button>;
+            return <button className="relic-card" key={priority.itemId} onClick={() => openItem(item)}><EntityIcon src={item.icon} /><span className="relic-card-content"><b>{item.name}</b><GameText text={priority.reason} />{item.cost !== null && <small className="relic-card-cost">Стоимость: <GameText text={`${item.cost} золота`} /></small>}<RelicRecipe recipe={item.recipe} /></span></button>;
           })}</div></>}
           {build.situationalItems.length > 0 && <div className="situational"><h3 className="subsection-title">По ситуации</h3><div className="entity-chip-grid">{build.situationalItems.map((id) => {
             const item = data.items.find((entry) => entry.id === id);
