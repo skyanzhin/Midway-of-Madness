@@ -7,12 +7,13 @@
     "dev": "vite",
     "admin": "vite --open /local-admin/",
     "check:admin": "tsc -p local-admin/tsconfig.json",
-    "build": "tsc --noEmit && vite build",
+    "build": "tsc --noEmit && vite build && vite build --ssr src/entry-server.tsx --outDir .prerender && node scripts/prerender.mjs",
     "preview": "vite preview",
     "assets:heroes": "node scripts/update-assets.mjs",
     "items:enrich": "node scripts/enrich-items.mjs",
     "builds:generate": "node scripts/generate-builds.mjs",
-    "validate:data": "node scripts/validate-data.mjs"
+    "validate:data": "node scripts/validate-data.mjs",
+    "data:en": "node scripts/generate-english-data.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

@@ -28,6 +28,9 @@ jobs:
       - run: npm ci
       - run: npm run validate:data
       - run: npm run build
+        env:
+          VITE_BASE_PATH: /Midway-of-Madness/
+          VITE_SITE_URL: https://skyanzhin.github.io
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -7,7 +7,7 @@ const UTILITY_ABILITIES = new Set([
 ]);
 
 export function isInnate(ability: Ability) {
-  return ability.tags.some((tag) => tag.toLowerCase().includes('врожд'));
+  return ability.tags.some((tag) => /врожд|innate/i.test(tag));
 }
 
 export function getLevelableAbilities(hero: Hero) {

@@ -44,28 +44,29 @@ export function resolveBuild(hero: Hero, data: GameData, souvenirId: string): Re
   };
 }
 
-export function buildToText(hero: Hero, build: ResolvedBuild, data: GameData) {
+export function buildToText(hero: Hero, build: ResolvedBuild, data: GameData, language: 'ru' | 'en' = 'ru') {
+  const en = language === 'en';
   const lines = [
     `${hero.name} — ${build.startingSouvenir.name}`,
     build.summary,
     '',
-    `Стартовый сувенир: ${build.startingSouvenir.name}`,
+    `${en ? 'Starting souvenir' : 'Стартовый сувенир'}: ${build.startingSouvenir.name}`,
     build.startingSouvenir.description,
     '',
-    'Способности:',
+    en ? 'Abilities:' : 'Способности:',
     ...build.skillOrder.map((step) => `- ${hero.abilities.find((ability) => ability.id === step.abilityId)?.name || step.abilityId}: ${step.description}`),
     '',
-    'Примочки:',
+    en ? 'Augments:' : 'Примочки:',
     ...build.augmentPriority.map((priority) => {
       const augment = hero.augments.find((entry) => entry.id === priority.augmentId);
       return `- ${augment?.name || priority.augmentId}: ${augment?.values.join(' / ') || ''}. ${priority.reason}`;
     }),
     '',
-    'Предметы:',
+    en ? 'Items:' : 'Предметы:',
     ...build.itemPriority.map((priority) => `- ${data.items.find((item) => item.id === priority.itemId)?.name || priority.itemId} [${priority.tier}]: ${priority.reason}`),
     '',
-    'Улучшения за шестеренки:',
-    ...build.cogUpgrades.map((upgrade) => `- ${upgrade.points} очков: ${upgrade.recommendation}`),
+    en ? 'Cog upgrades:' : 'Улучшения за шестеренки:',
+    ...build.cogUpgrades.map((upgrade) => `- ${upgrade.points} ${en ? 'points' : 'очков'}: ${upgrade.recommendation}`),
   ];
   return lines.filter(Boolean).join('\n');
 }
