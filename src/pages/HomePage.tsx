@@ -50,7 +50,7 @@ export function HomePage() {
         <div className="hero-portrait"><EntityIcon src={hero.icon} alt={hero.name} size="hero" /></div>
         <div className="hero-card-body"><div className="hero-card-title"><h3>{hero.name}</h3><span className={`attribute attribute--${hero.primaryAttribute}`}><i />{hero.primaryAttribute}</span></div>
           <div className="hero-roles">{heroRoles(hero).map((role) => <span key={role}>{t(role, ROLE_EN[role] || role)}</span>)}</div>
-          <div className="hero-card-meta">{hero.available ? <span>{hero.mainSouvenirIds.length} {t('стартовых сувениров', 'starting souvenirs')}</span> : <span><LockKeyhole size={13} /> {t('Скоро в режиме', 'Coming to the mode')}</span>}{!hero.unlockedByDefault && hero.available && <span>100 {t('шестеренок', 'Cogs')}</span>}<ArrowRight className="hero-card-arrow" size={18} /></div>
+          <div className="hero-card-meta">{hero.available ? <span>{hero.souvenirPool.length} {t('стартовых сувениров', 'starting souvenirs')}</span> : <span><LockKeyhole size={13} /> {t('Скоро в режиме', 'Coming to the mode')}</span>}{!hero.unlockedByDefault && hero.available && <span>100 {t('шестеренок', 'Cogs')}</span>}<ArrowRight className="hero-card-arrow" size={18} /></div>
         </div>
       </Link>)}</div> : <div className="empty-state"><Search /><h3>{t('Герой не найден', 'Hero not found')}</h3><p>{t('Измени запрос или сбрось фильтры.', 'Change the search or reset the filters.')}</p><button className="button button--secondary" onClick={() => { setQuery(''); setAttribute('all'); setShowHidden(false); }}>{t('Сбросить фильтры', 'Reset filters')}</button></div>}
     </section>

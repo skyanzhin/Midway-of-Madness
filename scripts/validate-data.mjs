@@ -41,7 +41,7 @@ for (const hero of data.heroes) {
   for (const id of hero.flexSouvenirIds) if (hero.mainSouvenirIds.includes(id)) errors.push(`${hero.id}: Main/Flex пересекаются на ${id}`);
   for (const [souvenirId, build] of Object.entries(hero.buildOverrides)) {
     const label = `${hero.id}/${souvenirId}`;
-    if (!hero.mainSouvenirIds.includes(souvenirId)) errors.push(`${label}: сувенир не входит в стартовый Main pool`);
+    if (!hero.souvenirPool.includes(souvenirId)) errors.push(`${label}: сувенир не входит в пул героя`);
     if (!build.itemPriority.length || !build.augmentPriority.length || !build.relicPriority.length) errors.push(`${label}: билд неполный`);
     for (const priority of build.itemPriority) if (!hero.itemPool.includes(priority.itemId)) errors.push(`${label}: предмет вне пула ${priority.itemId}`);
     for (const priority of build.relicPriority) if (!hero.relicPool.includes(priority.itemId)) errors.push(`${label}: реликвия вне пула ${priority.itemId}`);
@@ -99,7 +99,8 @@ if (JSON.stringify(trainingScope?.augments.map((augment) => [augment.stat, augme
 
 const nodes = data.upgradeBranches.reduce((sum, branch) => sum + branch.nodes.length, 0);
 const overrideCount = data.heroes.reduce((sum, hero) => sum + Object.keys(hero.buildOverrides).length, 0);
-if (overrideCount !== 496) errors.push(`Стартовых веток: ${overrideCount} вместо 496`);
+const expectedOverrideCount = data.heroes.reduce((sum, hero) => sum + hero.souvenirPool.length, 0);
+if (overrideCount !== expectedOverrideCount) errors.push(`Стартовых веток: ${overrideCount} вместо ${expectedOverrideCount}`);
 if (data.heroes.length !== 31) errors.push(`Героев: ${data.heroes.length} вместо 31`);
 if (data.heroes.filter((hero) => hero.available).length !== 31) errors.push('Ожидалось 31 доступный герой');
 if (data.souvenirs.length !== 186) errors.push(`Сувениров: ${data.souvenirs.length} вместо 186`);
