@@ -2,8 +2,9 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 const path = 'public/data/game.json';
 const data = JSON.parse(await readFile(path, 'utf8'));
-const UTILITY = new Set(['End Sharpshooter', 'Stop Freezing Field', 'Focus Fire Cancel', 'Release Illuminate', 'Return', 'Return Chakram', 'Cancel', 'Detonate Tazer', 'Detonate M.A.D.', 'Throw', 'Spit Out']);
+const UTILITY = new Set(['End Sharpshooter', 'Stop Freezing Field', 'Focus Fire Cancel', 'Release Illuminate', 'Return', 'Return Chakram', 'Cancel', 'Detonate Tazer', 'Detonate M.A.D.', 'Throw', 'Spit Out', 'Converge', 'Stop Shriek', 'Engorge']);
 const AGHANIM = {
+  'bex:Tendril from Beyond': 'ultimate-scepter',
   'arc-warden:Spark Wraith': 'ultimate-scepter',
   'axe:Counter Helix': 'ultimate-scepter',
   'dark-seer:Surge': 'aghanims-shard',
@@ -56,6 +57,44 @@ const SPECIAL_SYNERGIES = {
   'squirrel-scope': ['octarine-core', 'ultimate-scepter'],
   'blade-dance': ['greater-crit', 'butterfly'],
   'bandits-net': ['octarine-core', 'gungir'],
+  'bloated-bilesac': ['octarine-core', 'crellas-crozier'],
+  'curse-whistle': ['octarine-core', 'crellas-crozier'],
+  'engorgers-orb': ['octarine-core', 'black-king-bar'],
+  'fertile-wraps': ['octarine-core', 'crellas-crozier'],
+  'gleaming-hammer': ['octarine-core', 'ultimate-scepter'],
+  'pulsar-explosion': ['octarine-core', 'ultimate-scepter'],
+  'solar-battery': ['satanic', 'greater-crit'],
+  'sunward-armor': ['radiance', 'crimson-guard'],
+};
+const SPECIAL_RELICS = {
+  'bloated-bilesac': ['timeless-relic', 'spell-prism'],
+  'curse-whistle': ['arcanists-armor', 'timeless-relic'],
+  'engorgers-orb': ['timeless-relic', 'spell-prism'],
+  'fertile-wraps': ['timeless-relic', 'spell-prism'],
+  'gleaming-hammer': ['timeless-relic', 'arcanists-armor'],
+  'pulsar-explosion': ['timeless-relic', 'arcanists-armor'],
+  'solar-battery': ['vindicators-axe', 'paladin-sword'],
+  'sunward-armor': ['vermillion-robe', 'paladin-sword'],
+};
+const SOUVENIR_FOCUS = {
+  'bloated-bilesac': ['bex_cosmic_horrors'],
+  'curse-whistle': ['bex_shriek'],
+  'engorgers-orb': ['bex_howling_mass', 'bex_engorge'],
+  'fertile-wraps': ['bex_eldritch_grasp', 'bex_cosmic_horrors'],
+  'gleaming-hammer': ['dawnbreaker_celestial_hammer', 'dawnbreaker_solar_guardian'],
+  'pulsar-explosion': ['dawnbreaker_solar_guardian', 'dawnbreaker_celestial_hammer', 'dawnbreaker_break_of_dawn_dc'],
+  'solar-battery': ['dawnbreaker_luminosity_dc'],
+  'sunward-armor': ['dawnbreaker_fire_wreath', 'dawnbreaker_luminosity_dc'],
+};
+const EXCLUSIVE_HINTS = {
+  'bloated-bilesac': 'Бросайте Cosmic Horrors в плотную группу и удерживайте врагов рядом с призванными существами: каждый погибший Horror создает дополнительный взрыв.',
+  'curse-whistle': 'Направляйте Shriek одновременно на врагов и союзников. В The Howling Mass круговой крик проще совместить с боем всей группы.',
+  'engorgers-orb': 'Добивайте врагов в радиусе 600 во время формы: это увеличивает площадь и продлевает ее, но бонус длительности ограничен 200% базового значения.',
+  'fertile-wraps': 'Сначала захватывайте группу Eldritch Grasp, затем добивайте ее Cosmic Horrors и другими способностями, чтобы получить больше бесплатных существ.',
+  'gleaming-hammer': 'Оставляйте молот в основной зоне боя до 10 с и не отзывайте его Converge без необходимости: союзники должны оставаться в радиусе импульсов.',
+  'pulsar-explosion': 'Приземляйтесь Solar Guardian в плотную волну, чтобы восемь молотов прошли через максимум целей, а заряды Break of Dawn сохранились на 8 с.',
+  'solar-battery': 'Перед активацией займите безопасную позицию для непрерывных атак на все 5 с. Перемещение без ударов напрямую теряет урон и лечение ветки.',
+  'sunward-armor': 'Играйте на передней линии, чтобы контратаки срабатывали чаще, но не променивайте лишнюю жизнь на дополнительный взмах Starbreaker.',
 };
 const clean = (value = '') => value.replace(/\s+/g, ' ').trim();
 const firstSentence = (value = '') => clean(value).split(/(?<=[.!?])\s/)[0];
@@ -102,6 +141,8 @@ function dominant(weights, count = 3) {
 }
 
 function focusAbilities(hero, souvenir) {
+  const forced = SOUVENIR_FOCUS[souvenir.id];
+  if (forced) return forced.map((id) => hero.abilities.find((ability) => ability.id === id)).filter(Boolean);
   const text = `${souvenir.description} ${souvenir.analysisText || ''}`.toLowerCase();
   return hero.abilities.filter((ability) => text.includes(ability.name.toLowerCase()));
 }
@@ -142,7 +183,7 @@ function chooseItems(hero, weights, focus, souvenir) {
     const mechanics = `${item.name}\n${item.description}\n${item.stats.join('\n')}\n${item.analysisText || ''}`;
     const direct = focus.some((ability) => mechanics.toLowerCase().includes(ability.name.toLowerCase())) ? 24 : 0;
     const required = focus.map((ability) => requiredUpgrade(hero, ability)).includes(item.id) ? 14 : 0;
-    const special = SPECIAL_SYNERGIES[souvenir.id]?.includes(item.id) ? 60 : 0;
+    const special = SPECIAL_SYNERGIES[souvenir.id]?.includes(item.id) ? 160 : 0;
     return { item, base, score: baseScore + avoid + direct + required + special + scoreText(mechanics, weights) * 2 };
   }).filter((entry) => entry.score > 0).sort((a, b) => b.score - a.score).slice(0, 6).map((entry, index) => {
     const cost = itemCost(entry.item, entry.base);
@@ -156,13 +197,14 @@ function chooseItems(hero, weights, focus, souvenir) {
   });
 }
 
-function chooseRelics(hero, weights, focus) {
+function chooseRelics(hero, weights, focus, souvenir) {
   const baseMap = new Map(hero.baseBuild.relicPriority.map((priority) => [priority.itemId, priority]));
   return hero.relicPool.map((id) => data.items.find((item) => item.id === id)).filter(Boolean).map((item) => {
     const base = baseMap.get(item.id);
     const mechanics = `${item.name}\n${item.description}\n${item.stats.join('\n')}\n${item.analysisText || ''}`;
     const direct = focus.some((ability) => mechanics.toLowerCase().includes(ability.name.toLowerCase())) ? 20 : 0;
-    return { item, base, score: (base ? 7 : 0) + direct + scoreText(mechanics, weights) * 2 };
+    const special = SPECIAL_RELICS[souvenir.id]?.includes(item.id) ? 140 : 0;
+    return { item, base, score: (base ? 7 : 0) + direct + special + scoreText(mechanics, weights) * 2 };
   }).sort((a, b) => b.score - a.score).slice(0, 3).map((entry) => ({
     itemId: entry.item.id,
     reason: entry.base?.reason || itemReason(entry.item, weights, focus),
@@ -228,9 +270,12 @@ for (const hero of data.heroes) {
     const weights = combine([baseWeights, 1], [analyze(`${souvenir.description} ${souvenir.analysisText || ''}`), 3]);
     const roles = dominant(weights);
     const roleText = roles.map(([key]) => LABELS[key]).join(', ');
-    const skillOrder = hero.baseBuild.skillOrder.length ? hero.baseBuild.skillOrder : fallbackSkills(hero, weights, focus);
+    const focusIds = new Set(focus.map((ability) => ability.id));
+    const skillOrder = hero.baseBuild.skillOrder.length
+      ? [...hero.baseBuild.skillOrder].sort((a, b) => Number(focusIds.has(b.abilityId)) - Number(focusIds.has(a.abilityId)))
+      : fallbackSkills(hero, weights, focus);
     const itemPriority = chooseItems(hero, weights, focus, souvenir);
-    const relicPriority = chooseRelics(hero, weights, focus);
+    const relicPriority = chooseRelics(hero, weights, focus, souvenir);
     const augmentPriority = chooseAugments(hero, weights, focus, itemPriority);
     const recommendedSouvenirs = chooseNextSouvenirs(hero, souvenir, weights, focus);
     const situationalItems = data.items.filter((item) => hero.itemPool.includes(item.id) && !itemPriority.some((priority) => priority.itemId === item.id)).map((item) => ({
@@ -257,12 +302,19 @@ for (const hero of data.heroes) {
         `В «Парадной» берите ${souvenir.name}. ${firstSentence(souvenir.description)}`,
         skillNames.length ? `Начните с ${skillNames.join(' и ')}. Это базовый порядок для текущей ветки; врожденные способности не требуют очков.` : 'Способности выбирайте по текущей ветке, не тратя очки на врожденные навыки.',
         firstItems.length ? `В первых лавках собирайте компоненты для ${firstItems.join(' и ')}. Не ждите полный рецепт одним посещением.` : 'В первых лавках покупайте компоненты основных предметов, чтобы не задерживать рецепты.',
-        `В бою поддерживайте направление: ${roleText.toLowerCase()}. Следующие сувениры подбираются под ту же механику, а не случайно.`,
+        EXCLUSIVE_HINTS[souvenir.id] || `В бою поддерживайте направление: ${roleText.toLowerCase()}. Следующие сувениры подбираются под ту же механику, а не случайно.`,
       ],
     };
     generated += 1;
   }
 }
 
-await writeFile(path, `${JSON.stringify(data, null, 2)}\n`);
+for (const hero of data.heroes) {
+  const first = hero.buildOverrides[hero.mainSouvenirIds[0]];
+  if (!first) continue;
+  for (const field of ['skillOrder', 'augmentPriority', 'itemPriority', 'situationalItems', 'relicPriority', 'recommendedSouvenirs', 'cogUpgrades']) {
+    if (!hero.baseBuild[field]?.length) hero.baseBuild[field] = structuredClone(first[field] || []);
+  }
+}
+await writeFile(path, `${JSON.stringify(data, null, 2).replaceAll('Ё', 'Е').replaceAll('ё', 'е')}\n`);
 console.log(`Создано ${generated} отдельных стартовых веток.`);
