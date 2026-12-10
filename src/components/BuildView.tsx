@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { buildToText } from '../lib/builds';
 import { isInnate } from '../lib/abilities';
 import { useGameData } from '../lib/data';
-import type { Ability, Augment, Hero, Item, ResolvedBuild, Souvenir } from '../types';
+import type { Ability, Augment, Item, ResolvedBuild, Souvenir } from '../types';
 import { EntityIcon } from './EntityIcon';
 import { GameText } from './GameText';
 import { formatRelicRecipe, RelicRecipe } from './RelicRecipe';
@@ -92,7 +92,7 @@ export function BuildView({ hero, build }: { hero: Hero; build: ResolvedBuild })
             <EntityIcon src={build.startingSouvenir.icon} size="large" />
             <span><b>{build.startingSouvenir.name}</b><GameText text={build.startingSouvenir.description} /></span><ChevronRight />
           </button>
-          {build.startingSouvenir.augments.length > 0 && <div className="souvenir-augments"><h3>Примочки именно этого сувенира</h3><div className="compact-augment-grid">{build.startingSouvenir.augments.map((augment) => <div className="compact-augment" key={augment.stat}><EntityIcon src={build.startingSouvenir.icon} size="small" /><span>{augment.stat}</span><b>{augment.values.map((value) => <GameText text={value} key={value} />).reduce((previous, current) => <>{previous} / {current}</>)}</b></div>)}</div></div>}
+          {build.startingSouvenir.augments.length > 0 && <div className="souvenir-augments"><h3>Примочки именно этого сувенира</h3><div className="compact-augment-grid">{build.startingSouvenir.augments.map((augment) => <div className="compact-augment" key={augment.stat}><EntityIcon src={build.startingSouvenir.icon} size="small" /><span>{augment.stat}</span><b><GameText text={augment.values.join(' / ')} /></b></div>)}</div></div>}
         </section>
 
         <section id="build-skills" className="build-section">
@@ -155,19 +155,12 @@ export function BuildView({ hero, build }: { hero: Hero; build: ResolvedBuild })
         </section>
 
         <section className="build-section compendium-section">
-          <SectionTitle number="08" title="Все способности и таланты" note="Данные именно версии «Балагана безумия»" />
+          <SectionTitle number="08" title="Все способности" note="Данные именно версии «Балагана безумия»" />
           <details className="compendium-details"><summary>Показать {hero.abilities.length} способностей <ChevronRight /></summary><div className="ability-catalog">{hero.abilities.map((ability) => <button key={ability.id} onClick={() => openAbility(ability)}><EntityIcon src={ability.icon} /><span><b>{ability.name}</b><small>{isInnate(ability) ? 'Врожденная · с 1 уровня' : ability.changed ? 'Изменено в режиме' : 'Как в обычной Dota 2'}</small></span><ChevronRight /></button>)}</div></details>
-          <details className="compendium-details"><summary>Дерево талантов <ChevronRight /></summary><div className="talent-tree">{[...hero.talents].reverse().map((talent) => <div className="talent-row" key={talent.level}><TalentSide text={talent.left} hero={hero} onAbility={openAbility} /><b>{talent.level}</b><TalentSide text={talent.right} hero={hero} onAbility={openAbility} /></div>)}</div></details>
           <a className="source-link" href={hero.sourceUrl} target="_blank" rel="noreferrer">Официальная страница события <ExternalLink /></a>
         </section>
       </div>
       <InfoModal data={modal} onClose={() => setModal(null)} />
     </div>
   );
-}
-
-function TalentSide({ text, hero, onAbility }: { text: string; hero: Hero; onAbility: (ability: Ability) => void }) {
-  const ability = hero.abilities.find((entry) => text.toLowerCase().includes(entry.name.toLowerCase()));
-  const content = <><EntityIcon src={ability?.icon || hero.icon} size="small" /><GameText text={text} /></>;
-  return ability ? <button onClick={() => onAbility(ability)}>{content}</button> : <span>{content}</span>;
 }

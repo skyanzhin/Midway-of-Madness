@@ -184,7 +184,8 @@ main { flex: 1; }
 .compact-augment-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .compact-augment { display: flex; align-items: center; gap: 9px; padding: 10px; border: 1px solid var(--line); border-radius: 6px; background: #18161c; font-size: 10px; }
 .compact-augment > span { flex: 1; color: #a9a0af; }
-.compact-augment > b { color: var(--gold); font-size: 11px; }
+.compact-augment > b { flex: 0 0 auto; color: var(--gold); font-size: 11px; white-space: nowrap; }
+.compact-augment .game-text, .compact-augment .game-text-line { display: inline; }
 .skill-order { display: grid; gap: 8px; }
 .skill-step { display: flex; align-items: center; gap: 14px; width: 100%; padding: 13px 16px; text-align: left; border: 1px solid var(--line); border-radius: 7px; background: #19171e; }
 .skill-step:hover { border-color: #675a70; }
@@ -242,10 +243,6 @@ main { flex: 1; }
 .ability-catalog b { display: block; font-size: 10px; }
 .ability-catalog small { display: block; margin-top: 4px; color: #807885; font-size: 8px; }
 .ability-catalog .game-text { color: #aaa1af; font-size: 10px; line-height: 1.6; }
-.talent-tree { padding: 10px; border-top: 1px solid var(--line); }
-.talent-row { display: grid; grid-template-columns: 1fr 34px 1fr; align-items: stretch; gap: 8px; margin-bottom: 6px; }
-.talent-row > b { display: grid; place-items: center; color: var(--gold); font-family: var(--display); font-size: 11px; }
-.talent-row > button, .talent-row > span { display: flex; align-items: center; gap: 8px; padding: 8px; border: 1px solid #38323e; border-radius: 5px; color: #b0a7b5; background: #141217; text-align: left; font-size: 9px; line-height: 1.5; }
 .source-link { display: inline-flex; align-items: center; gap: 7px; margin-top: 18px; color: #8b818f; font-size: 10px; }
 .source-link:hover { color: var(--gold); }
 .locked-page { max-width: 900px; padding-top: 65px; text-align: center; }
@@ -475,8 +472,6 @@ select { min-height: 38px; }
   .item-description { grid-column: 2; grid-row: 1 / 3; }
   .item-priority > svg { display: none; }
   .ability-catalog { grid-template-columns: 1fr; }
-  .talent-row { grid-template-columns: 1fr 28px 1fr; gap: 4px; }
-  .talent-row > button, .talent-row > span { flex-direction: column; font-size: 8px; }
   .modal-backdrop { padding: 10px; align-items: end; }
   .info-modal { max-height: 88vh; padding: 20px; border-radius: 12px 12px 0 0; }
   .modal-heading .entity-icon { width: 55px; height: 55px; }
@@ -874,7 +869,6 @@ input, select, textarea { color: var(--text-primary); background: var(--inset); 
 .ability-catalog b { font-size: 13px; }
 .ability-catalog small { font-size: 11px; }
 .ability-catalog .game-text { font-size: 14px; line-height: 1.6; }
-.talent-row > button, .talent-row > span { font-size: 12px; line-height: 1.55; }
 .source-link { font-size: 12px; }
 .info-modal > p, .modal-list, .stat-list { font-size: 16px; line-height: 1.65; }
 .mode-change, .recipe { font-size: 14px; line-height: 1.65; }
