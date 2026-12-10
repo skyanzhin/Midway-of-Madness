@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { buildToText } from '../lib/builds';
 import { isInnate } from '../lib/abilities';
 import { useGameData } from '../lib/data';
-import type { Ability, Augment, Item, ResolvedBuild, Souvenir } from '../types';
+import type { Ability, Augment, Hero, Item, ResolvedBuild, Souvenir } from '../types';
 import { EntityIcon } from './EntityIcon';
 import { GameText } from './GameText';
 import { formatRelicRecipe, RelicRecipe } from './RelicRecipe';
