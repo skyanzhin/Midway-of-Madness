@@ -98872,11 +98872,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "вампиризм",
+          "stat": "вампиризм метки парирования",
           "affixId": "item_dark_carnival_affix_relic_adepts_talon_lifesteal",
+          "parameterKey": "lifesteal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+30%",
             "+45%"
           ]
@@ -98905,41 +98904,37 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "damage bonus",
+          "stat": "дополнительный урон",
           "affixId": "item_dark_carnival_affix_relic_admirals_cutlass_damage_cleave",
+          "parameterKey": "damage_bonus",
           "values": [
-            "+0",
-            "+0",
             "+35",
             "+70"
           ]
         },
         {
-          "stat": "cleave damage",
+          "stat": "прорубающий урон",
           "affixId": "item_dark_carnival_affix_relic_admirals_cutlass_damage_cleave",
+          "parameterKey": "cleave_damage",
           "values": [
-            "+0%",
-            "+0%",
             "+75%",
             "+150%"
           ]
         },
         {
-          "stat": "cleave distance",
+          "stat": "дальность прорубания",
           "affixId": "item_dark_carnival_affix_relic_admirals_cutlass_cleave_size",
+          "parameterKey": "cleave_distance",
           "values": [
-            "+0",
-            "+0",
             "+250",
             "+375"
           ]
         },
         {
-          "stat": "cleave ending width",
+          "stat": "ширина прорубания",
           "affixId": "item_dark_carnival_affix_relic_admirals_cutlass_cleave_size",
+          "parameterKey": "cleave_ending_width",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
@@ -98988,11 +98983,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "remnant effectiveness pct",
+          "stat": "эффективность Aether Remnant",
           "affixId": "item_dark_carnival_affix_relic_aether_echoes_remnant_effectiveness_pct",
+          "parameterKey": "remnant_effectiveness_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -99022,11 +99016,10 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "refresh pct",
+          "stat": "шанс обновления",
           "affixId": "item_dark_carnival_affix_relic_aggrons_lucky_tibia_chance",
+          "parameterKey": "refresh_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
@@ -99056,31 +99049,28 @@
       "cost": 5200,
       "augments": [
         {
-          "stat": "bonus health",
+          "stat": "доп. здоровье",
           "affixId": "item_dark_carnival_affix_relic_holy_persuasion_health",
+          "parameterKey": "bonus_health",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+25%"
           ]
         },
         {
-          "stat": "bonus move speed",
+          "stat": "доп. скорость передвижения",
           "affixId": "item_dark_carnival_affix_relic_holy_persuasion_speed",
+          "parameterKey": "bonus_move_speed",
           "values": [
-            "+0",
-            "+0",
             "+20",
             "+25"
           ]
         },
         {
-          "stat": "длительность",
+          "stat": "время жизни союзника",
           "affixId": "item_dark_carnival_affix_relic_holy_persuasion_speed",
+          "parameterKey": "duration",
           "values": [
-            "+0",
-            "+0",
             "+3",
             "+4"
           ]
@@ -99119,21 +99109,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "cast range",
+          "stat": "дальность применения",
           "affixId": "item_dark_carnival_affix_relic_arctic_coat_range_speed",
+          "parameterKey": "cast_range",
           "values": [
-            "+0",
-            "+0",
             "+400",
             "+600"
           ]
         },
         {
-          "stat": "center move speed",
+          "stat": "скорость перемещения поля",
           "affixId": "item_dark_carnival_affix_relic_arctic_coat_range_speed",
+          "parameterKey": "center_move_speed",
           "values": [
-            "+0",
-            "+0",
             "+200",
             "+300"
           ]
@@ -99164,11 +99152,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "additional duration",
+          "stat": "доп. длительность",
           "affixId": "item_dark_carnival_affix_relic_attunement_core_duration_AbilityCooldown",
+          "parameterKey": "additional_duration",
           "values": [
-            "+0",
-            "+0",
             "+4",
             "+6"
           ]
@@ -99197,13 +99184,12 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_autocannon_interval",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−20",
-            "−30"
+            "−20%",
+            "−30%"
           ]
         }
       ],
@@ -99231,11 +99217,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "call down power pct",
+          "stat": "сила Call Down",
           "affixId": "item_dark_carnival_affix_relic_aviators_radio_power",
+          "parameterKey": "call_down_power_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -99264,21 +99249,19 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "damage pct",
+          "stat": "урон вращения",
           "affixId": "item_dark_carnival_affix_relic_counter_helix_damage",
+          "parameterKey": "damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+40%",
             "+50%"
           ]
         },
         {
-          "stat": "радиус",
+          "stat": "радиус вращения",
           "affixId": "item_dark_carnival_affix_relic_counter_helix_radius",
+          "parameterKey": "radius",
           "values": [
-            "+0",
-            "+0",
             "+50",
             "+75"
           ]
@@ -99316,31 +99299,28 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "distance per kill",
+          "stat": "рост прорубания за убийство",
           "affixId": "item_dark_carnival_affix_relic_dark_rift_scythe_growth",
+          "parameterKey": "distance_per_kill",
           "values": [
-            "+0",
-            "+0",
             "+25",
             "+35"
           ]
         },
         {
-          "stat": "stack duration",
+          "stat": "длительность",
           "affixId": "item_dark_carnival_affix_relic_dark_rift_scythe_growth",
+          "parameterKey": "stack_duration",
           "values": [
-            "+0",
-            "+0",
             "+4",
             "+5"
           ]
         },
         {
-          "stat": "cleave damage pct",
+          "stat": "прорубающий урон",
           "affixId": "item_dark_carnival_affix_relic_dark_rift_scythe_cleave",
+          "parameterKey": "cleave_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+30%",
             "+40%"
           ]
@@ -99383,41 +99363,37 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "max illusions",
+          "stat": "макс. иллюзий",
           "affixId": "item_dark_carnival_affix_relic_juxtapose_illusions",
+          "parameterKey": "max_illusions",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "proc chance pct",
+          "stat": "шанс",
           "affixId": "item_dark_carnival_affix_relic_juxtapose_illusions",
+          "parameterKey": "proc_chance_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+7%",
             "+10%"
           ]
         },
         {
-          "stat": "illusion damage out pct",
+          "stat": "урон иллюзий",
           "affixId": "item_dark_carnival_affix_relic_juxtapose_damage",
+          "parameterKey": "illusion_damage_out_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
         },
         {
-          "stat": "tooltip illusion damage",
+          "stat": "доп. урон иллюзий",
           "affixId": "item_dark_carnival_affix_relic_juxtapose_damage",
+          "parameterKey": "tooltip_illusion_damage",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
@@ -99461,31 +99437,28 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "spirit count",
+          "stat": "макс. духов",
           "affixId": "item_dark_carnival_affix_relic_wisp_spirits_count",
+          "parameterKey": "spirit_count",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "explosion damage",
+          "stat": "урон от взрыва",
           "affixId": "item_dark_carnival_affix_relic_wisp_spirits_damage",
+          "parameterKey": "explosion_damage",
           "values": [
-            "+0",
-            "+0",
             "+120",
             "+150"
           ]
         },
         {
-          "stat": "explosion damage attributes pct",
+          "stat": "урон взрыва от атрибутов",
           "affixId": "item_dark_carnival_affix_relic_wisp_spirits_damage",
+          "parameterKey": "explosion_damage_attributes_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+5%",
             "+10%"
           ]
@@ -99530,21 +99503,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "tree duration",
+          "stat": "время жизни дерева",
           "affixId": "item_dark_carnival_affix_relic_bandits_net_duration_interval",
+          "parameterKey": "tree_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "pulse interval",
+          "stat": "интервал детонации",
           "affixId": "item_dark_carnival_affix_relic_bandits_net_duration_interval",
+          "parameterKey": "pulse_interval",
           "values": [
-            "+0",
-            "+0",
             "+7",
             "+10"
           ]
@@ -99575,11 +99546,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "damage pct",
+          "stat": "урон Chakram при пролете",
           "affixId": "item_dark_carnival_affix_relic_barbed_plate_damage",
+          "parameterKey": "damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+40%",
             "+50%"
           ]
@@ -99614,11 +99584,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "cub swipes modifier",
+          "stat": "урон Fury Swipes медвежат",
           "affixId": "item_dark_carnival_affix_relic_bear_scouts_sash_cub_swipes_modifier",
+          "parameterKey": "cub_swipes_modifier",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -99653,8 +99622,9 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "damage per marked kill",
+          "stat": "урон за убийство не крипа",
           "affixId": "item_dark_carnival_affix_relic_behemoths_sinew_damage_per_marked_kill",
+          "parameterKey": "damage_per_marked_kill",
           "values": [
             "+2",
             "+4",
@@ -99687,11 +99657,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "rage effect pct",
+          "stat": "сила увечья/опутывания",
           "affixId": "item_dark_carnival_affix_relic_berserkers_kit_rage_effect_pct",
+          "parameterKey": "rage_effect_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+30%",
             "+45%"
           ]
@@ -99720,8 +99689,9 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "урон атаки",
+          "stat": "урон от атаки",
           "affixId": "item_dark_carnival_affix_relic_bladed_fletchettes_attack_damage_pct",
+          "parameterKey": "attack_damage_pct",
           "values": [
             "+15%",
             "+25%",
@@ -99754,13 +99724,13 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "spark damage pct",
+          "stat": "требуется атак",
           "affixId": "item_dark_carnival_affix_relic_blastfire_wraith_num_attacks",
+          "parameterKey": "spark_damage_pct",
           "values": [
-            "+0%",
-            "+25%",
-            "+50%",
-            "+75%"
+            "−25",
+            "−50",
+            "−75"
           ]
         }
       ],
@@ -99788,21 +99758,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "active duration",
+          "stat": "длительность действия",
           "affixId": "item_dark_carnival_affix_relic_red_mist_war_drum_active_duration",
+          "parameterKey": "active_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "armor per taunt",
+          "stat": "броня за провокацию",
           "affixId": "item_dark_carnival_affix_relic_red_mist_war_drum_active_duration",
+          "parameterKey": "armor_per_taunt",
           "values": [
-            "+0",
-            "+0",
             "+0,4",
             "+0,5"
           ]
@@ -99836,21 +99804,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "ally heal pct",
+          "stat": "эффективность лечения союзников",
           "affixId": "item_dark_carnival_affix_relic_bloody_stew_ally_heal_pct",
+          "parameterKey": "ally_heal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
         },
         {
-          "stat": "ally heal radius",
+          "stat": "радиус лечения союзников",
           "affixId": "item_dark_carnival_affix_relic_bloody_stew_ally_heal_pct",
+          "parameterKey": "ally_heal_radius",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
@@ -99881,11 +99847,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "aoe pct",
+          "stat": "область взрыва",
           "affixId": "item_dark_carnival_affix_relic_bombastic_ordnance_aoe",
+          "parameterKey": "aoe_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+40%",
             "+60%"
           ]
@@ -99922,11 +99887,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "explosion damage pct",
+          "stat": "урон от взрыва (от урона копья)",
           "affixId": "item_dark_carnival_affix_relic_boomstick_explosion_damage_pct",
+          "parameterKey": "explosion_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+75%",
             "+100%"
           ]
@@ -99958,21 +99922,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "strength per kill",
+          "stat": "сила за убийство",
           "affixId": "item_dark_carnival_affix_relic_bottomless_gullet_strength_per_kill_barrier_strength_multiplier",
+          "parameterKey": "strength_per_kill",
           "values": [
-            "+0",
-            "+0",
             "+0,25",
             "+0,5"
           ]
         },
         {
-          "stat": "barrier strength multiplier",
+          "stat": "множитель силы для барьера",
           "affixId": "item_dark_carnival_affix_relic_bottomless_gullet_strength_per_kill_barrier_strength_multiplier",
+          "parameterKey": "barrier_strength_multiplier",
           "values": [
-            "+0",
-            "+0",
             "+2,5",
             "+5"
           ]
@@ -100007,51 +99969,46 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "beam duration",
+          "stat": "длительность луча",
           "affixId": "item_dark_carnival_affix_relic_sun_beam_damage",
+          "parameterKey": "beam_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "damage per second",
+          "stat": "урон в секунду",
           "affixId": "item_dark_carnival_affix_relic_sun_beam_damage",
+          "parameterKey": "damage_per_second",
           "values": [
-            "+0",
-            "+0",
             "+40",
             "+60"
           ]
         },
         {
-          "stat": "heal per second",
+          "stat": "лечение в секунду",
           "affixId": "item_dark_carnival_affix_relic_sun_beam_damage",
+          "parameterKey": "heal_per_second",
           "values": [
-            "+0",
-            "+0",
             "+20",
             "+30"
           ]
         },
         {
-          "stat": "str damage pct",
+          "stat": "урон от силы",
           "affixId": "item_dark_carnival_affix_relic_sun_beam_heal",
+          "parameterKey": "str_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+40%",
             "+60%"
           ]
         },
         {
-          "stat": "str heal pct",
+          "stat": "лечение от силы",
           "affixId": "item_dark_carnival_affix_relic_sun_beam_heal",
+          "parameterKey": "str_heal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -100100,11 +100057,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "projectile count",
+          "stat": "огненных шаров",
           "affixId": "item_dark_carnival_affix_relic_brightest_core_fireballs",
+          "parameterKey": "projectile_count",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -100134,23 +100090,21 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "odds factor pct",
+          "stat": "бонусы Overwhelming Odds",
           "affixId": "item_dark_carnival_affix_relic_bronze_legion_emblem_strikes",
+          "parameterKey": "odds_factor_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
         },
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_bronze_legion_emblem_strikes",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−10",
-            "−20"
+            "−10%",
+            "−20%"
           ]
         }
       ],
@@ -100180,31 +100134,28 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "confusion duration pct",
+          "stat": "длительность Confused",
           "affixId": "item_dark_carnival_affix_relic_resounding_gong_duration_attack_speed_damage",
+          "parameterKey": "confusion_duration_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
         },
         {
-          "stat": "confusion attack speed",
+          "stat": "скорость атаки Confused",
           "affixId": "item_dark_carnival_affix_relic_resounding_gong_duration_attack_speed_damage",
+          "parameterKey": "confusion_attack_speed",
           "values": [
-            "+0",
-            "+0",
             "+30",
             "+50"
           ]
         },
         {
-          "stat": "confusion damage pct",
+          "stat": "урон Confused",
           "affixId": "item_dark_carnival_affix_relic_resounding_gong_duration_attack_speed_damage",
+          "parameterKey": "confusion_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
@@ -100243,21 +100194,19 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "heal pct",
+          "stat": "лечение от макс. здоровья в секунду",
           "affixId": "item_dark_carnival_affix_relic_healing_ward_heal",
+          "parameterKey": "heal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+1,5%",
             "+2%"
           ]
         },
         {
-          "stat": "aura radius",
+          "stat": "радиус",
           "affixId": "item_dark_carnival_affix_relic_healing_ward_radius",
+          "parameterKey": "aura_radius",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
@@ -100294,11 +100243,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "torrent storm duration",
+          "stat": "длительность",
           "affixId": "item_dark_carnival_affix_relic_captains_wheel_duration",
+          "parameterKey": "torrent_storm_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -100330,21 +100278,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "solar bind duration",
+          "stat": "длительность Solar Bind",
           "affixId": "item_dark_carnival_affix_relic_celestial_saddle_solar_bind_duration",
+          "parameterKey": "solar_bind_duration",
           "values": [
-            "+0",
-            "+0",
             "+1,5",
             "+2"
           ]
         },
         {
-          "stat": "move speed duration",
+          "stat": "длительность ускорения",
           "affixId": "item_dark_carnival_affix_relic_celestial_saddle_solar_bind_duration",
+          "parameterKey": "move_speed_duration",
           "values": [
-            "+0",
-            "+0",
             "+1,5",
             "+2"
           ]
@@ -100376,41 +100322,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "golem hp",
+          "stat": "здоровье голема",
           "affixId": "item_dark_carnival_affix_relic_chaotic_sacrifice_golem_health",
+          "parameterKey": "golem_hp",
           "values": [
-            "+0",
-            "+0",
             "+1500",
             "+2250"
           ]
         },
         {
-          "stat": "golem health regen",
+          "stat": "восстановление здоровья голема",
           "affixId": "item_dark_carnival_affix_relic_chaotic_sacrifice_golem_health",
+          "parameterKey": "golem_health_regen",
           "values": [
-            "+0",
-            "+0",
             "+10",
             "+15"
           ]
         },
         {
-          "stat": "golem dmg",
+          "stat": "урон от атаки голема",
           "affixId": "item_dark_carnival_affix_relic_chaotic_sacrifice_golem_damage",
+          "parameterKey": "golem_dmg",
           "values": [
-            "+0",
-            "+0",
             "+150",
             "+200"
           ]
         },
         {
-          "stat": "golem armor",
+          "stat": "броня голема",
           "affixId": "item_dark_carnival_affix_relic_chaotic_sacrifice_golem_damage",
+          "parameterKey": "golem_armor",
           "values": [
-            "+0",
-            "+0",
             "+4",
             "+6"
           ]
@@ -100457,23 +100399,21 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus damage pct",
+          "stat": "дополнительный урон",
           "affixId": "item_dark_carnival_affix_relic_chilling_cane_mana_damage",
+          "parameterKey": "bonus_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
         },
         {
-          "stat": "bonus manacost pct",
+          "stat": "доп. расход маны",
           "affixId": "item_dark_carnival_affix_relic_chilling_cane_mana_damage",
+          "parameterKey": "bonus_manacost_pct",
           "values": [
-            "−0%",
-            "−0%",
-            "−10%",
-            "−15%"
+            "+10%",
+            "+15%"
           ]
         }
       ],
@@ -100503,11 +100443,10 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "heal to damage pct",
+          "stat": "урон от лечения",
           "affixId": "item_dark_carnival_affix_relic_purification_damage",
+          "parameterKey": "heal_to_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+50%",
             "+75%"
           ]
@@ -100515,9 +100454,8 @@
         {
           "stat": "радиус",
           "affixId": "item_dark_carnival_affix_relic_purification_radius",
+          "parameterKey": "radius",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
@@ -100554,21 +100492,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus pct per stack",
+          "stat": "скорость и урон за эффект",
           "affixId": "item_dark_carnival_affix_relic_claddish_cutlass_speed_stacks",
+          "parameterKey": "bonus_pct_per_stack",
           "values": [
-            "+0%",
-            "+0%",
             "+2%",
             "+3%"
           ]
         },
         {
-          "stat": "max stacks",
+          "stat": "макс. число эффектов",
           "affixId": "item_dark_carnival_affix_relic_claddish_cutlass_speed_stacks",
+          "parameterKey": "max_stacks",
           "values": [
-            "+0",
-            "+0",
             "+5",
             "+10"
           ]
@@ -100603,31 +100539,28 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "dodge chance pct",
+          "stat": "шанс",
           "affixId": "item_dark_carnival_affix_relic_clasureme_cloak_chance",
+          "parameterKey": "dodge_chance_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+5%",
             "+10%"
           ]
         },
         {
-          "stat": "speed duration",
+          "stat": "длительность",
           "affixId": "item_dark_carnival_affix_relic_clasureme_cloak_chance",
+          "parameterKey": "speed_duration",
           "values": [
-            "+0",
-            "+0",
             "+0,25",
             "+0,5"
           ]
         },
         {
-          "stat": "movement speed",
+          "stat": "скорость передвижения",
           "affixId": "item_dark_carnival_affix_relic_clasureme_cloak_chance",
+          "parameterKey": "movement_speed",
           "values": [
-            "+0",
-            "+0",
             "+300",
             "+400"
           ]
@@ -100660,11 +100593,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "extra bombs",
+          "stat": "доп. бомб",
           "affixId": "item_dark_carnival_affix_relic_cluster_charge_bombs",
+          "parameterKey": "extra_bombs",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -100697,21 +100629,18 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "ring count",
+          "stat": "стен",
           "affixId": "item_dark_carnival_affix_relic_colosseum_ring_count",
+          "parameterKey": "ring_count",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+1"
           ]
         },
         {
-          "stat": "bonus duration",
+          "stat": "доп. длительность",
           "affixId": "item_dark_carnival_affix_relic_colosseum_ring_count",
+          "parameterKey": "bonus_duration",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -100742,11 +100671,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "trooper count",
+          "stat": "пехотинцев",
           "affixId": "item_dark_carnival_affix_relic_commanders_warhorn_troopers",
+          "parameterKey": "trooper_count",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -100780,21 +100708,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "tree distance",
+          "stat": "расстояние между деревьями",
           "affixId": "item_dark_carnival_affix_relic_conifer_caltrops_distance",
+          "parameterKey": "tree_distance",
           "values": [
-            "+0",
-            "+0",
             "+10",
             "+20"
           ]
         },
         {
-          "stat": "acorn bounce pct",
+          "stat": "отскоков Acorn Shot",
           "affixId": "item_dark_carnival_affix_relic_conifer_caltrops_distance",
+          "parameterKey": "acorn_bounce_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+13%",
             "+25%"
           ]
@@ -100826,11 +100752,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "heal amount",
+          "stat": "величина лечения",
           "affixId": "item_dark_carnival_affix_relic_damathryx_belt_heal",
+          "parameterKey": "heal_amount",
           "values": [
-            "+0",
-            "+0",
             "+0,5",
             "+1"
           ]
@@ -100860,11 +100785,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bounce strength pct",
+          "stat": "сила отскока",
           "affixId": "item_dark_carnival_affix_relic_deadeye_flintlocks_bounce_strength",
+          "parameterKey": "bounce_strength_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
@@ -100893,11 +100817,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "barrier per weave stack",
+          "stat": "барьер за эффект Weave",
           "affixId": "item_dark_carnival_affix_relic_dezun_charm_barrier",
+          "parameterKey": "barrier_per_weave_stack",
           "values": [
-            "+0",
-            "+0",
             "+6",
             "+8"
           ]
@@ -100927,21 +100850,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "cleave distance",
+          "stat": "дальность прорубания",
           "affixId": "item_dark_carnival_affix_relic_dimensional_blade_cleave_size",
+          "parameterKey": "cleave_distance",
           "values": [
-            "+0",
-            "+0",
             "+200",
             "+300"
           ]
         },
         {
-          "stat": "cleave ending width",
+          "stat": "конечная ширина прорубания",
           "affixId": "item_dark_carnival_affix_relic_dimensional_blade_cleave_size",
+          "parameterKey": "cleave_ending_width",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
@@ -100973,21 +100894,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "stacks applied",
+          "stat": "эффектов Fury Swipes",
           "affixId": "item_dark_carnival_affix_relic_dirty_claws_stacks_applied",
+          "parameterKey": "stacks_applied",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
         },
         {
-          "stat": "spell lifesteal pct",
+          "stat": "вампиризм заклинаниями Earthshock",
           "affixId": "item_dark_carnival_affix_relic_dirty_claws_stacks_applied",
+          "parameterKey": "spell_lifesteal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+6%",
             "+12%"
           ]
@@ -101018,20 +100937,20 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus damage",
+          "stat": "дополнительный урон",
           "affixId": "item_dark_carnival_affix_relic_double_bubble_bonus_charges",
+          "parameterKey": "bonus_damage",
           "values": [
-            "+0",
             "+10",
             "+20",
             "+30"
           ]
         },
         {
-          "stat": "bonus attack range",
+          "stat": "дальность атаки",
           "affixId": "item_dark_carnival_affix_relic_double_bubble_bonus_charges",
+          "parameterKey": "bonus_attack_range",
           "values": [
-            "+0",
             "+10",
             "+20",
             "+30"
@@ -101065,11 +100984,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus charges",
+          "stat": "зарядов",
           "affixId": "item_dark_carnival_affix_relic_dragon_shells_charges",
+          "parameterKey": "bonus_charges",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -101102,21 +101020,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus cast range",
+          "stat": "доп. дальность применения",
           "affixId": "item_dark_carnival_affix_relic_dancing_dragon_cast_range",
+          "parameterKey": "bonus_cast_range",
           "values": [
-            "+0",
-            "+0",
             "+250",
             "+500"
           ]
         },
         {
-          "stat": "light strike array pct",
+          "stat": "сила Light Strike Array",
           "affixId": "item_dark_carnival_affix_relic_dancing_dragon_cast_range",
+          "parameterKey": "light_strike_array_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
@@ -101148,11 +101064,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "attack speed per attack",
+          "stat": "скорость атаки за атаку",
           "affixId": "item_dark_carnival_affix_relic_drum_magazine_attack_speed",
+          "parameterKey": "attack_speed_per_attack",
           "values": [
-            "+0",
-            "+0",
             "+20",
             "+30"
           ]
@@ -101181,11 +101096,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "damage per creep",
+          "stat": "урон за крипа",
           "affixId": "item_dark_carnival_affix_relic_executioners_whetstone_damage_per_creep",
+          "parameterKey": "damage_per_creep",
           "values": [
-            "+0",
-            "+0",
             "+10",
             "+20"
           ]
@@ -101214,33 +101128,30 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "mine damage",
+          "stat": "урон мины",
           "affixId": "item_dark_carnival_affix_relic_proximity_mine_damage",
+          "parameterKey": "mine_damage",
           "values": [
-            "+0",
-            "+0",
             "+150",
             "+200"
           ]
         },
         {
-          "stat": "magic resist reduction",
+          "stat": "снижение сопротивления магии",
           "affixId": "item_dark_carnival_affix_relic_proximity_mine_damage",
+          "parameterKey": "magic_resist_reduction",
           "values": [
-            "−0%",
-            "−0%",
-            "−7%",
-            "−10%"
+            "+7%",
+            "+10%"
           ]
         },
         {
-          "stat": "distance per mine",
+          "stat": "расстояние на мину",
           "affixId": "item_dark_carnival_affix_relic_proximity_mine_frequency",
+          "parameterKey": "distance_per_mine",
           "values": [
-            "+0",
-            "+0",
-            "+20",
-            "+40"
+            "−20",
+            "−40"
           ]
         }
       ],
@@ -101284,11 +101195,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus damage amp pct",
+          "stat": "усиление урона за эффект",
           "affixId": "item_dark_carnival_affix_relic_false_prophets_manuscripts_damage_amp",
+          "parameterKey": "bonus_damage_amp_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
@@ -101319,10 +101229,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "reflect damage pct",
+          "stat": "отраженный урон",
           "affixId": "item_dark_carnival_affix_relic_fatespinners_threads_reflect_damage_pct",
+          "parameterKey": "reflect_damage_pct",
           "values": [
-            "+0%",
             "+50%",
             "+75%",
             "+100%"
@@ -101354,41 +101264,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "damage block",
+          "stat": "блок урона",
           "affixId": "item_dark_carnival_affix_relic_kraken_shell_block",
+          "parameterKey": "damage_block",
           "values": [
-            "+0",
-            "+0",
             "+15",
             "+20"
           ]
         },
         {
-          "stat": "damage cleanse",
+          "stat": "урон на развеивание",
           "affixId": "item_dark_carnival_affix_relic_kraken_shell_block",
+          "parameterKey": "damage_cleanse",
           "values": [
-            "+0",
-            "+0",
             "+12",
             "+15"
           ]
         },
         {
-          "stat": "fish damage block",
+          "stat": "блок урона за рыбу",
           "affixId": "item_dark_carnival_affix_relic_kraken_shell_fish",
+          "parameterKey": "fish_damage_block",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
         },
         {
-          "stat": "fish attack range",
+          "stat": "дальность атаки за рыбу",
           "affixId": "item_dark_carnival_affix_relic_kraken_shell_fish",
+          "parameterKey": "fish_attack_range",
           "values": [
-            "+0",
-            "+0",
             "+3",
             "+5"
           ]
@@ -101430,21 +101336,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "damage pct",
+          "stat": "урон Shrapnel",
           "affixId": "item_dark_carnival_affix_relic_flak_bombs_damage_pct_stun_duration",
+          "parameterKey": "damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+35%",
             "+50%"
           ]
         },
         {
-          "stat": "stun duration",
+          "stat": "длительность оглушения",
           "affixId": "item_dark_carnival_affix_relic_flak_bombs_damage_pct_stun_duration",
+          "parameterKey": "stun_duration",
           "values": [
-            "+0",
-            "+0",
             "+0,75",
             "+1"
           ]
@@ -101476,10 +101380,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "efficacy pct",
+          "stat": "эффективность Purifying Flames",
           "affixId": "item_dark_carnival_affix_relic_pyromancers_flint_efficacy_pct",
+          "parameterKey": "efficacy_pct",
           "values": [
-            "+0%",
             "+15%",
             "+25%",
             "+35%"
@@ -101509,11 +101413,10 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "katana bleed attack damage pct",
+          "stat": "урон от кровотечения в секунду",
           "affixId": "item_dark_carnival_affix_relic_kazurai_katana_bleed",
+          "parameterKey": "katana_bleed_attack_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+3%",
             "+4%"
           ]
@@ -101543,21 +101446,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "push damage multiplier",
+          "stat": "множитель урона",
           "affixId": "item_dark_carnival_affix_relic_flux_repulsor_push_damage_multiplier",
+          "parameterKey": "push_damage_multiplier",
           "values": [
-            "+0",
-            "+0",
             "+0,75",
             "+1,0"
           ]
         },
         {
-          "stat": "bonus knockback radius",
+          "stat": "радиус отбрасывания",
           "affixId": "item_dark_carnival_affix_relic_flux_repulsor_push_damage_multiplier",
+          "parameterKey": "bonus_knockback_radius",
           "values": [
-            "+0",
-            "+0",
             "+50",
             "+75"
           ]
@@ -101588,11 +101489,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "max charges",
+          "stat": "макс. доп. разбегов",
           "affixId": "item_dark_carnival_affix_relic_frenzied_whistle_charges",
+          "parameterKey": "max_charges",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -101623,31 +101523,28 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "burst damage",
+          "stat": "урон Bullbelly Blitz",
           "affixId": "item_dark_carnival_affix_relic_froglings_damage",
+          "parameterKey": "burst_damage",
           "values": [
-            "+0",
-            "+0",
             "+45",
             "+60"
           ]
         },
         {
-          "stat": "movespeed bonus burst",
+          "stat": "доп. скорость передвижения",
           "affixId": "item_dark_carnival_affix_relic_froglings_support",
+          "parameterKey": "movespeed_bonus_burst",
           "values": [
-            "+0%",
-            "+0%",
-            "+6%",
-            "+8%"
+            "+6",
+            "+8"
           ]
         },
         {
-          "stat": "heal burst",
+          "stat": "лечение Island Elixir",
           "affixId": "item_dark_carnival_affix_relic_froglings_support",
+          "parameterKey": "heal_burst",
           "values": [
-            "+0",
-            "+0",
             "+30",
             "+40"
           ]
@@ -101695,11 +101592,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "damage pct per strength step",
+          "stat": "урон за ступень",
           "affixId": "item_dark_carnival_affix_relic_frogling_flippers_damage_pct_per_strength_step",
+          "parameterKey": "damage_pct_per_strength_step",
           "values": [
-            "+0%",
-            "+0%",
             "+0,5%",
             "+1%"
           ]
@@ -101729,41 +101625,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "slow pct",
+          "stat": "замедление за эффект",
           "affixId": "item_dark_carnival_affix_relic_frostbite_skull_slow",
+          "parameterKey": "slow_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+2%",
             "+3%"
           ]
         },
         {
-          "stat": "длительность",
+          "stat": "длительность эффекта",
           "affixId": "item_dark_carnival_affix_relic_frostbite_skull_slow",
+          "parameterKey": "duration",
           "values": [
-            "+0",
-            "+0",
             "+1,5",
             "+2"
           ]
         },
         {
-          "stat": "base damage",
+          "stat": "урон в секунду",
           "affixId": "item_dark_carnival_affix_relic_frostbite_skull_damage",
+          "parameterKey": "base_damage",
           "values": [
-            "+0",
-            "+0",
             "+7",
             "+10"
           ]
         },
         {
-          "stat": "int damage pct",
+          "stat": "урон от интеллекта",
           "affixId": "item_dark_carnival_affix_relic_frostbite_skull_damage",
+          "parameterKey": "int_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+2,5%",
             "+5%"
           ]
@@ -101803,11 +101695,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "nova damage pct",
+          "stat": "барьер от урона",
           "affixId": "item_dark_carnival_affix_relic_frosty_locket_damage",
+          "parameterKey": "nova_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
@@ -101837,62 +101728,53 @@
       "cost": 5200,
       "augments": [
         {
-          "stat": "movespeed",
+          "stat": "скорость передвижения",
           "affixId": "item_dark_carnival_affix_relic_tether_speed_restore",
+          "parameterKey": "movespeed",
           "values": [
-            "+0%",
-            "+0%",
             "+6%",
             "+8%"
           ]
         },
         {
-          "stat": "tether heal amp",
+          "stat": "передаваемые здоровье и мана",
           "affixId": "item_dark_carnival_affix_relic_tether_speed_restore",
+          "parameterKey": "tether_heal_amp",
           "values": [
-            "+0%",
-            "+0%",
             "+40%",
             "+60%"
           ]
         },
         {
-          "stat": "tether mana amp",
+          "stat": "передаваемая мана",
           "affixId": "item_dark_carnival_affix_relic_tether_speed_restore",
+          "parameterKey": "tether_mana_amp",
           "values": [
-            "−0",
-            "−0",
-            "−40",
-            "−60"
+            "+40",
+            "+60"
           ]
         },
         {
-          "stat": "max tethers",
+          "stat": "макс. связей",
           "affixId": "item_dark_carnival_affix_relic_tether_reach",
+          "parameterKey": "max_tethers",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+1"
           ]
         },
         {
-          "stat": "auto tether radius",
+          "stat": "радиус связи",
           "affixId": "item_dark_carnival_affix_relic_tether_reach",
+          "parameterKey": "auto_tether_radius",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+100"
           ]
         },
         {
-          "stat": "радиус",
+          "stat": "расстояние разрыва",
           "affixId": "item_dark_carnival_affix_relic_tether_reach",
+          "parameterKey": "radius",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+100"
           ]
         }
@@ -101940,31 +101822,28 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "урон атаки",
+          "stat": "урон от атаки",
           "affixId": "item_dark_carnival_affix_relic_emberfall_gauntlets_attack_damage_burn_duration",
+          "parameterKey": "attack_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
         },
         {
-          "stat": "bonus burn duration",
+          "stat": "доп. длительность горения",
           "affixId": "item_dark_carnival_affix_relic_emberfall_gauntlets_attack_damage_burn_duration",
+          "parameterKey": "bonus_burn_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "bonus alacrity duration",
+          "stat": "доп. длительность Alacrity",
           "affixId": "item_dark_carnival_affix_relic_emberfall_gauntlets_attack_damage_burn_duration",
+          "parameterKey": "bonus_alacrity_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -102002,21 +101881,19 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "attack speed per stack",
+          "stat": "скорость атаки за эффект",
           "affixId": "item_dark_carnival_affix_relic_gatling_core_attack_speed",
+          "parameterKey": "attack_speed_per_stack",
           "values": [
-            "+0",
-            "+0",
             "+15",
             "+20"
           ]
         },
         {
-          "stat": "max stacks",
+          "stat": "макс. число эффектов",
           "affixId": "item_dark_carnival_affix_relic_gatling_core_stacks",
+          "parameterKey": "max_stacks",
           "values": [
-            "+0",
-            "+0",
             "+7",
             "+10"
           ]
@@ -102055,13 +101932,12 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "mana leech from spells",
+          "stat": "похищение маны",
           "affixId": "item_dark_carnival_affix_relic_gorgons_gem_mana_leech",
+          "parameterKey": "mana_leech_from_spells",
           "values": [
-            "−0%",
-            "−0%",
-            "−10%",
-            "−15%"
+            "+10%",
+            "+15%"
           ]
         }
       ],
@@ -102089,42 +101965,36 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "curiosity modifier amp",
+          "stat": "длительность положительных и негативных эффектов за любопытство",
           "affixId": "item_dark_carnival_affix_relic_curiosity_amp",
+          "parameterKey": "curiosity_modifier_amp",
           "values": [
-            "+0%",
-            "+0%",
             "+0,4%",
             "+0,5%"
           ]
         },
         {
-          "stat": "curiosity aoe bonus",
+          "stat": "бонус к области действия за любопытство",
           "affixId": "item_dark_carnival_affix_relic_curiosity_amp",
+          "parameterKey": "curiosity_aoe_bonus",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
         },
         {
-          "stat": "curiosity per cast",
+          "stat": "любопытство за применение",
           "affixId": "item_dark_carnival_affix_relic_curiosity_gain",
+          "parameterKey": "curiosity_per_cast",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+1"
           ]
         },
         {
-          "stat": "curiosity per captain kill",
+          "stat": "постоянное любопытство за убийство капитана",
           "affixId": "item_dark_carnival_affix_relic_curiosity_gain",
+          "parameterKey": "curiosity_per_captain_kill",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+1"
           ]
         }
@@ -102167,11 +102037,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "max health heal pct",
+          "stat": "лечение от макс. здоровья за убийство",
           "affixId": "item_dark_carnival_affix_relic_gravediggers_cloak_heal",
+          "parameterKey": "max_health_heal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+0,5%",
             "+1%"
           ]
@@ -102200,41 +102069,35 @@
       "cost": 5200,
       "augments": [
         {
-          "stat": "zombie count",
+          "stat": "зомби",
           "affixId": "item_dark_carnival_affix_relic_gummy_vitamin_zombies",
+          "parameterKey": "zombie_count",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+1"
           ]
         },
         {
-          "stat": "zombie duration",
+          "stat": "время жизни зомби",
           "affixId": "item_dark_carnival_affix_relic_gummy_vitamin_zombies",
+          "parameterKey": "zombie_duration",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+1"
           ]
         },
         {
-          "stat": "zombie damage",
+          "stat": "урон зомби",
           "affixId": "item_dark_carnival_affix_relic_gummy_vitamin_damage",
+          "parameterKey": "zombie_damage",
           "values": [
-            "+0",
-            "+0",
             "+15",
             "+20"
           ]
         },
         {
-          "stat": "zombie damage strength pct",
+          "stat": "урон зомби от силы",
           "affixId": "item_dark_carnival_affix_relic_gummy_vitamin_damage",
+          "parameterKey": "zombie_damage_strength_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+5%",
             "+10%"
           ]
@@ -102276,11 +102139,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "rebash chance pct",
+          "stat": "шанс повторного оглушающего удара",
           "affixId": "item_dark_carnival_affix_relic_heavy_dice_chance",
+          "parameterKey": "rebash_chance_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+15%",
             "+20%"
           ]
@@ -102309,11 +102171,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "trigger chance",
+          "stat": "шанс срабатывания",
           "affixId": "item_dark_carnival_affix_relic_hexbloom_orchid_chance",
+          "parameterKey": "trigger_chance",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+25%"
           ]
@@ -102344,21 +102205,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "duration per kill",
+          "stat": "длительность за убийство",
           "affixId": "item_dark_carnival_affix_relic_hypnotic_salts_duration_per_kill",
+          "parameterKey": "duration_per_kill",
           "values": [
-            "+0",
-            "+0",
             "+0,05",
             "+0,1"
           ]
         },
         {
-          "stat": "duration per captain kill",
+          "stat": "длительность за убийство капитана",
           "affixId": "item_dark_carnival_affix_relic_hypnotic_salts_duration_per_kill",
+          "parameterKey": "duration_per_captain_kill",
           "values": [
-            "+0",
-            "+0",
             "+1,5",
             "+2"
           ]
@@ -102390,11 +102249,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bash effectiveness pct",
+          "stat": "эффективность оглушающего удара",
           "affixId": "item_dark_carnival_affix_relic_imperators_regalia_effectiveness",
+          "parameterKey": "bash_effectiveness_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+18%",
             "+24%"
           ]
@@ -102427,11 +102285,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "movement slow pct",
+          "stat": "замедление передвижения",
           "affixId": "item_dark_carnival_affix_relic_ishkafels_kaleidoscope_slow",
+          "parameterKey": "movement_slow_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+20%"
           ]
@@ -102463,29 +102320,26 @@
         {
           "stat": "вампиризм",
           "affixId": "item_dark_carnival_affix_relic_jaw_of_the_vile_lifesteal",
+          "parameterKey": "lifesteal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+7%",
             "+9%"
           ]
         },
         {
-          "stat": "health per captain kill",
+          "stat": "макс. здоровье за капитана",
           "affixId": "item_dark_carnival_affix_relic_jaw_of_the_vile_health",
+          "parameterKey": "health_per_captain_kill",
           "values": [
-            "+0",
-            "+0",
             "+4",
             "+5"
           ]
         },
         {
-          "stat": "health per creep kills",
+          "stat": "макс. здоровье за убийства крипов",
           "affixId": "item_dark_carnival_affix_relic_jaw_of_the_vile_health",
+          "parameterKey": "health_per_creep_kills",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -102524,41 +102378,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "turret count",
+          "stat": "турелей",
           "affixId": "item_dark_carnival_affix_relic_deploy_turrets_turrets",
+          "parameterKey": "turret_count",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
         },
         {
-          "stat": "turret duration",
+          "stat": "время жизни турели",
           "affixId": "item_dark_carnival_affix_relic_deploy_turrets_turrets",
+          "parameterKey": "turret_duration",
           "values": [
-            "+0",
-            "+0",
             "+5",
             "+6"
           ]
         },
         {
-          "stat": "missile damage",
+          "stat": "урон ракеты",
           "affixId": "item_dark_carnival_affix_relic_deploy_turrets_damage",
+          "parameterKey": "missile_damage",
           "values": [
-            "+0",
-            "+0",
             "+45",
             "+60"
           ]
         },
         {
-          "stat": "missile spawn interval",
+          "stat": "интервал ракет",
           "affixId": "item_dark_carnival_affix_relic_deploy_turrets_damage",
+          "parameterKey": "missile_spawn_interval",
           "values": [
-            "+0",
-            "+0",
             "+12",
             "+15"
           ]
@@ -102616,21 +102466,19 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "explosion pct",
+          "stat": "урон от атрибутов",
           "affixId": "item_dark_carnival_affix_relic_caustic_finale_damage",
+          "parameterKey": "explosion_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+5%",
             "+10%"
           ]
         },
         {
-          "stat": "радиус",
+          "stat": "радиус взрыва",
           "affixId": "item_dark_carnival_affix_relic_caustic_finale_radius",
+          "parameterKey": "radius",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
@@ -102668,21 +102516,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "вампиризм",
+          "stat": "вампиризм Grappling Claw",
           "affixId": "item_dark_carnival_affix_relic_kraws_old_faithful_slash",
+          "parameterKey": "lifesteal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
         },
         {
-          "stat": "image radius pct",
+          "stat": "сила Raptor Dance",
           "affixId": "item_dark_carnival_affix_relic_kraws_old_faithful_slash",
+          "parameterKey": "image_radius_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
@@ -102717,11 +102563,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "scepter bonus damage",
+          "stat": "доп. урон солдата",
           "affixId": "item_dark_carnival_affix_relic_legion_standard_scepter_bonus_damage",
+          "parameterKey": "scepter_bonus_damage",
           "values": [
-            "+0",
-            "+0",
             "+75",
             "+100"
           ]
@@ -102757,21 +102602,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "barrier pct",
+          "stat": "сила барьера",
           "affixId": "item_dark_carnival_affix_relic_lifeline_chain_barrier",
+          "parameterKey": "barrier_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
         },
         {
-          "stat": "barrier duration",
+          "stat": "длительность барьера",
           "affixId": "item_dark_carnival_affix_relic_lifeline_chain_barrier",
+          "parameterKey": "barrier_duration",
           "values": [
-            "+0",
-            "+0",
             "+3",
             "+5"
           ]
@@ -102802,31 +102645,28 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "max mana pct damage",
+          "stat": "урон от макс. маны",
           "affixId": "item_dark_carnival_affix_relic_overload_damage",
+          "parameterKey": "max_mana_pct_damage",
           "values": [
-            "−0%",
-            "−0%",
-            "−8%",
-            "−10%"
+            "+8%",
+            "+10%"
           ]
         },
         {
-          "stat": "overload aoe",
+          "stat": "радиус",
           "affixId": "item_dark_carnival_affix_relic_overload_area",
+          "parameterKey": "overload_aoe",
           "values": [
-            "+0",
-            "+0",
             "+70",
             "+100"
           ]
         },
         {
-          "stat": "charges per cast",
+          "stat": "атак",
           "affixId": "item_dark_carnival_affix_relic_overload_area",
+          "parameterKey": "charges_per_cast",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -102866,9 +102706,8 @@
         {
           "stat": "урон",
           "affixId": "item_dark_carnival_affix_relic_shukuchi_damage",
+          "parameterKey": "damage",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
@@ -102876,9 +102715,8 @@
         {
           "stat": "длительность",
           "affixId": "item_dark_carnival_affix_relic_shukuchi_duration",
+          "parameterKey": "duration",
           "values": [
-            "+0",
-            "+0",
             "+1,5",
             "+2"
           ]
@@ -102921,21 +102759,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "heal pct",
+          "stat": "лечение",
           "affixId": "item_dark_carnival_affix_relic_medic_spring_heal",
+          "parameterKey": "heal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
         },
         {
-          "stat": "bonus cast range",
+          "stat": "доп. дальность применения",
           "affixId": "item_dark_carnival_affix_relic_medic_spring_heal",
+          "parameterKey": "bonus_cast_range",
           "values": [
-            "+0",
-            "+0",
             "+200",
             "+400"
           ]
@@ -102967,23 +102803,21 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "magic resist reduction",
+          "stat": "снижение сопротивления магии",
           "affixId": "item_dark_carnival_affix_relic_miasma_fang_magic_resist_reduction",
+          "parameterKey": "magic_resist_reduction",
           "values": [
-            "−0%",
-            "−0%",
-            "−10%",
-            "−15%"
+            "+10%",
+            "+15%"
           ]
         },
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_miasma_fang_magic_resist_reduction",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−20",
-            "−30"
+            "−20%",
+            "−30%"
           ]
         }
       ],
@@ -103015,31 +102849,28 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus duration",
+          "stat": "доп. длительность",
           "affixId": "item_dark_carnival_affix_relic_miniature_igloo_duration_heal",
+          "parameterKey": "bonus_duration",
           "values": [
-            "+0",
-            "+0",
             "+0,5",
             "+1"
           ]
         },
         {
-          "stat": "heal pct",
+          "stat": "лечение",
           "affixId": "item_dark_carnival_affix_relic_miniature_igloo_duration_heal",
+          "parameterKey": "heal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
         },
         {
-          "stat": "counter duration pct",
+          "stat": "длительность ответного Frostbite",
           "affixId": "item_dark_carnival_affix_relic_miniature_igloo_duration_heal",
+          "parameterKey": "counter_duration_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
@@ -103072,11 +102903,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "damage per kill pct",
+          "stat": "урон за убийство",
           "affixId": "item_dark_carnival_affix_relic_moonlit_fletching_chance",
+          "parameterKey": "damage_per_kill_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+2%",
             "+3%"
           ]
@@ -103105,11 +102935,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "magic resistance",
+          "stat": "сопротивление магии",
           "affixId": "item_dark_carnival_affix_relic_moonstrider_saddle_magic_resistance",
+          "parameterKey": "magic_resistance",
           "values": [
-            "+0%",
-            "+0%",
             "+8%",
             "+12%"
           ]
@@ -103140,11 +102969,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "урон атаки",
+          "stat": "урон от горения",
           "affixId": "item_dark_carnival_affix_relic_napalm_array_damage",
+          "parameterKey": "attack_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+40%"
           ]
@@ -103152,9 +102980,8 @@
         {
           "stat": "длительность следа",
           "affixId": "item_dark_carnival_affix_relic_napalm_array_damage",
+          "parameterKey": "trail_duration",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -103162,10 +102989,8 @@
         {
           "stat": "атак с напалмом",
           "affixId": "item_dark_carnival_affix_relic_napalm_array_damage",
+          "parameterKey": "napalm_volleys",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+1"
           ]
         }
@@ -103199,21 +103024,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "health pct",
+          "stat": "суммарное здоровье",
           "affixId": "item_dark_carnival_affix_relic_nesting_urn_health_pct_damage_pct",
+          "parameterKey": "health_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+2%",
             "+4%"
           ]
         },
         {
-          "stat": "damage pct",
+          "stat": "суммарный урон",
           "affixId": "item_dark_carnival_affix_relic_nesting_urn_health_pct_damage_pct",
+          "parameterKey": "damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+2%",
             "+4%"
           ]
@@ -103246,31 +103069,28 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "bounces",
+          "stat": "отскоков",
           "affixId": "item_dark_carnival_affix_relic_moon_glaive_bounces",
+          "parameterKey": "bounces",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "damage reduction percent",
+          "stat": "потеря урона за отскок",
           "affixId": "item_dark_carnival_affix_relic_moon_glaive_falloff",
+          "parameterKey": "damage_reduction_percent",
           "values": [
-            "−0%",
-            "−0%",
             "−8%",
             "−10%"
           ]
         },
         {
-          "stat": "дальность",
+          "stat": "радиус отскока",
           "affixId": "item_dark_carnival_affix_relic_moon_glaive_falloff",
+          "parameterKey": "range",
           "values": [
-            "+0",
-            "+0",
             "+75",
             "+100"
           ]
@@ -103308,41 +103128,37 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "stun duration",
+          "stat": "длительность оглушения",
           "affixId": "item_dark_carnival_affix_relic_nishai_totem_stun_damage",
+          "parameterKey": "stun_duration",
           "values": [
-            "+0",
-            "+0",
             "+0,2",
             "+0,3"
           ]
         },
         {
-          "stat": "aftershock damage",
+          "stat": "урон при оглушении",
           "affixId": "item_dark_carnival_affix_relic_nishai_totem_stun_damage",
+          "parameterKey": "aftershock_damage",
           "values": [
-            "+0",
-            "+0",
             "+70",
             "+90"
           ]
         },
         {
-          "stat": "body damage",
+          "stat": "урон отбрасывания",
           "affixId": "item_dark_carnival_affix_relic_nishai_totem_launch_damage",
+          "parameterKey": "body_damage",
           "values": [
-            "+0",
-            "+0",
             "+75",
             "+100"
           ]
         },
         {
-          "stat": "body str damage pct",
+          "stat": "урон отбрасывания от силы",
           "affixId": "item_dark_carnival_affix_relic_nishai_totem_launch_damage",
+          "parameterKey": "body_str_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
@@ -103386,21 +103202,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "soul attack speed",
+          "stat": "скорость атаки души",
           "affixId": "item_dark_carnival_affix_relic_nothl_sigil_attack_speed_lifesteal",
+          "parameterKey": "soul_attack_speed",
           "values": [
-            "+0",
-            "+0",
             "+25",
             "+30"
           ]
         },
         {
-          "stat": "soul lifesteal pct",
+          "stat": "вампиризм души",
           "affixId": "item_dark_carnival_affix_relic_nothl_sigil_attack_speed_lifesteal",
+          "parameterKey": "soul_lifesteal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+9%",
             "+12%"
           ]
@@ -103431,21 +103245,19 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "burn damage per stack",
+          "stat": "урон от горения за эффект",
           "affixId": "item_dark_carnival_affix_relic_berserkers_blood_burn",
+          "parameterKey": "burn_damage_per_stack",
           "values": [
-            "+0",
-            "+0",
             "+9",
             "+12"
           ]
         },
         {
-          "stat": "health regen per strength pct",
+          "stat": "восстановление здоровья от силы",
           "affixId": "item_dark_carnival_affix_relic_berserkers_blood_regen",
+          "parameterKey": "health_regen_per_strength_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+2%",
             "+3%"
           ]
@@ -103483,31 +103295,28 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "bonus armor",
+          "stat": "броня за рост",
           "affixId": "item_dark_carnival_affix_relic_old_pebble_defense",
+          "parameterKey": "bonus_armor",
           "values": [
-            "+0",
-            "+0",
             "+0,75",
             "+1"
           ]
         },
         {
-          "stat": "move speed",
+          "stat": "скорость передвижения за рост",
           "affixId": "item_dark_carnival_affix_relic_old_pebble_defense",
+          "parameterKey": "move_speed",
           "values": [
-            "+0",
-            "+0",
             "+3",
             "+4"
           ]
         },
         {
-          "stat": "bonus damage",
+          "stat": "базовый урон за рост",
           "affixId": "item_dark_carnival_affix_relic_old_pebble_damage",
+          "parameterKey": "bonus_damage",
           "values": [
-            "+0",
-            "+0",
             "+15",
             "+20"
           ]
@@ -103548,41 +103357,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "base damage",
+          "stat": "базовый урон",
           "affixId": "item_dark_carnival_affix_relic_lightning_hands_damage",
+          "parameterKey": "base_damage",
           "values": [
-            "+0",
-            "+0",
             "+10",
             "+20"
           ]
         },
         {
-          "stat": "int damage pct",
+          "stat": "урон от интеллекта",
           "affixId": "item_dark_carnival_affix_relic_lightning_hands_damage",
+          "parameterKey": "int_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
         },
         {
-          "stat": "proc chance pct",
+          "stat": "шанс",
           "affixId": "item_dark_carnival_affix_relic_lightning_hands_damage",
+          "parameterKey": "proc_chance_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+5%",
             "+10%"
           ]
         },
         {
-          "stat": "jump count",
+          "stat": "отскоков",
           "affixId": "item_dark_carnival_affix_relic_lightning_hands_jumps",
+          "parameterKey": "jump_count",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+4"
           ]
@@ -103590,9 +103395,8 @@
         {
           "stat": "радиус",
           "affixId": "item_dark_carnival_affix_relic_lightning_hands_jumps",
+          "parameterKey": "radius",
           "values": [
-            "+0",
-            "+0",
             "+50",
             "+75"
           ]
@@ -103635,41 +103439,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "health threshold",
+          "stat": "порог здоровья",
           "affixId": "item_dark_carnival_affix_relic_oyo_malt_draught_threshold_status_resist",
+          "parameterKey": "health_threshold",
           "values": [
-            "+0%",
-            "+0%",
             "+8%",
             "+10%"
           ]
         },
         {
-          "stat": "status resist",
+          "stat": "доп. сопротивление эффектам",
           "affixId": "item_dark_carnival_affix_relic_oyo_malt_draught_threshold_status_resist",
+          "parameterKey": "status_resist",
           "values": [
-            "+0%",
-            "+0%",
             "+15%",
             "+20%"
           ]
         },
         {
-          "stat": "max hp regen",
+          "stat": "восстановление от макс. здоровья",
           "affixId": "item_dark_carnival_affix_relic_oyo_malt_draught_regen_speed",
+          "parameterKey": "max_hp_regen",
           "values": [
-            "+0%",
-            "+0%",
             "+1,5%",
             "+2%"
           ]
         },
         {
-          "stat": "max speed",
+          "stat": "скорость передвижения",
           "affixId": "item_dark_carnival_affix_relic_oyo_malt_draught_regen_speed",
+          "parameterKey": "max_speed",
           "values": [
-            "+0%",
-            "+0%",
             "+15%",
             "+20%"
           ]
@@ -103711,21 +103511,19 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "heal percent",
+          "stat": "лечение от урона атаки",
           "affixId": "item_dark_carnival_affix_relic_healing_hammer_heal",
+          "parameterKey": "heal_percent",
           "values": [
-            "+0%",
-            "+0%",
             "+50%",
             "+75%"
           ]
         },
         {
-          "stat": "bonus pure damage pct",
+          "stat": "чистый урон от урона атаки",
           "affixId": "item_dark_carnival_affix_relic_healing_hammer_damage",
+          "parameterKey": "bonus_pure_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
@@ -103762,31 +103560,28 @@
       "cost": 5200,
       "augments": [
         {
-          "stat": "burn damage per second",
+          "stat": "урон от горения в секунду",
           "affixId": "item_dark_carnival_affix_relic_supernova_burn",
+          "parameterKey": "burn_damage_per_second",
           "values": [
-            "+0",
-            "+0",
             "+20",
             "+40"
           ]
         },
         {
-          "stat": "stun duration",
+          "stat": "длительность оглушения",
           "affixId": "item_dark_carnival_affix_relic_supernova_egg",
+          "parameterKey": "stun_duration",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+1,5"
           ]
         },
         {
-          "stat": "egg attacks",
+          "stat": "сегменты здоровья",
           "affixId": "item_dark_carnival_affix_relic_supernova_egg",
+          "parameterKey": "egg_attacks",
           "values": [
-            "+0",
-            "+0",
             "+4",
             "+6"
           ]
@@ -103827,11 +103622,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus attack speed",
+          "stat": "скорость атаки",
           "affixId": "item_dark_carnival_affix_relic_planeshifting_gauntlets_attack_speed",
+          "parameterKey": "bonus_attack_speed",
           "values": [
-            "+0",
-            "+0",
             "+30",
             "+40"
           ]
@@ -103862,11 +103656,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "illusion duration",
+          "stat": "время жизни иллюзии",
           "affixId": "item_dark_carnival_affix_relic_pocket_mirror_duration",
+          "parameterKey": "illusion_duration",
           "values": [
-            "+0",
-            "+0",
             "+4",
             "+6"
           ]
@@ -103896,31 +103689,28 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "grab radius",
+          "stat": "радиус захвата",
           "affixId": "item_dark_carnival_affix_relic_porters_gauntlets_grab_radius_throw_range",
+          "parameterKey": "grab_radius",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
         },
         {
-          "stat": "bonus throw range",
+          "stat": "доп. дальность броска",
           "affixId": "item_dark_carnival_affix_relic_porters_gauntlets_grab_radius_throw_range",
+          "parameterKey": "bonus_throw_range",
           "values": [
-            "+0",
-            "+0",
             "+200",
             "+300"
           ]
         },
         {
-          "stat": "damage per thrown enemy",
+          "stat": "урон за брошенного врага",
           "affixId": "item_dark_carnival_affix_relic_porters_gauntlets_grab_radius_throw_range",
+          "parameterKey": "damage_per_thrown_enemy",
           "values": [
-            "+0",
-            "+0",
             "+10",
             "+20"
           ]
@@ -103954,11 +103744,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "additional heroes",
+          "stat": "доп. героев",
           "affixId": "item_dark_carnival_affix_relic_prayer_beads_additional_heroes",
+          "parameterKey": "additional_heroes",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -103987,21 +103776,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "burn regen pct",
+          "stat": "урон от восстановления",
           "affixId": "item_dark_carnival_affix_relic_pyrebrand_damage",
+          "parameterKey": "burn_regen_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+50%",
             "+100%"
           ]
         },
         {
-          "stat": "max health regen pct",
+          "stat": "восстановление макс. здоровья",
           "affixId": "item_dark_carnival_affix_relic_pyrebrand_damage",
+          "parameterKey": "max_health_regen_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+0,5%",
             "+1%"
           ]
@@ -104034,21 +103821,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "int per enemy",
+          "stat": "интеллект за врага",
           "affixId": "item_dark_carnival_affix_relic_quantum_knuckles_int",
+          "parameterKey": "int_per_enemy",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "cleave pct",
+          "stat": "прорубающий урон",
           "affixId": "item_dark_carnival_affix_relic_quantum_knuckles_int",
+          "parameterKey": "cleave_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -104082,11 +103867,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "rage attack damage pct",
+          "stat": "урон атак ярости",
           "affixId": "item_dark_carnival_affix_relic_rage_band_rage_attack_damage_pct",
+          "parameterKey": "rage_attack_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -104116,11 +103900,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "frenzy duration",
+          "stat": "длительность неистовства",
           "affixId": "item_dark_carnival_affix_relic_raging_rotor_frenzy_duration",
+          "parameterKey": "frenzy_duration",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+1,5"
           ]
@@ -104156,13 +103939,12 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_rampage_paws_interval",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−16",
-            "−24"
+            "−16%",
+            "−24%"
           ]
         }
       ],
@@ -104189,21 +103971,19 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "min bonus gold",
+          "stat": "мин. золота",
           "affixId": "item_dark_carnival_affix_relic_goblins_greed_gold",
+          "parameterKey": "min_bonus_gold",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
         },
         {
-          "stat": "max bonus gold",
+          "stat": "макс. золота",
           "affixId": "item_dark_carnival_affix_relic_goblins_greed_gold",
+          "parameterKey": "max_bonus_gold",
           "values": [
-            "+0",
-            "+0",
             "+3",
             "+3"
           ]
@@ -104234,11 +104014,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "katana radius",
+          "stat": "доп. ширина",
           "affixId": "item_dark_carnival_affix_relic_resonant_uchigatana_width",
+          "parameterKey": "katana_radius",
           "values": [
-            "+0",
-            "+0",
             "+5",
             "+10"
           ]
@@ -104267,21 +104046,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "revenant duration",
+          "stat": "время жизни призрака",
           "affixId": "item_dark_carnival_affix_relic_restless_round_duration",
+          "parameterKey": "revenant_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "revenant hits",
+          "stat": "ударов призрака",
           "affixId": "item_dark_carnival_affix_relic_restless_round_duration",
+          "parameterKey": "revenant_hits",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -104316,11 +104093,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "base attack time",
+          "stat": "базовое время атаки призрака",
           "affixId": "item_dark_carnival_affix_relic_revenant_charm_base_attack_time",
+          "parameterKey": "base_attack_time",
           "values": [
-            "+0",
-            "+0",
             "+5",
             "+10"
           ]
@@ -104352,11 +104128,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "attack speed pct",
+          "stat": "скорость атаки от барьера",
           "affixId": "item_dark_carnival_affix_relic_reverberating_gloves_attack_speed_pct",
+          "parameterKey": "attack_speed_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
@@ -104386,11 +104161,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "heal pct",
+          "stat": "лечение от урона Dissimilate",
           "affixId": "item_dark_carnival_affix_relic_rift_aid_kit_heal_pct",
+          "parameterKey": "heal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+30%",
             "+45%"
           ]
@@ -104422,41 +104196,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "side damage reduction",
+          "stat": "снижение урона сбоку",
           "affixId": "item_dark_carnival_affix_relic_bristleback_reduction",
+          "parameterKey": "side_damage_reduction",
           "values": [
-            "−0%",
-            "−0%",
-            "−3%",
-            "−5%"
+            "+3%",
+            "+5%"
           ]
         },
         {
-          "stat": "back damage reduction",
+          "stat": "снижение урона сзади",
           "affixId": "item_dark_carnival_affix_relic_bristleback_reduction",
+          "parameterKey": "back_damage_reduction",
           "values": [
-            "−0%",
-            "−0%",
-            "−5%",
-            "−10%"
+            "+5%",
+            "+10%"
           ]
         },
         {
-          "stat": "quill base damage",
+          "stat": "урон игл",
           "affixId": "item_dark_carnival_affix_relic_bristleback_quills",
+          "parameterKey": "quill_base_damage",
           "values": [
-            "+0",
-            "+0",
             "+30",
             "+40"
           ]
         },
         {
-          "stat": "quill stack damage",
+          "stat": "урон игл за эффект",
           "affixId": "item_dark_carnival_affix_relic_bristleback_quills",
+          "parameterKey": "quill_stack_damage",
           "values": [
-            "+0",
-            "+0",
             "+12",
             "+15"
           ]
@@ -104503,41 +104273,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "whirling damage",
+          "stat": "урон",
           "affixId": "item_dark_carnival_affix_relic_whirling_death_damage",
+          "parameterKey": "whirling_damage",
           "values": [
-            "+0",
-            "+0",
             "+75",
             "+150"
           ]
         },
         {
-          "stat": "tree damage scale",
+          "stat": "доп. урон за дерево",
           "affixId": "item_dark_carnival_affix_relic_whirling_death_damage",
+          "parameterKey": "tree_damage_scale",
           "values": [
-            "+0",
-            "+0",
             "+8",
             "+12"
           ]
         },
         {
-          "stat": "armor per stack",
+          "stat": "атрибуты за врага",
           "affixId": "item_dark_carnival_affix_relic_whirling_death_attributes",
+          "parameterKey": "armor_per_stack",
           "values": [
-            "+0",
-            "+0",
             "+0,5",
             "+1"
           ]
         },
         {
-          "stat": "hp regen per stack",
+          "stat": "длительность",
           "affixId": "item_dark_carnival_affix_relic_whirling_death_attributes",
+          "parameterKey": "hp_regen_per_stack",
           "values": [
-            "+0",
-            "+0",
             "+0,5",
             "+1"
           ]
@@ -104582,11 +104348,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus duration",
+          "stat": "доп. длительность",
           "affixId": "item_dark_carnival_affix_relic_rocket_rig_duration",
+          "parameterKey": "bonus_duration",
           "values": [
-            "+0",
-            "+0",
             "+0,5",
             "+1"
           ]
@@ -104616,13 +104381,12 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "barrier multiplier",
+          "stat": "множитель барьера",
           "affixId": "item_dark_carnival_affix_relic_royal_escort_sash_barrier_multiplier",
+          "parameterKey": "barrier_multiplier",
           "values": [
-            "+0%",
-            "+0%",
-            "+25%",
-            "+50%"
+            "+25",
+            "+50"
           ]
         }
       ],
@@ -104650,21 +104414,19 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_runic_infusion_interval",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−14",
-            "−20"
+            "−14%",
+            "−20%"
           ]
         },
         {
-          "stat": "rune effectiveness",
+          "stat": "эффективность руны",
           "affixId": "item_dark_carnival_affix_relic_runic_infusion_effectiveness",
+          "parameterKey": "rune_effectiveness",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+35%"
           ]
@@ -104700,31 +104462,28 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "icicle damage pct",
+          "stat": "урон от заморозки за сосульку",
           "affixId": "item_dark_carnival_affix_relic_frostbound_compass_damage_distance",
+          "parameterKey": "icicle_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
         },
         {
-          "stat": "icicle distance",
+          "stat": "дальность сосулек",
           "affixId": "item_dark_carnival_affix_relic_frostbound_compass_damage_distance",
+          "parameterKey": "icicle_distance",
           "values": [
-            "+0",
-            "+0",
             "+200",
             "+300"
           ]
         },
         {
-          "stat": "ice wall damage pct",
+          "stat": "урон Ice Wall",
           "affixId": "item_dark_carnival_affix_relic_frostbound_compass_damage_distance",
+          "parameterKey": "ice_wall_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -104761,11 +104520,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "barrier pct",
+          "stat": "уклонение от шанса промаха",
           "affixId": "item_dark_carnival_affix_relic_sanctified_shroud_evasion_pct",
+          "parameterKey": "barrier_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+15%",
             "+20%"
           ]
@@ -104795,21 +104553,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "headshot multiplier",
+          "stat": "множитель замедления",
           "affixId": "item_dark_carnival_affix_relic_sawed_off_barrel_multiplier_distance",
+          "parameterKey": "headshot_multiplier",
           "values": [
-            "+0",
-            "+0",
             "+4",
             "+6"
           ]
         },
         {
-          "stat": "distance",
+          "stat": "дальность",
           "affixId": "item_dark_carnival_affix_relic_sawed_off_barrel_multiplier_distance",
+          "parameterKey": "distance",
           "values": [
-            "+0",
-            "+0",
             "+150",
             "+225"
           ]
@@ -104846,11 +104602,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "attacks per second",
+          "stat": "стрел в секунду",
           "affixId": "item_dark_carnival_affix_relic_scattering_prism_attacks_per_second",
+          "parameterKey": "attacks_per_second",
           "values": [
-            "+0",
-            "+0",
             "+3",
             "+4"
           ]
@@ -104882,11 +104637,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "torrent power pct",
+          "stat": "урон Torrent",
           "affixId": "item_dark_carnival_affix_relic_sea_legs_power",
+          "parameterKey": "torrent_power_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+40%",
             "+60%"
           ]
@@ -104918,11 +104672,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "acorn shot chance pct",
+          "stat": "шанс Acorn Shot",
           "affixId": "item_dark_carnival_affix_relic_seed_repeater_chance",
+          "parameterKey": "acorn_shot_chance_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+9%",
             "+12%"
           ]
@@ -104951,21 +104704,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "burst damage pct",
+          "stat": "моментальный урон",
           "affixId": "item_dark_carnival_affix_relic_serpent_locket_burst_damage_pct",
+          "parameterKey": "burst_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+15%",
             "+30%"
           ]
         },
         {
-          "stat": "dispel count",
+          "stat": "развеиваемых негативных эффектов",
           "affixId": "item_dark_carnival_affix_relic_serpent_locket_burst_damage_pct",
+          "parameterKey": "dispel_count",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -104996,31 +104747,28 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "урон",
+          "stat": "лечение/урон",
           "affixId": "item_dark_carnival_affix_relic_shadow_wave_damage",
+          "parameterKey": "damage",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+125"
           ]
         },
         {
-          "stat": "armor change",
+          "stat": "изменение брони",
           "affixId": "item_dark_carnival_affix_relic_shadow_wave_armor",
+          "parameterKey": "armor_change",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "max targets",
+          "stat": "макс. целей",
           "affixId": "item_dark_carnival_affix_relic_shadow_wave_armor",
+          "parameterKey": "max_targets",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -105064,21 +104812,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "cooldown reduction",
+          "stat": "уменьшение перезарядок",
           "affixId": "item_dark_carnival_affix_relic_shadowhawks_charm_cooldown_reduction",
+          "parameterKey": "cooldown_reduction",
           "values": [
-            "−0",
-            "−0",
-            "−2",
-            "−3"
+            "+2",
+            "+3"
           ]
         },
         {
-          "stat": "invis duration",
+          "stat": "длит. невидимости",
           "affixId": "item_dark_carnival_affix_relic_shadowhawks_charm_cooldown_reduction",
+          "parameterKey": "invis_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -105109,11 +104855,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "base stacks",
+          "stat": "доп. атак",
           "affixId": "item_dark_carnival_affix_relic_sharp_shredders_base_stacks",
+          "parameterKey": "base_stacks",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -105142,31 +104887,28 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "base crit pct",
+          "stat": "критический урон",
           "affixId": "item_dark_carnival_affix_relic_mark_crit",
+          "parameterKey": "base_crit_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+125%",
             "+175%"
           ]
         },
         {
-          "stat": "stun duration",
+          "stat": "длительность оглушения",
           "affixId": "item_dark_carnival_affix_relic_mark_stun_radius",
+          "parameterKey": "stun_duration",
           "values": [
-            "+0",
-            "+0",
             "+0,4",
             "+0,6"
           ]
         },
         {
-          "stat": "splash radius",
+          "stat": "радиус",
           "affixId": "item_dark_carnival_affix_relic_mark_stun_radius",
+          "parameterKey": "splash_radius",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
@@ -105207,11 +104949,10 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "free rerolls",
+          "stat": "бесплатных перебросов",
           "affixId": "item_dark_carnival_affix_relic_shopkeepers_favor_rerolls",
+          "parameterKey": "free_rerolls",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -105240,21 +104981,18 @@
       "cost": 5200,
       "augments": [
         {
-          "stat": "num sidegunners",
+          "stat": "число Side Gunner",
           "affixId": "item_dark_carnival_affix_relic_side_gunner_gunners",
+          "parameterKey": "num_sidegunners",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+1"
           ]
         },
         {
-          "stat": "sidegunner fire rate",
+          "stat": "интервал атак",
           "affixId": "item_dark_carnival_affix_relic_side_gunner_fire_rate",
+          "parameterKey": "sidegunner_fire_rate",
           "values": [
-            "+0",
-            "+0",
             "+15",
             "+20"
           ]
@@ -105292,41 +105030,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "warrior health",
+          "stat": "здоровье воина",
           "affixId": "item_dark_carnival_affix_relic_bone_guard_warriors",
+          "parameterKey": "warrior_health",
           "values": [
-            "+0",
-            "+0",
             "+300",
             "+450"
           ]
         },
         {
-          "stat": "warrior damage",
+          "stat": "урон воина",
           "affixId": "item_dark_carnival_affix_relic_bone_guard_warriors",
+          "parameterKey": "warrior_damage",
           "values": [
-            "+0",
-            "+0",
             "+45",
             "+60"
           ]
         },
         {
-          "stat": "archer health",
+          "stat": "здоровье лучника",
           "affixId": "item_dark_carnival_affix_relic_bone_guard_archers",
+          "parameterKey": "archer_health",
           "values": [
-            "+0",
-            "+0",
             "+200",
             "+300"
           ]
         },
         {
-          "stat": "archer damage",
+          "stat": "урон лучника",
           "affixId": "item_dark_carnival_affix_relic_bone_guard_archers",
+          "parameterKey": "archer_damage",
           "values": [
-            "+0",
-            "+0",
             "+35",
             "+50"
           ]
@@ -105372,31 +105106,28 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "hawk count",
+          "stat": "рапторов",
           "affixId": "item_dark_carnival_affix_relic_wild_raptors_hawks",
+          "parameterKey": "hawk_count",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
         },
         {
-          "stat": "dive damage",
+          "stat": "урон пикирования",
           "affixId": "item_dark_carnival_affix_relic_wild_raptors_dive",
+          "parameterKey": "dive_damage",
           "values": [
-            "+0",
-            "+0",
             "+10",
             "+10"
           ]
         },
         {
-          "stat": "dive damage strength pct",
+          "stat": "урон пикирования от силы",
           "affixId": "item_dark_carnival_affix_relic_wild_raptors_dive",
+          "parameterKey": "dive_damage_strength_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+30%",
             "+60%"
           ]
@@ -105448,29 +105179,26 @@
         {
           "stat": "длительность",
           "affixId": "item_dark_carnival_affix_relic_eldwurms_heart_duration",
+          "parameterKey": "duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "ranged splash radius",
+          "stat": "радиус урона по области",
           "affixId": "item_dark_carnival_affix_relic_eldwurms_heart_splash",
+          "parameterKey": "ranged_splash_radius",
           "values": [
-            "+0",
-            "+0",
             "+50",
             "+75"
           ]
         },
         {
-          "stat": "ranged splash damage pct",
+          "stat": "урон по области",
           "affixId": "item_dark_carnival_affix_relic_eldwurms_heart_splash",
+          "parameterKey": "ranged_splash_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+35%"
           ]
@@ -105525,11 +105253,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "burn power pct per stack",
+          "stat": "сила горения за эффект",
           "affixId": "item_dark_carnival_affix_relic_smoldering_soul_burn_power",
+          "parameterKey": "burn_power_pct_per_stack",
           "values": [
-            "+0%",
-            "+0%",
             "+2%",
             "+3%"
           ]
@@ -105558,41 +105285,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "movement slow pct",
+          "stat": "замедление передвижения",
           "affixId": "item_dark_carnival_affix_relic_tag_team_slow",
+          "parameterKey": "movement_slow_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+20%"
           ]
         },
         {
-          "stat": "kick crit pct",
+          "stat": "радиус",
           "affixId": "item_dark_carnival_affix_relic_tag_team_slow",
+          "parameterKey": "kick_crit_pct",
           "values": [
-            "+0%",
-            "+0%",
-            "+50%",
-            "+100%"
+            "+50",
+            "+100"
           ]
         },
         {
-          "stat": "physical damage amp pct",
+          "stat": "получаемый физический урон",
           "affixId": "item_dark_carnival_affix_relic_tag_team_damage",
+          "parameterKey": "physical_damage_amp_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+20%"
           ]
         },
         {
-          "stat": "attack speed slow",
+          "stat": "замедление атаки",
           "affixId": "item_dark_carnival_affix_relic_tag_team_damage",
+          "parameterKey": "attack_speed_slow",
           "values": [
-            "+0",
-            "+0",
             "+30",
             "+60"
           ]
@@ -105640,23 +105363,21 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "sun strike bonus radius",
+          "stat": "урон Ice Wall",
           "affixId": "item_dark_carnival_affix_relic_solar_mirror_chill_damage_duration",
+          "parameterKey": "sun_strike_bonus_radius",
           "values": [
-            "+0",
-            "+0",
-            "+50",
-            "+75"
+            "+50%",
+            "+75%"
           ]
         },
         {
-          "stat": "meteor burn pct",
+          "stat": "длительность охлаждения",
           "affixId": "item_dark_carnival_affix_relic_solar_mirror_chill_damage_duration",
+          "parameterKey": "meteor_burn_pct",
           "values": [
-            "+0%",
-            "+0%",
-            "+20%",
-            "+30%"
+            "+20",
+            "+30"
           ]
         }
       ],
@@ -105691,13 +105412,12 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "attack rate",
+          "stat": "интервал атак",
           "affixId": "item_dark_carnival_affix_relic_spare_coil_attack_rate",
+          "parameterKey": "attack_rate",
           "values": [
-            "+0%",
-            "+0%",
-            "+10%",
-            "+20%"
+            "−10",
+            "−20"
           ]
         }
       ],
@@ -105728,31 +105448,28 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "bonus movement speed pct",
+          "stat": "скорость передвижения",
           "affixId": "item_dark_carnival_affix_relic_spectral_prowlers_speed",
+          "parameterKey": "bonus_movement_speed_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+12%"
           ]
         },
         {
-          "stat": "damage per second",
+          "stat": "урон в секунду",
           "affixId": "item_dark_carnival_affix_relic_spectral_prowlers_damage",
+          "parameterKey": "damage_per_second",
           "values": [
-            "+0",
-            "+0",
             "+16",
             "+20"
           ]
         },
         {
-          "stat": "damage agility pct",
+          "stat": "урон от ловкости",
           "affixId": "item_dark_carnival_affix_relic_spectral_prowlers_damage",
+          "parameterKey": "damage_agility_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
@@ -105793,23 +105510,21 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "plague damage pct",
+          "stat": "урон чумы",
           "affixId": "item_dark_carnival_affix_relic_spiteblood_gland_plague_damage_pct",
+          "parameterKey": "plague_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+4%",
             "+6%"
           ]
         },
         {
-          "stat": "health loss pct",
+          "stat": "порог потери здоровья",
           "affixId": "item_dark_carnival_affix_relic_spiteblood_gland_health_loss_pct",
+          "parameterKey": "health_loss_pct",
           "values": [
-            "+0",
-            "+0",
-            "+-2",
-            "+-4"
+            "−-2%",
+            "−-4%"
           ]
         }
       ],
@@ -105846,11 +105561,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "additional targets",
+          "stat": "доп. целей",
           "affixId": "item_dark_carnival_affix_relic_splintered_bolt_damage",
+          "parameterKey": "additional_targets",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -105884,11 +105598,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "extra targets",
+          "stat": "доп. целей",
           "affixId": "item_dark_carnival_affix_relic_spread_shooter_extra_targets",
+          "parameterKey": "extra_targets",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -105917,21 +105630,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "fury effectiveness pct",
+          "stat": "эффективность комбинации ярости",
           "affixId": "item_dark_carnival_affix_relic_springstep_boots_fury_hits_duration",
+          "parameterKey": "fury_effectiveness_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
         },
         {
-          "stat": "unleash extend duration",
+          "stat": "продление Unleash",
           "affixId": "item_dark_carnival_affix_relic_springstep_boots_fury_hits_duration",
+          "parameterKey": "unleash_extend_duration",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+1,5"
           ]
@@ -105962,21 +105673,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "spell amp per captain",
+          "stat": "усиление заклинаний за капитана",
           "affixId": "item_dark_carnival_affix_relic_squirrel_scope_spell_amp",
+          "parameterKey": "spell_amp_per_captain",
           "values": [
-            "+0%",
-            "+0%",
             "+0,5%",
             "+1%"
           ]
         },
         {
-          "stat": "max spell amp per round",
+          "stat": "макс. усиление заклинаний за этап",
           "affixId": "item_dark_carnival_affix_relic_squirrel_scope_spell_amp",
+          "parameterKey": "max_spell_amp_per_round",
           "values": [
-            "+0%",
-            "+0%",
             "+1%",
             "+2%"
           ]
@@ -106007,33 +105716,30 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "base damage",
+          "stat": "урон",
           "affixId": "item_dark_carnival_affix_relic_arcane_bolt_damage",
+          "parameterKey": "base_damage",
           "values": [
-            "+0",
-            "+0",
             "+20",
             "+25"
           ]
         },
         {
-          "stat": "int damage pct",
+          "stat": "урон от интеллекта",
           "affixId": "item_dark_carnival_affix_relic_arcane_bolt_damage",
+          "parameterKey": "int_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
         },
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_arcane_bolt_cooldown",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−14",
-            "−20"
+            "−14%",
+            "−20%"
           ]
         }
       ],
@@ -106071,21 +105777,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "cast range",
+          "stat": "дальность применения",
           "affixId": "item_dark_carnival_affix_relic_starcallers_sight_cast_range",
+          "parameterKey": "cast_range",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
         },
         {
-          "stat": "max channel time",
+          "stat": "макс. время поддержания",
           "affixId": "item_dark_carnival_affix_relic_starcallers_sight_cast_range",
+          "parameterKey": "max_channel_time",
           "values": [
-            "+0",
-            "+0",
             "+3",
             "+4"
           ]
@@ -106117,11 +105821,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "frogstomp damage pct",
+          "stat": "урон Frogstomp",
           "affixId": "item_dark_carnival_affix_relic_stomping_metronome_frogstomp_damage_pct",
+          "parameterKey": "frogstomp_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+20%"
           ]
@@ -106151,11 +105854,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "courage chance pct",
+          "stat": "шанс",
           "affixId": "item_dark_carnival_affix_relic_stonehall_gauntlet_chance",
+          "parameterKey": "courage_chance_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+9%",
             "+12%"
           ]
@@ -106185,41 +105887,35 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "invulnerability duration",
+          "stat": "длительность неуязвимости",
           "affixId": "item_dark_carnival_affix_relic_stormcrafters_armor_invulnerability_knockback",
+          "parameterKey": "invulnerability_duration",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+0,3"
           ]
         },
         {
-          "stat": "bonus knockback distance",
+          "stat": "расстояние отталкивания",
           "affixId": "item_dark_carnival_affix_relic_stormcrafters_armor_invulnerability_knockback",
+          "parameterKey": "bonus_knockback_distance",
           "values": [
-            "+0",
-            "+0",
-            "+0",
             "+50"
           ]
         },
         {
-          "stat": "damage pct",
+          "stat": "урон",
           "affixId": "item_dark_carnival_affix_relic_stormcrafters_armor_damage",
+          "parameterKey": "damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+75%",
             "+100%"
           ]
         },
         {
-          "stat": "int damage pct",
+          "stat": "урон от интеллекта",
           "affixId": "item_dark_carnival_affix_relic_stormcrafters_armor_damage",
+          "parameterKey": "int_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+100%",
             "+150%"
           ]
@@ -106264,33 +105960,30 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "max health on kill",
+          "stat": "лечение от макс. здоровья за убийство",
           "affixId": "item_dark_carnival_affix_relic_strygwyrs_tooth_heal",
+          "parameterKey": "max_health_on_kill",
           "values": [
-            "+0%",
-            "+0%",
             "+0,75%",
-            "+1%"
+            "+1,0%"
           ]
         },
         {
-          "stat": "blood rite damage",
+          "stat": "урон Blood Rite",
           "affixId": "item_dark_carnival_affix_relic_strygwyrs_tooth_blood_rite",
+          "parameterKey": "blood_rite_damage",
           "values": [
-            "+0",
-            "+0",
             "+70",
             "+100"
           ]
         },
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_strygwyrs_tooth_blood_rite",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−14",
-            "−20"
+            "−14%",
+            "−20%"
           ]
         }
       ],
@@ -106329,11 +106022,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus movement speed",
+          "stat": "скорость передвижения",
           "affixId": "item_dark_carnival_affix_relic_sugarsnaps_movement_speed_duration",
+          "parameterKey": "bonus_movement_speed",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -106341,9 +106033,8 @@
         {
           "stat": "длительность",
           "affixId": "item_dark_carnival_affix_relic_sugarsnaps_movement_speed_duration",
+          "parameterKey": "duration",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+1,5"
           ]
@@ -106374,11 +106065,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "buff duration",
+          "stat": "длительность эффекта",
           "affixId": "item_dark_carnival_affix_relic_sunbreeze_twine_buff_duration",
+          "parameterKey": "buff_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -106409,11 +106099,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "quiver bonus pct",
+          "stat": "бонус Celestial Quiver",
           "affixId": "item_dark_carnival_affix_relic_sunburst_quiver_charges",
+          "parameterKey": "quiver_bonus_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -106442,11 +106131,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "explosion pct",
+          "stat": "наносимый остаток урона",
           "affixId": "item_dark_carnival_affix_relic_swan_song_score_explosion_pct",
+          "parameterKey": "explosion_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+30%"
           ]
@@ -106476,11 +106164,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus meteors",
+          "stat": "доп. метеоров",
           "affixId": "item_dark_carnival_affix_relic_meteoric_lodestone_bonus_meteors",
+          "parameterKey": "bonus_meteors",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -106509,13 +106196,12 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "pulse cooldown reduction",
+          "stat": "уменьшение перезарядок от пульсации",
           "affixId": "item_dark_carnival_affix_relic_tempest_wraps_cooldown_reduction",
+          "parameterKey": "pulse_cooldown_reduction",
           "values": [
-            "−0",
-            "−0",
-            "−0,5",
-            "−0,75"
+            "+0,5",
+            "+0,75"
           ]
         }
       ],
@@ -106544,11 +106230,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "boat factor pct",
+          "stat": "коэффициент лодки",
           "affixId": "item_dark_carnival_affix_relic_tiny_boat_factor",
+          "parameterKey": "boat_factor_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+15%"
           ]
@@ -106579,11 +106264,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "bonus radius",
+          "stat": "доп. расстояние отталкивания",
           "affixId": "item_dark_carnival_affix_relic_total_rebuke_bonus_knockback_distance",
+          "parameterKey": "bonus_radius",
           "values": [
-            "+0",
-            "+0",
             "+75",
             "+100"
           ]
@@ -106612,43 +106296,39 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "ловкость за капитана",
+          "stat": "ловкость за убийство капитана",
           "affixId": "item_dark_carnival_affix_relic_training_scope_captain_agility_gain",
+          "parameterKey": "captain_agility_gain",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
         },
         {
-          "stat": "cone damage pct",
+          "stat": "урон в конусе",
           "affixId": "item_dark_carnival_affix_relic_training_scope_captain_agility_gain",
+          "parameterKey": "cone_damage_pct",
           "values": [
-            "+0",
-            "+0",
-            "+20",
-            "+30"
-          ]
-        },
-        {
-          "stat": "урон Assassinate за капитана",
-          "affixId": "item_dark_carnival_affix_relic_training_scope_captain_agility_gain",
-          "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+33%"
           ]
         },
         {
-          "stat": "cast point reduction pct",
+          "stat": "урон Assassinate за убийство капитана",
           "affixId": "item_dark_carnival_affix_relic_training_scope_captain_agility_gain",
+          "parameterKey": "captain_damage_gain",
           "values": [
-            "−0%",
-            "−0%",
-            "−2,5%",
-            "−5%"
+            "+20",
+            "+30"
+          ]
+        },
+        {
+          "stat": "сокращение времени применения за убийство капитана",
+          "affixId": "item_dark_carnival_affix_relic_training_scope_captain_agility_gain",
+          "parameterKey": "cast_point_reduction_pct",
+          "values": [
+            "+2,5%",
+            "+5%"
           ]
         }
       ],
@@ -106685,31 +106365,28 @@
       "cost": 4400,
       "augments": [
         {
-          "stat": "attack reduction",
+          "stat": "доля урона от атаки",
           "affixId": "item_dark_carnival_affix_relic_trample_hooves_damage",
+          "parameterKey": "attack_reduction",
           "values": [
-            "−0%",
-            "−0%",
-            "−45%",
-            "−60%"
+            "+45%",
+            "+60%"
           ]
         },
         {
           "stat": "радиус",
           "affixId": "item_dark_carnival_affix_relic_trample_hooves_damage",
+          "parameterKey": "radius",
           "values": [
-            "+0",
-            "+0",
             "+50",
             "+75"
           ]
         },
         {
-          "stat": "step distance",
+          "stat": "расстояние на притоп",
           "affixId": "item_dark_carnival_affix_relic_trample_hooves_distance",
+          "parameterKey": "step_distance",
           "values": [
-            "+0",
-            "+0",
             "+12",
             "+18"
           ]
@@ -106747,33 +106424,30 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "radius bonus pct",
+          "stat": "+орбита топора ближнего боя",
           "affixId": "item_dark_carnival_affix_relic_trick_hatchets_radius_bonus_pct_axe_count",
+          "parameterKey": "radius_bonus_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+25%",
             "+50%"
           ]
         },
         {
-          "stat": "axe count",
+          "stat": "топоров дальнего боя",
           "affixId": "item_dark_carnival_affix_relic_trick_hatchets_radius_bonus_pct_axe_count",
+          "parameterKey": "axe_count",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
         },
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_trick_hatchets_radius_bonus_pct_axe_count",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−25",
-            "−50"
+            "−25%",
+            "−50%"
           ]
         }
       ],
@@ -106807,21 +106481,19 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "damage share pct",
+          "stat": "передаваемый урон",
           "affixId": "item_dark_carnival_affix_relic_fatal_bonds_share",
+          "parameterKey": "damage_share_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+11%",
             "+15%"
           ]
         },
         {
-          "stat": "bond duration",
+          "stat": "длительность связи",
           "affixId": "item_dark_carnival_affix_relic_fatal_bonds_duration",
+          "parameterKey": "bond_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -106859,19 +106531,17 @@
         {
           "stat": "урон",
           "affixId": "item_dark_carnival_affix_relic_unicycle_damage",
+          "parameterKey": "damage",
           "values": [
-            "+0",
-            "+0",
             "+400",
             "+600"
           ]
         },
         {
-          "stat": "max speed",
+          "stat": "макс. скорость",
           "affixId": "item_dark_carnival_affix_relic_unicycle_damage",
+          "parameterKey": "max_speed",
           "values": [
-            "+0",
-            "+0",
             "+50",
             "+75"
           ]
@@ -106909,41 +106579,37 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "health to barrier pct",
+          "stat": "барьер от макс. здоровья",
           "affixId": "item_dark_carnival_affix_relic_veil_of_avernus_barrier",
+          "parameterKey": "health_to_barrier_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+15%",
             "+20%"
           ]
         },
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_veil_of_avernus_barrier",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−14",
-            "−20"
+            "−14%",
+            "−20%"
           ]
         },
         {
-          "stat": "explosion damage pct",
+          "stat": "урон от барьера",
           "affixId": "item_dark_carnival_affix_relic_veil_of_avernus_explosion",
+          "parameterKey": "explosion_damage_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+30%",
             "+40%"
           ]
         },
         {
-          "stat": "explosion radius",
+          "stat": "радиус взрыва",
           "affixId": "item_dark_carnival_affix_relic_veil_of_avernus_explosion",
+          "parameterKey": "explosion_radius",
           "values": [
-            "+0",
-            "+0",
             "+100",
             "+150"
           ]
@@ -106983,21 +106649,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "captain kill extension",
+          "stat": "продление за убийство капитана",
           "affixId": "item_dark_carnival_affix_relic_veilwalkers_shroud_extension",
+          "parameterKey": "captain_kill_extension",
           "values": [
-            "+0",
-            "+0",
             "+1,5",
             "+2"
           ]
         },
         {
-          "stat": "kill extension",
+          "stat": "продление за убийство",
           "affixId": "item_dark_carnival_affix_relic_veilwalkers_shroud_extension",
+          "parameterKey": "kill_extension",
           "values": [
-            "+0",
-            "+0",
             "+0,05",
             "+0,1"
           ]
@@ -107030,31 +106694,28 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "урон",
+          "stat": "урон за атаку",
           "affixId": "item_dark_carnival_affix_relic_death_ward_damage",
+          "parameterKey": "damage",
           "values": [
-            "+0",
-            "+0",
             "+50",
             "+75"
           ]
         },
         {
-          "stat": "max bounces",
+          "stat": "макс. отскоков",
           "affixId": "item_dark_carnival_affix_relic_death_ward_damage",
+          "parameterKey": "max_bounces",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
         },
         {
-          "stat": "ward duration",
+          "stat": "время жизни варда",
           "affixId": "item_dark_carnival_affix_relic_death_ward_duration",
+          "parameterKey": "ward_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -107115,10 +106776,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "crit multiplier",
+          "stat": "критический урон",
           "affixId": "item_dark_carnival_affix_relic_wheel_of_fortune_crit_multiplier",
+          "parameterKey": "crit_multiplier",
           "values": [
-            "+0%",
             "+75%",
             "+125%",
             "+175%"
@@ -107149,11 +106810,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "whirling death pct",
+          "stat": "сила Whirling Death",
           "affixId": "item_dark_carnival_affix_relic_whirlwind_rig_whirling_death_pct",
+          "parameterKey": "whirling_death_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+40%"
           ]
@@ -107182,11 +106842,10 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "wingman count",
+          "stat": "ведомых",
           "affixId": "item_dark_carnival_affix_relic_wingmans_badge_count",
+          "parameterKey": "wingman_count",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
@@ -107217,21 +106876,19 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "empower pct",
+          "stat": "усиление",
           "affixId": "item_dark_carnival_affix_relic_wizards_staff_empower_pct",
+          "parameterKey": "empower_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+40%",
             "+50%"
           ]
         },
         {
-          "stat": "empower duration",
+          "stat": "длительность усиления",
           "affixId": "item_dark_carnival_affix_relic_wizards_staff_empower_duration",
+          "parameterKey": "empower_duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -107271,23 +106928,21 @@
       "cost": 4000,
       "augments": [
         {
-          "stat": "remnant primary pct",
+          "stat": "урон рывка",
           "affixId": "item_dark_carnival_affix_relic_fire_remnant_damage",
+          "parameterKey": "remnant_primary_pct",
           "values": [
-            "+0%",
-            "+0%",
-            "+400%",
-            "+500%"
+            "+400",
+            "+500"
           ]
         },
         {
-          "stat": "immolation primary pct",
+          "stat": "радиус вспышки",
           "affixId": "item_dark_carnival_affix_relic_fire_remnant_radius",
+          "parameterKey": "immolation_primary_pct",
           "values": [
-            "+0%",
-            "+0%",
-            "+40%",
-            "+50%"
+            "+40",
+            "+50"
           ]
         }
       ],
@@ -107330,43 +106985,39 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "crit chance",
+          "stat": "шанс критической атаки",
           "affixId": "item_dark_carnival_affix_relic_blade_dance_chance",
+          "parameterKey": "crit_chance",
           "values": [
-            "+0%",
-            "+0%",
             "+4%",
             "+5%"
           ]
         },
         {
-          "stat": "agility crit multiplier",
+          "stat": "критический урон за ед. ловкости",
           "affixId": "item_dark_carnival_affix_relic_blade_dance_chance",
+          "parameterKey": "agility_crit_multiplier",
           "values": [
-            "+0%",
-            "+0%",
             "+0,4%",
             "+0,5%"
           ]
         },
         {
-          "stat": "swiftslash attack speed",
+          "stat": "скорость атаки Swiftslash",
           "affixId": "item_dark_carnival_affix_relic_blade_dance_swiftslash",
+          "parameterKey": "swiftslash_attack_speed",
           "values": [
-            "+0",
-            "+0",
             "+25",
             "+35"
           ]
         },
         {
-          "stat": "AbilityCooldown",
+          "stat": "перезарядка",
           "affixId": "item_dark_carnival_affix_relic_blade_dance_swiftslash",
+          "parameterKey": "AbilityCooldown",
           "values": [
-            "−0",
-            "−0",
-            "−14",
-            "−20"
+            "−14%",
+            "−20%"
           ]
         }
       ],
@@ -107408,31 +107059,28 @@
       "cost": 3600,
       "augments": [
         {
-          "stat": "movespeed bonus",
+          "stat": "скорость передвижения за эффект",
           "affixId": "item_dark_carnival_affix_relic_tailwind_speed",
+          "parameterKey": "movespeed_bonus",
           "values": [
-            "+0%",
-            "+0%",
             "+5%",
             "+6%"
           ]
         },
         {
-          "stat": "evasion per stack",
+          "stat": "уклонение за эффект",
           "affixId": "item_dark_carnival_affix_relic_tailwind_speed",
+          "parameterKey": "evasion_per_stack",
           "values": [
-            "+0%",
-            "+0%",
             "+1%",
             "+1,5%"
           ]
         },
         {
-          "stat": "длительность",
+          "stat": "длительность эффекта",
           "affixId": "item_dark_carnival_affix_relic_tailwind_duration",
+          "parameterKey": "duration",
           "values": [
-            "+0",
-            "+0",
             "+2",
             "+3"
           ]
@@ -107500,9 +107148,8 @@
         {
           "stat": "сила ауры Solar Guardian",
           "affixId": "item_dark_carnival_affix_relic_gleaming_hammer_solar_guardian_pct",
+          "parameterKey": "solar_guardian_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+20%",
             "+40%"
           ]
@@ -107535,6 +107182,7 @@
         {
           "stat": "шанс контратаки",
           "affixId": "item_dark_carnival_affix_relic_sunward_armor_counter_chance",
+          "parameterKey": "counter_chance",
           "values": [
             "+4%",
             "+8%",
@@ -107569,9 +107217,8 @@
         {
           "stat": "длительность Break of Dawn",
           "affixId": "item_dark_carnival_affix_relic_pulsar_explosion_break_of_dawn_duration",
+          "parameterKey": "break_of_dawn_duration",
           "values": [
-            "+0",
-            "+0",
             "+4",
             "+6"
           ]
@@ -107604,19 +107251,17 @@
         {
           "stat": "длительность",
           "affixId": "item_dark_carnival_affix_relic_solar_battery_bonuses",
+          "parameterKey": "duration",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]
         },
         {
-          "stat": "attack speed",
+          "stat": "скорость атаки",
           "affixId": "item_dark_carnival_affix_relic_solar_battery_bonuses",
+          "parameterKey": "attack_speed",
           "values": [
-            "+0",
-            "+0",
             "+40",
             "+60"
           ]
@@ -107651,9 +107296,8 @@
         {
           "stat": "урон взрыва",
           "affixId": "item_dark_carnival_affix_relic_bloated_bilesac_impact_pct",
+          "parameterKey": "impact_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+20%"
           ]
@@ -107661,9 +107305,8 @@
         {
           "stat": "длительность замедления",
           "affixId": "item_dark_carnival_affix_relic_bloated_bilesac_impact_pct",
+          "parameterKey": "slow_duration",
           "values": [
-            "+0",
-            "+0",
             "+0,1",
             "+0,2"
           ]
@@ -107698,9 +107341,8 @@
         {
           "stat": "шанс призыва",
           "affixId": "item_dark_carnival_affix_relic_fertile_wraps_spawn_chance",
+          "parameterKey": "spawn_chance",
           "values": [
-            "+0%",
-            "+0%",
             "+10%",
             "+20%"
           ]
@@ -107731,9 +107373,8 @@
         {
           "stat": "вампиризм",
           "affixId": "item_dark_carnival_affix_relic_curse_whistle_lifesteal_pct",
+          "parameterKey": "lifesteal_pct",
           "values": [
-            "+0%",
-            "+0%",
             "+5%",
             "+10%"
           ]
@@ -107765,9 +107406,8 @@
         {
           "stat": "площадь за убийство",
           "affixId": "item_dark_carnival_affix_relic_engorgers_orb_aoe_per_kill",
+          "parameterKey": "aoe_per_kill",
           "values": [
-            "+0",
-            "+0",
             "+1",
             "+2"
           ]

@@ -82,7 +82,20 @@ for (const entity of [...data.items, ...data.souvenirs, ...data.heroes, ...data.
 
 for (const souvenir of data.souvenirs) {
   if (!souvenir.description) errors.push(`Пустое описание сувенира ${souvenir.name}`);
+  for (const augment of souvenir.augments) {
+    if (/^[a-z][a-z0-9_ ]*$/.test(augment.stat)) errors.push(`${souvenir.id}: техническое название параметра ${augment.stat}`);
+    if (/^[+−]0(?:%|$)/.test(augment.values[0] || '')) errors.push(`${souvenir.id}: нулевой первый уровень у ${augment.stat}`);
+    if (!augment.values.length || augment.values.length > 4) errors.push(`${souvenir.id}: неверное число уровней у ${augment.stat}`);
+  }
 }
+const trainingScope = data.souvenirs.find((souvenir) => souvenir.id === 'training-scope');
+const trainingExpected = [
+  ['ловкость за убийство капитана', ['+2', '+3']],
+  ['урон в конусе', ['+25%', '+33%']],
+  ['урон Assassinate за убийство капитана', ['+20', '+30']],
+  ['сокращение времени применения за убийство капитана', ['+2,5%', '+5%']],
+];
+if (JSON.stringify(trainingScope?.augments.map((augment) => [augment.stat, augment.values])) !== JSON.stringify(trainingExpected)) errors.push('Training Scope: параметры не совпадают с локальными KV');
 
 const nodes = data.upgradeBranches.reduce((sum, branch) => sum + branch.nodes.length, 0);
 const overrideCount = data.heroes.reduce((sum, hero) => sum + Object.keys(hero.buildOverrides).length, 0);
