@@ -15,7 +15,7 @@ export function HeroPage() {
   const [query, setQuery] = useState('');
   const hero = getHero(data || undefined, heroId);
   const defaultSouvenir = hero && data ? getDefaultSouvenir(hero, data) : undefined;
-  const starterPool = hero ? hero.mainSouvenirIds : [];
+  const starterPool = hero ? hero.souvenirPool : [];
   const requestedId = searchParams.get('souvenir');
   const selectedId = starterPool.includes(requestedId || '') ? requestedId! : defaultSouvenir?.id || '';
   const build = useMemo(() => hero && data && selectedId ? resolveBuild(hero, data, selectedId) : null, [hero, data, selectedId]);
@@ -47,7 +47,7 @@ export function HeroPage() {
             <div className="section-heading"><div><span className="step-kicker">Шаг 02</span><h2>Что предложили в «Парадной»?</h2><p>Выбери стартовый сувенир — билд ниже изменится.</p></div><label className="search-field search-field--compact"><Search /><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Найти сувенир…" aria-label="Поиск сувенира" />{query && <button onClick={() => setQuery('')} aria-label="Очистить"><X /></button>}</label></div>
             {souvenirs.length ? <div className="souvenir-grid">{souvenirs.map((souvenir) => {
               const recommended = hero.baseBuild.recommendedSouvenirs.includes(souvenir.id);
-              return <button className={selectedId === souvenir.id ? 'souvenir-card is-selected' : 'souvenir-card'} key={souvenir.id} onClick={() => setSearchParams({ souvenir: souvenir.id })} aria-pressed={selectedId === souvenir.id}><EntityIcon src={souvenir.icon} /><span><b>{souvenir.name}</b>{recommended && <small>Рекомендован</small>}</span>{selectedId === souvenir.id && <span className="selected-check">✓</span>}</button>;
+              return <button className={selectedId === souvenir.id ? 'souvenir-card is-selected' : 'souvenir-card'} key={souvenir.id} onClick={() => setSearchParams({ souvenir: souvenir.id })} aria-pressed={selectedId === souvenir.id}><EntityIcon src={souvenir.icon} /><span><b>{souvenir.name}</b><small>{hero.mainSouvenirIds.includes(souvenir.id) ? 'Main' : 'Flex'}</small>{recommended && <small>Рекомендован</small>}</span>{selectedId === souvenir.id && <span className="selected-check">✓</span>}</button>;
             })}</div> : <div className="empty-state"><p>По запросу ничего не найдено.</p><button className="button button--secondary" onClick={() => setQuery('')}>Сбросить поиск</button></div>}
           </section>
           {build && selected && <div className="page build-page"><BuildView hero={hero} build={build} /></div>}

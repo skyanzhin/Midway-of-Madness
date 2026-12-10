@@ -54,7 +54,7 @@ export function HomePage() {
                   <div className="hero-card-title"><h3>{hero.name}</h3><span className={`attribute attribute--${hero.primaryAttribute}`}><i />{hero.primaryAttribute}</span></div>
                   <div className="hero-roles">{heroRoles(hero).map((role) => <span key={role}>{role}</span>)}</div>
                   <div className="hero-card-meta">
-                    {hero.available ? <span>{hero.mainSouvenirIds.length} стартовых сувениров</span> : <span><LockKeyhole size={13} /> Скоро в режиме</span>}
+                    {hero.available ? <span>{hero.souvenirPool.length} стартовых сувениров</span> : <span><LockKeyhole size={13} /> Скоро в режиме</span>}
                     {!hero.unlockedByDefault && hero.available && <span>100 шестеренок</span>}
                     <ArrowRight className="hero-card-arrow" size={18} />
                   </div>

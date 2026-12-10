@@ -262,7 +262,7 @@ function fallbackCogs(weights) {
 let generated = 0;
 for (const hero of data.heroes) {
   const baseWeights = heroWeights(hero);
-  const starters = hero.mainSouvenirIds;
+  const starters = hero.souvenirPool;
   hero.buildOverrides = {};
   for (const id of starters) {
     const souvenir = data.souvenirs.find((entry) => entry.id === id);

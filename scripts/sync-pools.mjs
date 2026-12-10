@@ -22,9 +22,9 @@ for (const hero of data.heroes) {
   hero.mainSouvenirIds = convert(profile.mainSouvenirIds);
   hero.flexSouvenirIds = convert(profile.flexSouvenirIds);
   hero.souvenirPool = [...hero.mainSouvenirIds, ...hero.flexSouvenirIds];
-  hero.buildOverrides = Object.fromEntries(Object.entries(hero.buildOverrides).filter(([id]) => hero.mainSouvenirIds.includes(id)));
+  hero.buildOverrides = Object.fromEntries(Object.entries(hero.buildOverrides).filter(([id]) => hero.souvenirPool.includes(id)));
   console.log(`${hero.name}: ${hero.mainSouvenirIds.length} Main + ${hero.flexSouvenirIds.length} Flex`);
 }
 data.mode.poolsUpdatedAt = '2026-12-10';
 await writeFile(path, `${JSON.stringify(data, null, 2)}\n`);
-console.log(`Сохранено ${data.heroes.reduce((sum, hero) => sum + hero.mainSouvenirIds.length, 0)} стартовых веток для ${data.heroes.length} героев.`);
+console.log(`Сохранено ${data.heroes.reduce((sum, hero) => sum + hero.souvenirPool.length, 0)} стартовых веток для ${data.heroes.length} героев.`);
