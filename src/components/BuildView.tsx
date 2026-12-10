@@ -4,7 +4,7 @@ import { buildToText } from '../lib/builds';
 import { isInnate } from '../lib/abilities';
 import { useGameData } from '../lib/data';
 import { useLanguage } from '../lib/language';
-import type { Ability, Augment, Item, ResolvedBuild, Souvenir } from '../types';
+import type { Ability, Augment, Hero, Item, ResolvedBuild, Souvenir } from '../types';
 import { EntityIcon } from './EntityIcon';
 import { GameText } from './GameText';
 import { formatRelicRecipe, RelicRecipe } from './RelicRecipe';
