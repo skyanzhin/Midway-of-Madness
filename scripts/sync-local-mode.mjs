@@ -8,6 +8,7 @@ if (!addon) throw new Error('Задайте DOTA_DARK_CARNIVAL_PATH');
 const dataPath = 'public/data/game.json';
 const data = JSON.parse(await readFile(dataPath, 'utf8'));
 const russianSouvenirs = { ...JSON.parse(await readFile('scripts/russian-souvenir-base.json', 'utf8')), ...RUSSIAN_SOUVENIRS };
+const souvenirAugmentMeta = JSON.parse(await readFile('scripts/souvenir-augment-meta.json', 'utf8'));
 const relics = parseKV(await readFile(`${addon}/scripts/npc/npc_items_relics.txt`, 'utf8')).DOTAAbilities;
 const souvenirAffixes = parseKV(await readFile(`${addon}/scripts/npc/npc_items_souvenir_affixes.txt`, 'utf8')).DOTAAbilities;
 const skillAffixes = parseKV(await readFile(`${addon}/scripts/npc/npc_items_affixes.txt`, 'utf8')).DOTAAbilities;
@@ -28,20 +29,28 @@ function resolveText(template, values, block) {
     .replace(/%([a-zA-Z0-9_]+)%/g, (_, key) => allValues[key] ?? `%${key}%`)
     .replace(/%%/g, '%').replace(/\\n/g, '\n').trim();
 }
-function affixValue(key, value) {
-  const suffix = /cooldown|mana|cost|reduction|penalty|delay|attack_rate_tooltip|horror_release_threshold/i.test(key) ? '−' : '+';
-  return `${suffix}${value}${/%$/.test(key) ? '%' : ''}`;
-}
-function affixStat(affixId, key) {
+function affixStat(souvenirId, key) {
   const labels = {
-    attack_damage_pct: 'урон атаки', damage: 'урон', radius: 'радиус', duration: 'длительность', cooldown: 'перезарядка',
+    attack_damage_pct: 'урон атаки', attack_speed: 'скорость атаки', damage: 'урон', radius: 'радиус', duration: 'длительность', cooldown: 'перезарядка',
     chance: 'шанс', count: 'число', range: 'дальность', speed: 'скорость', health: 'здоровье',
     mana: 'мана', barrier: 'барьер', lifesteal: 'вампиризм', armor: 'броня', trail_duration: 'длительность следа',
     napalm_volleys: 'атак с напалмом', captain_agility_gain: 'ловкость за капитана', captain_damage_gain: 'урон Assassinate за капитана',
     impact_pct: 'урон взрыва', slow_duration: 'длительность замедления', spawn_chance: 'шанс призыва', lifesteal_pct: 'вампиризм',
     aoe_per_kill: 'площадь за убийство', solar_guardian_pct: 'сила ауры Solar Guardian', break_of_dawn_duration: 'длительность Break of Dawn', counter_chance: 'шанс контратаки',
+    max_illusions: 'макс. иллюзий', proc_chance_pct: 'шанс', illusion_damage_out_pct: 'урон иллюзий', tooltip_illusion_damage: 'доп. урон иллюзий',
+    beam_duration: 'длительность луча', damage_per_second: 'урон в секунду', heal_per_second: 'лечение в секунду', str_damage_pct: 'урон от силы', str_heal_pct: 'лечение от силы',
+    confusion_duration_pct: 'длительность Confused', confusion_attack_speed: 'скорость атаки Confused', confusion_damage_pct: 'урон Confused',
+    solar_bind_duration: 'длительность Solar Bind', move_speed_duration: 'длительность ускорения', ring_count: 'стен', bonus_duration: 'доп. длительность',
+    bonus_damage: 'дополнительный урон', bonus_attack_range: 'дальность атаки', bonus_cast_range: 'доп. дальность применения', light_strike_array_pct: 'сила Light Strike Array',
+    push_damage_multiplier: 'множитель урона', bonus_knockback_radius: 'радиус отбрасывания', heal_pct: 'лечение',
+    base_damage: 'базовый урон', int_damage_pct: 'урон от интеллекта', jump_count: 'отскоков', burn_regen_pct: 'урон от восстановления', max_health_regen_pct: 'восстановление макс. здоровья',
+    icicle_damage_pct: 'урон от заморозки за сосульку', icicle_distance: 'дальность сосулек', ice_wall_damage_pct: 'урон Ice Wall',
+    additional_targets: 'доп. целей', empower_pct: 'усиление', empower_duration: 'длительность усиления',
   };
   return labels[key] || key.replaceAll('_', ' ');
+}
+function numericRow(row) {
+  return row.split('/').map((part) => part.trim().replace('%', '').replace(',', '.')).join(' ');
 }
 
 for (const [internal, block] of Object.entries(relics)) {
@@ -79,10 +88,8 @@ for (const [affixId, block] of Object.entries(souvenirAffixes)) {
     for (const [key, raw] of Object.entries(flat)) {
       if (/^affix_|^dynamic_|^Calculate/i.test(key)) continue;
       const parts = String(raw).split(/\s+/);
-      const stat = affixStat(affixId, key);
-      const previous = souvenir.augments.find((entry) => entry.stat === stat && entry.affixId === affixId);
-      if (previous) previous.values = parts.map((part) => affixValue(key, part));
-      else souvenir.augments.push({ stat, affixId, values: parts.map((part) => affixValue(key, part)) });
+      const stat = affixStat(souvenir.id, key);
+      souvenir.augments.push({ stat, affixId, parameterKey: key, values: parts });
     }
   }
 }
@@ -125,23 +132,30 @@ const augmentChunks = await Promise.all([1, 2].map(async (index) => {
 }));
 const augmentDetails = new Map(augmentChunks.flatMap((chunk) => Object.values(chunk.byId || {})).map((augment) => [augment.id, augment]));
 for (const souvenir of data.souvenirs) {
-  for (const localAffix of souvenir.localAffixes) {
-    const detail = augmentDetails.get(localAffix.id);
-    if (!detail) continue;
-    const keys = Object.keys(localAffix.values).filter((key) => !/^affix_|^dynamic_|^Calculate/i.test(key));
-    const rows = detail.effect.match(/\d+(?:\.\d+)?%?(?:\s*\/\s*\d+(?:\.\d+)?%?){3}/g) || [];
-    if (rows.length !== keys.length) continue;
-    keys.forEach((key, index) => {
-      const stat = affixStat(localAffix.id, key);
-      const augment = souvenir.augments.find((entry) => entry.affixId === localAffix.id && entry.stat === stat);
-      if (!augment) return;
-      const negative = /cooldown|mana|cost|reduction|penalty|delay|attack_rate_tooltip|horror_release_threshold/i.test(key);
-      augment.values = rows[index].split('/').map((part) => {
-        const value = part.trim().replace('.', ',');
-        return `${negative ? '−' : '+'}${value}`;
-      });
+  const previousMeta = souvenirAugmentMeta[souvenir.id];
+  const usePreviousMeta = previousMeta?.length === souvenir.augments.length;
+  souvenir.augments.forEach((augment, index) => {
+    const meta = usePreviousMeta ? previousMeta[index] : null;
+    if (meta) augment.stat = meta.stat;
+    const key = augment.parameterKey;
+    const localAffix = souvenir.localAffixes.find((entry) => entry.id === augment.affixId);
+    const detail = augmentDetails.get(augment.affixId);
+    const keys = Object.keys(localAffix?.values || {}).filter((entry) => !/^affix_|^dynamic_|^Calculate/i.test(entry));
+    const parameterIndex = keys.indexOf(key);
+    const rows = detail?.effect.match(/\d+(?:\.\d+)?%?(?:\s*\/\s*\d+(?:\.\d+)?%?){3}/g) || [];
+    const rawValues = augment.values;
+    const rawNumeric = rawValues.join(' ');
+    const matchedRow = (numericRow(rows[parameterIndex] || '') === rawNumeric ? rows[parameterIndex] : null)
+      || rows.find((row) => numericRow(row) === rawNumeric);
+    const percent = meta?.percent ?? (matchedRow ? matchedRow.includes('%') : /pct|percent|chance|resist|lifesteal/i.test(key));
+    const negative = meta?.negative ?? /^(AbilityCooldown|AbilityManaCost|cast_point_reduction_pct|attack_rate_tooltip|horror_release_threshold|damage_reduction_percent)$|cooldown$|delay$/i.test(key);
+    const nonzeroValues = rawValues.filter((value) => Number.parseFloat(value.replace(',', '.')) !== 0);
+    const displayedValues = key === 'additional_levels' || (meta?.showAll && nonzeroValues.length === rawValues.length) ? rawValues : nonzeroValues.length ? nonzeroValues : rawValues.slice(-1);
+    augment.values = displayedValues.map((value) => {
+      if (key === 'additional_levels' && Number.parseFloat(value) === 0) return '—';
+      return `${negative ? '−' : '+'}${value.replace('.', ',')}${percent ? '%' : ''}`;
     });
-  }
+  });
 }
 for (const synergy of data.synergies || []) {
   for (const field of ['essence', 'strength']) synergy[field] = synergy[field].replaceAll('7007', data.mode.gameBuild);

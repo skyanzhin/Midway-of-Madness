@@ -1,0 +1,2362 @@
+{
+  "adepts-talon": [
+    {
+      "stat": "вампиризм метки парирования",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "admirals-cutlass": [
+    {
+      "stat": "дополнительный урон",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "прорубающий урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "дальность прорубания",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "ширина прорубания",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "aether-echoes": [
+    {
+      "stat": "эффективность Aether Remnant",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "aggrons-lucky-tibia": [
+    {
+      "stat": "шанс обновления",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "holy-persuasion": [
+    {
+      "stat": "доп. здоровье",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "доп. скорость передвижения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "время жизни союзника",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "arctic-coat": [
+    {
+      "stat": "дальность применения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "скорость перемещения поля",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "attunement-core": [
+    {
+      "stat": "доп. длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "autocannon": [
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "aviators-radio": [
+    {
+      "stat": "сила Call Down",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "counter-helix": [
+    {
+      "stat": "урон вращения",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус вращения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "dark-rift-scythe": [
+    {
+      "stat": "рост прорубания за убийство",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "прорубающий урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "juxtapose": [
+    {
+      "stat": "макс. иллюзий",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "шанс",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон иллюзий",
+      "percent": true,
+      "negative": false,
+      "showAll": true
+    }
+  ],
+  "wisp-spirits": [
+    {
+      "stat": "макс. духов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон от взрыва",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон взрыва от атрибутов",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "bandits-net": [
+    {
+      "stat": "время жизни дерева",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "интервал детонации",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "barbed-plate": [
+    {
+      "stat": "урон Chakram при пролете",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "bear-scouts-sash": [
+    {
+      "stat": "урон Fury Swipes медвежат",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "behemoths-sinew": [
+    {
+      "stat": "урон за убийство не крипа",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "berserkers-kit": [
+    {
+      "stat": "сила увечья/опутывания",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "bladed-fletchettes": [
+    {
+      "stat": "урон от атаки",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "blastfire-wraith": [
+    {
+      "stat": "требуется атак",
+      "percent": false,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "red-mist-war-drum": [
+    {
+      "stat": "длительность действия",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "броня за провокацию",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "bloody-stew": [
+    {
+      "stat": "эффективность лечения союзников",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус лечения союзников",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "bombastic-ordnance": [
+    {
+      "stat": "область взрыва",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "boomstick": [
+    {
+      "stat": "урон от взрыва (от урона копья)",
+      "percent": true,
+      "negative": false,
+      "showAll": true
+    }
+  ],
+  "bottomless-gullet": [
+    {
+      "stat": "сила за убийство",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "множитель силы для барьера",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "sun-beam": [
+    {
+      "stat": "длительность луча",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длина луча",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон в секунду",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "лечение в секунду",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "brightest-core": [
+    {
+      "stat": "огненных шаров",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "bronze-legion-emblem": [
+    {
+      "stat": "бонусы Overwhelming Odds",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "resounding-gong": [],
+  "healing-ward": [
+    {
+      "stat": "лечение от макс. здоровья в секунду",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "captains-wheel": [
+    {
+      "stat": "длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "celestial-saddle": [
+    {
+      "stat": "длительность Solar Bind",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "chaotic-sacrifice": [
+    {
+      "stat": "здоровье голема",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "восстановление здоровья голема",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон от атаки голема",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "броня голема",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "chilling-cane": [
+    {
+      "stat": "дополнительный урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "доп. расход маны",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "purification": [
+    {
+      "stat": "урон от лечения",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "claddish-cutlass": [
+    {
+      "stat": "скорость и урон за эффект",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. число эффектов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "clasureme-cloak": [
+    {
+      "stat": "шанс",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "скорость передвижения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "cluster-charge": [
+    {
+      "stat": "доп. бомб",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "colosseum": [
+    {
+      "stat": "стен",
+      "percent": false,
+      "negative": false,
+      "showAll": true
+    }
+  ],
+  "commanders-warhorn": [
+    {
+      "stat": "пехотинцев",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "conifer-caltrops": [
+    {
+      "stat": "расстояние между деревьями",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "отскоков Acorn Shot",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "damathryx-belt": [
+    {
+      "stat": "величина лечения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "deadeye-flintlocks": [
+    {
+      "stat": "сила отскока",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "dezun-charm": [
+    {
+      "stat": "барьер за эффект Weave",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "dimensional-blade": [
+    {
+      "stat": "дальность прорубания",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "конечная ширина прорубания",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "dirty-claws": [
+    {
+      "stat": "эффектов Fury Swipes",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "вампиризм заклинаниями Earthshock",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "double-bubble": [
+    {
+      "stat": "зарядов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "dragon-shells": [
+    {
+      "stat": "зарядов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "dancing-dragon": [
+    {
+      "stat": "доп. дальность применения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "drum-magazine": [
+    {
+      "stat": "скорость атаки за атаку",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "executioners-whetstone": [
+    {
+      "stat": "урон за крипа",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "proximity-mine": [
+    {
+      "stat": "урон мины",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "снижение сопротивления магии",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "расстояние на мину",
+      "percent": false,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "false-prophets-manuscripts": [
+    {
+      "stat": "усиление урона за эффект",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "fatespinners-threads": [
+    {
+      "stat": "отраженный урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "kraken-shell": [
+    {
+      "stat": "блок урона",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон на развеивание",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "блок урона за рыбу",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "дальность атаки за рыбу",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "flak-bombs": [
+    {
+      "stat": "урон Shrapnel",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность оглушения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "pyromancers-flint": [
+    {
+      "stat": "эффективность Purifying Flames",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "kazurai-katana": [
+    {
+      "stat": "урон от кровотечения в секунду",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "flux-repulsor": [
+    {
+      "stat": "множитель урона",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "frenzied-whistle": [
+    {
+      "stat": "макс. доп. разбегов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "froglings": [
+    {
+      "stat": "урон Bullbelly Blitz",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "доп. скорость передвижения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "лечение Island Elixir",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "frogling-flippers": [
+    {
+      "stat": "урон за ступень",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "frostbite-skull": [
+    {
+      "stat": "замедление за эффект",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность эффекта",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон в секунду",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон от интеллекта",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "frosty-locket": [
+    {
+      "stat": "барьер от урона",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "tether": [
+    {
+      "stat": "скорость передвижения",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "передаваемые здоровье и мана",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "передаваемая мана",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. связей",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус связи",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "расстояние разрыва",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "emberfall-gauntlets": [
+    {
+      "stat": "урон от атаки",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "доп. длительность горения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "доп. длительность Alacrity",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "gatling-core": [
+    {
+      "stat": "скорость атаки за эффект",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. число эффектов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "gorgons-gem": [
+    {
+      "stat": "похищение маны",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "curiosity": [
+    {
+      "stat": "длительность положительных и негативных эффектов за любопытство",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "бонус к области действия за любопытство",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "любопытство за применение",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "постоянное любопытство за убийство капитана",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "gravediggers-cloak": [
+    {
+      "stat": "лечение от макс. здоровья за убийство",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "gummy-vitamin": [
+    {
+      "stat": "зомби",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "время жизни зомби",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон зомби",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон зомби от силы",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "heavy-dice": [
+    {
+      "stat": "шанс повторного оглушающего удара",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "hexbloom-orchid": [
+    {
+      "stat": "шанс срабатывания",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "hypnotic-salts": [
+    {
+      "stat": "длительность за убийство",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность за убийство капитана",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "imperators-regalia": [
+    {
+      "stat": "эффективность оглушающего удара",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "ishkafels-kaleidoscope": [
+    {
+      "stat": "замедление передвижения",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "jaw-of-the-vile": [
+    {
+      "stat": "вампиризм",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. здоровье за капитана",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. здоровье за убийства крипов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "deploy-turrets": [
+    {
+      "stat": "турелей",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "время жизни турели",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон ракеты",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "интервал ракет",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "caustic-finale": [
+    {
+      "stat": "урон от атрибутов",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус взрыва",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "kraws-old-faithful": [
+    {
+      "stat": "вампиризм Grappling Claw",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "сила Raptor Dance",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "legion-standard": [
+    {
+      "stat": "доп. урон солдата",
+      "percent": false,
+      "negative": false,
+      "showAll": true
+    }
+  ],
+  "lifeline-chain": [
+    {
+      "stat": "сила барьера",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность барьера",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "overload": [
+    {
+      "stat": "урон от макс. маны",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "атак",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "shukuchi": [
+    {
+      "stat": "урон",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "medic-spring": [
+    {
+      "stat": "лечение",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "miasma-fang": [
+    {
+      "stat": "снижение сопротивления магии",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "miniature-igloo": [
+    {
+      "stat": "доп. длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "лечение",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность ответного Frostbite",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "moonlit-fletching": [
+    {
+      "stat": "урон за убийство",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "moonstrider-saddle": [
+    {
+      "stat": "сопротивление магии",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "napalm-array": [
+    {
+      "stat": "урон от горения",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность следа",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "атак с напалмом",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "nesting-urn": [
+    {
+      "stat": "суммарное здоровье",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "суммарный урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "moon-glaive": [
+    {
+      "stat": "отскоков",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "потеря урона за отскок",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    },
+    {
+      "stat": "радиус отскока",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "nishai-totem": [
+    {
+      "stat": "длительность оглушения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон при оглушении",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон отбрасывания",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон отбрасывания от силы",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "nothl-sigil": [
+    {
+      "stat": "скорость атаки души",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "вампиризм души",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "berserkers-blood": [
+    {
+      "stat": "урон от горения за эффект",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "восстановление здоровья от силы",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "old-pebble": [
+    {
+      "stat": "броня за рост",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "скорость передвижения за рост",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "базовый урон за рост",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "lightning-hands": [
+    {
+      "stat": "урон от интеллекта",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "отскоков",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус отскока",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "oyo-malt-draught": [
+    {
+      "stat": "порог здоровья",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "доп. сопротивление эффектам",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "восстановление от макс. здоровья",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "скорость передвижения",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "healing-hammer": [
+    {
+      "stat": "лечение от урона атаки",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "чистый урон от урона атаки",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "supernova": [
+    {
+      "stat": "урон от горения в секунду",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность оглушения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "сегменты здоровья",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "planeshifting-gauntlets": [
+    {
+      "stat": "скорость атаки",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "pocket-mirror": [
+    {
+      "stat": "время жизни иллюзии",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "porters-gauntlets": [
+    {
+      "stat": "радиус захвата",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "доп. дальность броска",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон за брошенного врага",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "prayer-beads": [
+    {
+      "stat": "доп. героев",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "pyrebrand": [
+    {
+      "stat": "урон от восстановления",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "quantum-knuckles": [
+    {
+      "stat": "интеллект за врага",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "прорубающий урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "rage-band": [
+    {
+      "stat": "урон атак ярости",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "raging-rotor": [
+    {
+      "stat": "длительность неистовства",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "rampage-paws": [
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "goblins-greed": [
+    {
+      "stat": "мин. золота",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. золота",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "resonant-uchigatana": [
+    {
+      "stat": "доп. ширина",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "restless-round": [
+    {
+      "stat": "время жизни призрака",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "ударов призрака",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "revenant-charm": [
+    {
+      "stat": "базовое время атаки призрака",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "reverberating-gloves": [
+    {
+      "stat": "скорость атаки от барьера",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "rift-aid-kit": [
+    {
+      "stat": "лечение от урона Dissimilate",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "bristleback": [
+    {
+      "stat": "снижение урона сбоку",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "снижение урона сзади",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон игл",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон игл за эффект",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "whirling-death": [
+    {
+      "stat": "урон",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "доп. урон за дерево",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "атрибуты за врага",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "rocket-rig": [
+    {
+      "stat": "доп. длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "royal-escort-sash": [
+    {
+      "stat": "множитель барьера",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "runic-infusion": [
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    },
+    {
+      "stat": "эффективность руны",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "frostbound-compass": [
+    {
+      "stat": "урон от заморозки за сосульку",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "дальность сосулек",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "sanctified-shroud": [
+    {
+      "stat": "уклонение от шанса промаха",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "sawed-off-barrel": [
+    {
+      "stat": "множитель замедления",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "дальность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "scattering-prism": [
+    {
+      "stat": "стрел в секунду",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "sea-legs": [
+    {
+      "stat": "урон Torrent",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "seed-repeater": [
+    {
+      "stat": "шанс Acorn Shot",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "serpent-locket": [
+    {
+      "stat": "моментальный урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "развеиваемых негативных эффектов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "shadow-wave": [
+    {
+      "stat": "лечение/урон",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "изменение брони",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. целей",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "shadowhawks-charm": [
+    {
+      "stat": "уменьшение перезарядок",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длит. невидимости",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "sharp-shredders": [
+    {
+      "stat": "доп. атак",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "mark": [
+    {
+      "stat": "критический урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность оглушения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "shopkeepers-favor": [
+    {
+      "stat": "бесплатных перебросов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "side-gunner": [
+    {
+      "stat": "число Side Gunner",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "интервал атак",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "bone-guard": [
+    {
+      "stat": "здоровье воина",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон воина",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "здоровье лучника",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон лучника",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "wild-raptors": [
+    {
+      "stat": "рапторов",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон пикирования",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон пикирования от силы",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "eldwurms-heart": [
+    {
+      "stat": "длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус урона по области",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон по области",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "smoldering-soul": [
+    {
+      "stat": "сила горения за эффект",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "tag-team": [
+    {
+      "stat": "замедление передвижения",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "получаемый физический урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "замедление атаки",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "solar-mirror": [
+    {
+      "stat": "урон Ice Wall",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность охлаждения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "spare-coil": [
+    {
+      "stat": "интервал атак",
+      "percent": false,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "spectral-prowlers": [
+    {
+      "stat": "скорость передвижения",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон в секунду",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон от ловкости",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "spiteblood-gland": [
+    {
+      "stat": "урон чумы",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "порог потери здоровья",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "splintered-bolt": [
+    {
+      "stat": "дополнительный урон",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "доп. молний",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "spread-shooter": [
+    {
+      "stat": "доп. целей",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "springstep-boots": [
+    {
+      "stat": "эффективность комбинации ярости",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "продление Unleash",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "squirrel-scope": [
+    {
+      "stat": "усиление заклинаний за капитана",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. усиление заклинаний за этап",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "arcane-bolt": [
+    {
+      "stat": "урон",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон от интеллекта",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "starcallers-sight": [
+    {
+      "stat": "дальность применения",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. время поддержания",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "stomping-metronome": [
+    {
+      "stat": "урон Frogstomp",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "stonehall-gauntlet": [
+    {
+      "stat": "шанс",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "stormcrafters-armor": [
+    {
+      "stat": "длительность неуязвимости",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "расстояние отталкивания",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон от интеллекта",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "strygwyrs-tooth": [
+    {
+      "stat": "лечение от макс. здоровья за убийство",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон Blood Rite",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "sugarsnaps": [
+    {
+      "stat": "скорость передвижения",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "sunbreeze-twine": [
+    {
+      "stat": "длительность эффекта",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "sunburst-quiver": [
+    {
+      "stat": "бонус Celestial Quiver",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "swan-song-score": [
+    {
+      "stat": "наносимый остаток урона",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "meteoric-lodestone": [
+    {
+      "stat": "доп. метеоров",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "tempest-wraps": [
+    {
+      "stat": "уменьшение перезарядок от пульсации",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "tiny-boat": [
+    {
+      "stat": "коэффициент лодки",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "total-rebuke": [
+    {
+      "stat": "доп. расстояние отталкивания",
+      "percent": false,
+      "negative": false,
+      "showAll": true
+    }
+  ],
+  "training-scope": [
+    {
+      "stat": "ловкость за убийство капитана",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон в конусе",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "урон Assassinate за убийство капитана",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "сокращение времени применения за убийство капитана",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "trample-hooves": [
+    {
+      "stat": "доля урона от атаки",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "расстояние на притоп",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "trick-hatchets": [
+    {
+      "stat": "+орбита топора ближнего боя",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "топоров дальнего боя",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "fatal-bonds": [
+    {
+      "stat": "передаваемый урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность связи",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "unicycle": [
+    {
+      "stat": "урон",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. скорость",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "veil-of-avernus": [
+    {
+      "stat": "барьер от макс. здоровья",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    },
+    {
+      "stat": "урон от барьера",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус взрыва",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "veilwalkers-shroud": [
+    {
+      "stat": "продление за убийство капитана",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "продление за убийство",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "death-ward": [
+    {
+      "stat": "урон за атаку",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "макс. отскоков",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "время жизни варда",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "warped-saw": [],
+  "wheel-of-fortune": [
+    {
+      "stat": "критический урон",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "whirlwind-rig": [
+    {
+      "stat": "сила Whirling Death",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "wingmans-badge": [
+    {
+      "stat": "ведомых",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "wizards-staff": [
+    {
+      "stat": "восстановление здоровья",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "fire-remnant": [
+    {
+      "stat": "урон рывка",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "радиус вспышки",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ],
+  "blade-dance": [
+    {
+      "stat": "шанс критической атаки",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "критический урон за ед. ловкости",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "скорость атаки Swiftslash",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "перезарядка",
+      "percent": true,
+      "negative": true,
+      "showAll": false
+    }
+  ],
+  "tailwind": [
+    {
+      "stat": "скорость передвижения за эффект",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "уклонение за эффект",
+      "percent": true,
+      "negative": false,
+      "showAll": false
+    },
+    {
+      "stat": "длительность эффекта",
+      "percent": false,
+      "negative": false,
+      "showAll": false
+    }
+  ]
+}
