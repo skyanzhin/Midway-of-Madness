@@ -30,6 +30,10 @@ const NODE_NAMES = {
   'Радиус заклинаний': 'Spell Area', 'Вампиризм заклинаниями': 'Spell Lifesteal',
 };
 const MISSING_ITEMS = {
+  apex: 'Active: Switch Attributes\nSwitch between Strength, Agility, and Intelligence. Gain +15 of the selected attribute and +10 of the other two. Strength grants +175 health and +3 health regeneration; Agility grants +6 armor and +20 attack speed; Intelligence grants +10% maximum mana and +3 mana regeneration.\nPassive: Apex\nGrants +75 to your primary attribute. Universal heroes instead gain +40 to all attributes.',
+  'arcanists-armor': 'Active: Mega Shield\nAllied units within 1200 range receive a 425 pure-damage barrier for 8 seconds and reflect 25% of damage taken. Costs 150 mana; cooldown 50 seconds.\nPassive: Shield and Consecrated\nNearby allies gain +5 armor and +10% magic resistance. Incoming damage consumes up to 3 stacks, each absorbing 120 damage for 5 seconds. One stack restores every 4 seconds without taking damage; each restored stack grants +15% movement speed for 5 seconds.',
+  'vindicators-axe': 'Active: Berserk\nFor 6 seconds, gain +100 attack speed, +6% / +12% movement speed and +15% / +30% slow resistance (ranged / melee), but become silenced. Costs 25 mana; cooldown 16 seconds.\nPassive: Vengeance and Lifesteal\nSilence grants +30 attack damage; being stunned grants +20 armor. Attacks heal for 22% of physical damage dealt.',
+  'vermillion-robe': 'Active: True Flame\nFor 7 seconds, allied heroes and buildings within 1200 range block 70 + 2% of your maximum health from every attack. Nearby enemies take 200 + 10% of your maximum health as magical damage. Costs 75 mana; cooldown 30 seconds.\nPassive: Burn, Damage Block and Buckler Aura\nBurn deals 75 magical damage per second within 650 range. Gain 60% chance to block 75 melee or 50 ranged attack damage. Allied player units within 1200 range receive +2 armor.',
   'devils-will': 'Active: Energy Burst\nUnleashes a powerful burst of magic damage on the target enemy unit.\nDamage: 900\nPassive: Profane Power\nKilling a Captain with Energy Burst permanently empowers Devil\'s Will. Each level adds 100 damage and 30 cast range, but the next level requires one additional Captain kill.\nLevel: 1\nCaptain kills to next level: 1',
   'slippers-of-the-abyss': 'Active: Aqueous Rush\nGrants phased movement, +30% movement speed, +110 attack speed, and 30% slow resistance for 4 seconds. Ranged heroes instead gain +15% movement speed and 15% slow resistance.',
   'treads-of-ermacor': 'Base movement speed bonuses from multiple pairs of boots do not stack.',
@@ -41,6 +45,12 @@ const MISSING_ITEMS = {
   'null-talisman': 'Costs 505 gold and is available in the first shop: +5 intelligence and +60 mana.',
   'octarine-core': 'All three spells depend on cooldown; Freezing Field has a 60–80 second cooldown.',
   'yasha-and-kaya': '+16 intelligence and agility, +20 attack speed, +10% spell damage.',
+};
+const MISSING_ITEM_STATS = {
+  apex: ['+15 selected attribute', '+10 other two attributes', '+75 primary attribute or +40 all attributes'],
+  'arcanists-armor': ['+250 health', '+5 all attributes', '+5 armor', '+15 health regeneration', '+30% magic resistance'],
+  'vindicators-axe': ['+60 attack damage', '+30 attack speed', '+20 agility', '+9% movement speed', '+22% lifesteal'],
+  'vermillion-robe': ['+300 health', '+10 health regeneration', '+6 armor', '+60 attack damage', '+25% evasion'],
 };
 const MISSING_SOUVENIRS = {
   'admirals-cutlass': 'Your next attack deals 35 bonus damage and 150% cleave damage in an area 775 units long and 550 units wide.\nCooldown: 13s',
@@ -155,26 +165,23 @@ function talentText(value, hero) {
   return `${text}${modified ? ' (modified)' : ''}`;
 }
 
-async function loadHero(hero) {
-  const response = await fetch(`https://midwaymadness.org/heroes/${hero.id}`);
-  if (!response.ok) throw new Error(`${response.status} ${hero.id}`);
-  const html = await response.text();
-  const raw = html.match(/<script type="application\/json" id="mm-bootstrap-data">([\s\S]*?)<\/script>/)?.[1];
-  if (!raw) throw new Error(`No English data for ${hero.id}`);
-  const parsed = JSON.parse(raw);
-  return { requestedId: hero.id, data: { ...parsed.hero, augmentItems: parsed.augments.items, souvenirAugmentItems: parsed.souvenirAugments } };
+async function loadChunks(prefix, count, field) {
+  const chunks = await Promise.all(Array.from({ length: count }, async (_, index) => {
+    const response = await fetch(`https://midwaymadness.org/_d/midway/${prefix}${index + 1}`);
+    if (!response.ok) throw new Error(`${response.status}: ${prefix}${index + 1}`);
+    return response.json();
+  }));
+  return chunks.flatMap((chunk) => chunk[field] || []);
 }
-const englishHeroes = new Map();
-for (let index = 0; index < data.heroes.length; index += 4) {
-  const entries = await Promise.all(data.heroes.slice(index, index + 4).map(loadHero));
-  entries.forEach((entry) => englishHeroes.set(entry.requestedId, entry.data));
-}
-const souvenirAugmentEnglish = new Map();
-for (const english of englishHeroes.values()) {
-  for (const group of english.souvenirAugmentItems || []) {
-    for (const augment of group) souvenirAugmentEnglish.set(augment.name, augment.effect);
-  }
-}
+const aliases = { shredder: 'timbersaw', windrunner: 'windranger' };
+const profiles = await loadChunks('heroes-detail-7022-p', 5, 'heroes');
+const englishHeroes = new Map(profiles.map((profile) => [aliases[profile.id] || profile.id.replaceAll('_', '-'), profile]));
+const souvenirAugmentParts = await Promise.all([1, 2].map(async (index) => {
+  const response = await fetch(`https://midwaymadness.org/_d/midway/souvenir-augments-7022-p${index}`);
+  if (!response.ok) throw new Error(`${response.status}: souvenir-augments-${index}`);
+  return response.json();
+}));
+const souvenirAugmentEnglish = new Map(souvenirAugmentParts.flatMap((part) => Object.values(part.byId || {})).map((augment) => [augment.id, augment]));
 
 for (const hero of data.heroes) {
   const english = englishHeroes.get(hero.id);
@@ -182,8 +189,8 @@ for (const hero of data.heroes) {
   hero.summary = english.blurb;
   hero.roles = english.roleTag.split(' · ');
   hero.stats = Object.fromEntries(Object.entries(hero.stats).map(([key, value]) => [{
-    'Как открыть': 'Unlock', 'Сила': 'Strength', 'Ловкостьосновной атрибут': 'Agility (primary)',
-    'Интеллект': 'Intelligence', 'Урон от атаки': 'Attack damage', 'Дальность атаки': 'Attack range',
+    'Как открыть': 'Unlock', 'Сила': 'Strength', 'Сила · основной атрибут': 'Strength (primary)', 'Ловкость': 'Agility', 'Ловкость · основной атрибут': 'Agility (primary)',
+    'Интеллект': 'Intelligence', 'Интеллект · основной атрибут': 'Intelligence (primary)', 'Урон от атаки': 'Attack damage', 'Дальность атаки': 'Attack range',
     'Интервал атаки': 'Attack interval', 'Скорость передвижения': 'Movement speed', 'Броня': 'Armor',
   }[key] || key, key === 'Как открыть' ? (hero.unlockedByDefault ? 'Free' : '100 Cogs') : statText(value)]));
   hero.abilities = hero.abilities.map((ability) => {
@@ -197,34 +204,30 @@ for (const hero of data.heroes) {
         'расход маны': 'mana cost', 'шанс': 'chance', 'дальность': 'range', 'дальность применения': 'cast range',
       }[key] || statText(key), statText(value).replace(/(\d) с\b/g, '$1s')])) ,
       notes: ability.notes.map(commonText).filter((note) => !/[А-Яа-я]/.test(note)),
-      tags: ability.tags.map((tag) => tag.replace('как в обычной Dota 2', 'base Dota 2 ability').replace('врожденная', 'innate').replace('своя версия режима', 'mode-specific version').replace('другие значения', 'different values').replace('примочек:', 'augments:')),
+      tags: ability.tags.map((tag) => tag.replace('как в обычной Dota 2', 'base Dota 2 ability').replace('врожденная', 'innate').replace('своя версия режима', 'mode-specific version').replace('дополнительная способность', 'sub-ability').replace('другие значения', 'different values').replace('примочек:', 'augments:')),
     };
   });
   hero.augments = hero.augments.map((augment) => {
     const ability = hero.abilities.find((entry) => entry.id === augment.abilityId);
     return {
       ...augment,
-      name: `${ability?.name || 'Ability'} — ${statText(augment.stat)}`,
-      stat: statText(augment.stat),
+      name: `${ability?.name || 'Ability'} — ${augment.statEn || statText(augment.stat)}`,
+      stat: augment.statEn || statText(augment.stat),
       values: augment.values.map(statText),
     };
   });
-  hero.talents = hero.talents.map((talent) => ({ ...talent, left: talentText(talent.left, hero), right: talentText(talent.right, hero) }));
+  hero.talents = hero.talents.map((talent) => ({ ...talent, left: talent.leftEn || talentText(talent.left, hero), right: talent.rightEn || talentText(talent.right, hero) }));
 }
 
 for (const item of data.items) {
   const lines = (item.analysisText || '').split('\n').slice(1);
   item.description = MISSING_ITEMS[item.id] || lines.filter((line) => !/^[a-z][a-z0-9_]+:/.test(line)).join('\n') || item.description;
-  item.stats = item.stats.map(statText);
-  item.recipe = item.recipe.replace('золота', 'gold').replace(/\s*или\s*/g, ' or ');
+  item.stats = MISSING_ITEM_STATS[item.id] || item.stats.map(statText);
+  item.recipe = item.recipe.replace('золота', 'gold').replaceAll('рецепт', 'recipe').replace(/\s*или\s*/g, ' or ');
 }
 for (const souvenir of data.souvenirs) {
   souvenir.description = souvenir.analysisText || MISSING_SOUVENIRS[souvenir.id] || souvenir.description;
-  const candidates = [...souvenirAugmentEnglish.keys()].filter((name) => name.startsWith(`${souvenir.name} —`));
-  souvenir.augments = souvenir.augments.map((augment, index) => {
-    const name = candidates[index];
-    return { ...augment, stat: name?.split(' — ').slice(1).join(' — ') || statText(augment.stat), values: augment.values.map(statText) };
-  });
+  souvenir.augments = souvenir.augments.map((augment) => ({ ...augment, stat: statText(augment.stat), values: augment.values.map(statText) }));
 }
 
 function rolesText(value) {
@@ -248,6 +251,16 @@ function cogsText(value) {
     .replace('Выживание', 'Survival').replace('Атака', 'Attack').replace('дополнительная жизнь', 'extra life')
     .replace('третья жизнь на старте', 'a third starting life');
 }
+const EXCLUSIVE_HINTS_EN = {
+  'bloated-bilesac': 'Cast Cosmic Horrors into a dense pack and keep enemies near the summons: every dead Horror creates another explosion.',
+  'curse-whistle': 'Aim Shriek through enemies and allies at once. The radial version during The Howling Mass is easier to align with the whole team.',
+  'engorgers-orb': 'Finish enemies within 600 range during the transformation to gain area and duration. Bonus duration is capped at 200% of the base value.',
+  'fertile-wraps': 'Catch a wave with Eldritch Grasp before killing it with Cosmic Horrors and other spells to spawn more free units.',
+  'gleaming-hammer': 'Leave the hammer in the main combat zone for up to 10 seconds. Do not recall it early unless repositioning is essential, and keep allies inside the pulses.',
+  'pulsar-explosion': 'Land Solar Guardian inside a dense wave so the eight hammers cross as many targets as possible and maximum Break of Dawn stacks last for 8 seconds.',
+  'solar-battery': 'Take a safe attacking position before activation. Moving without attacking wastes the 5-second window and loses both damage and healing.',
+  'sunward-armor': 'Stay on the frontline to trigger counters, but do not trade a life for one extra Starbreaker swipe.',
+};
 
 for (const hero of data.heroes) {
   const sourceHero = source.heroes.find((entry) => entry.id === hero.id);
@@ -260,6 +273,7 @@ for (const hero of data.heroes) {
     const focusText = focus.length ? `Direct synergy: ${focus.map((ability) => ability.name).join(', ')}.` : 'This branch is built around the souvenir effect rather than one specific ability.';
     const itemPriority = build.itemPriority.map((priority) => ({
       ...priority,
+      tier: priority.tier === 'Главное' ? 'Core' : priority.tier === 'Полезно' ? 'Utility' : priority.tier,
       reason: focus.length ? `Supports ${focus.map((ability) => ability.name).join(', ')} and reinforces ${roles}.` : `Fits this branch by reinforcing ${roles}.`,
       purchaseNote: priority.purchaseNote.replace('золота', 'gold').replace('через', 'via').replace('Предмет из пула героя', 'Available in this hero\'s item pool'),
     }));
@@ -283,7 +297,7 @@ for (const hero of data.heroes) {
         `Take ${souvenir.name} in the Front Hall. ${firstSentence(souvenir.description)}`,
         skillNames.length ? `Start with ${skillNames.join(' and ')}. Innate abilities are available from level 1 and require no skill points.` : 'Level abilities according to this branch; innate abilities require no skill points.',
         firstItems.length ? `In the early shops, buy components for ${firstItems.join(' and ')}. Do not wait to complete an entire recipe in one visit.` : 'Buy components for your core items during the early shops.',
-        `Keep reinforcing ${roles}. Choose later souvenirs that support the same mechanics rather than unrelated effects.`,
+        EXCLUSIVE_HINTS_EN[souvenirId] || `Keep reinforcing ${roles}. Choose later souvenirs that support the same mechanics rather than unrelated effects.`,
       ],
     };
   }
@@ -369,7 +383,7 @@ const synergyEnglish = {
 };
 data.synergies = data.synergies.map((synergy) => {
   const [name, essence, strength, implementation] = synergyEnglish[synergy.id];
-  return { ...synergy, name, essence, strength, implementation };
+  return { ...synergy, name, essence: essence.replaceAll('7007', data.mode.gameBuild), strength: strength.replaceAll('7007', data.mode.gameBuild), implementation: implementation.map((step) => step.replaceAll('7007', data.mode.gameBuild)) };
 });
 
 const exploitEnglish = {
@@ -382,6 +396,7 @@ const exploitEnglish = {
 };
 data.exploits = data.exploits.map((exploit) => {
   const [name, summary, implementation, evidence] = exploitEnglish[exploit.id];
+  const updateBuild = (value) => value.replaceAll('7007', data.mode.gameBuild);
   const sourceTitles = {
     'roshan-backstage-aggro': 'Cyber.Sports: gold farming bug',
     'clown-cog-rewards': 'ValveSoftware/Dota2-Gameplay issue 37825',
@@ -390,8 +405,8 @@ data.exploits = data.exploits.map((exploit) => {
     'snapfire-negative-armor': 'Dota2.ru: build 7007 changes',
     'sniper-old-captain-damage': 'Dota2.ru: PvE balance changes',
   };
-  return { ...exploit, name, summary, implementation, evidence, sourceTitle: sourceTitles[exploit.id] };
+  return { ...exploit, name, summary: updateBuild(summary), implementation: implementation.map(updateBuild), evidence: updateBuild(evidence), sourceTitle: sourceTitles[exploit.id] };
 });
 
-await writeFile('public/data/game.en.json', `${JSON.stringify(data, null, 2)}\n`);
+await writeFile('public/data/game.en.json', `${JSON.stringify(data, null, 2).replaceAll('Ё', 'Е').replaceAll('ё', 'е')}\n`);
 console.log(`English data created: ${data.heroes.length} heroes, ${data.items.length} items, ${data.souvenirs.length} souvenirs.`);

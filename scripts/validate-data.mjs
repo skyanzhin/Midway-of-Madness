@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 
 const data = JSON.parse(readFileSync('public/data/game.json', 'utf8'));
+const english = JSON.parse(readFileSync('public/data/game.en.json', 'utf8'));
 const errors = [];
 if (data.schemaVersion !== 3) errors.push('Ожидалась схема данных версии 3');
 if (/[Ёё]/.test(JSON.stringify(data))) errors.push('В видимых данных не должно быть букв Ё/ё');
@@ -85,11 +86,36 @@ for (const souvenir of data.souvenirs) {
 
 const nodes = data.upgradeBranches.reduce((sum, branch) => sum + branch.nodes.length, 0);
 const overrideCount = data.heroes.reduce((sum, hero) => sum + Object.keys(hero.buildOverrides).length, 0);
-if (overrideCount !== 464) errors.push(`Стартовых веток: ${overrideCount} вместо 464`);
-if (data.heroes.length !== 29) errors.push(`Героев: ${data.heroes.length} вместо 29`);
-if (data.heroes.filter((hero) => hero.available).length !== 20) errors.push('Ожидалось 20 доступных героев');
-if (data.souvenirs.length !== 176) errors.push(`Сувениров: ${data.souvenirs.length} вместо 176`);
+if (overrideCount !== 496) errors.push(`Стартовых веток: ${overrideCount} вместо 496`);
+if (data.heroes.length !== 31) errors.push(`Героев: ${data.heroes.length} вместо 31`);
+if (data.heroes.filter((hero) => hero.available).length !== 31) errors.push('Ожидалось 31 доступный герой');
+if (data.souvenirs.length !== 186) errors.push(`Сувениров: ${data.souvenirs.length} вместо 186`);
+if (data.items.length !== 71) errors.push(`Предметов: ${data.items.length} вместо 71`);
 if (nodes !== 64) errors.push(`Узлов: ${nodes} вместо 64`);
+
+if (english.heroes.length !== data.heroes.length || english.items.length !== data.items.length || english.souvenirs.length !== data.souvenirs.length) errors.push('EN-каталог не совпадает по размеру с RU');
+const englishText = [];
+for (const hero of english.heroes) {
+  englishText.push(hero.primaryAttribute, hero.summary, hero.roles, hero.stats);
+  for (const ability of hero.abilities) englishText.push(ability.name, ability.description, ability.modeText, ability.values, ability.notes, ability.tags);
+  for (const augment of hero.augments) englishText.push(augment.name, augment.stat, augment.values);
+  for (const talent of hero.talents) englishText.push(talent.left, talent.right);
+  const builds = [hero.baseBuild, ...Object.values(hero.buildOverrides)];
+  for (const build of builds) {
+    englishText.push(build.name, build.summary, build.notes, build.gameplay);
+    englishText.push(build.skillOrder.map((step) => step.description));
+    englishText.push(build.itemPriority.map((priority) => [priority.tier, priority.reason, priority.purchaseNote]));
+    englishText.push(build.relicPriority.map((priority) => priority.reason), build.augmentPriority.map((priority) => priority.reason));
+    englishText.push(build.cogUpgrades.map((upgrade) => upgrade.recommendation));
+  }
+}
+for (const item of english.items) englishText.push(item.name, item.description, item.stats, item.recipe);
+for (const souvenir of english.souvenirs) englishText.push(souvenir.name, souvenir.description, souvenir.augments);
+englishText.push(english.upgradeBranches, english.synergies, english.exploits);
+if (/[А-Яа-я]/.test(JSON.stringify(englishText))) {
+  const sample = JSON.stringify(englishText).match(/.{0,60}[А-Яа-я].{0,100}/)?.[0];
+  errors.push(`В видимых EN-данных остался русский текст: ${sample}`);
+}
 
 if (errors.length) {
   console.error(errors.join('\n'));

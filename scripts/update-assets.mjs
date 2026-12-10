@@ -5,7 +5,7 @@ import path from 'node:path';
 import os from 'node:os';
 
 const names = {
-  'arc-warden': 'arc_warden', axe: 'axe', 'crystal-maiden': 'crystal_maiden',
+  'arc-warden': 'arc_warden', axe: 'axe', bex: 'bex', 'crystal-maiden': 'crystal_maiden', dawnbreaker: 'dawnbreaker',
   'dark-seer': 'dark_seer', dazzle: 'dazzle', gyrocopter: 'gyrocopter',
   hoodwink: 'hoodwink', invoker: 'invoker', 'keeper-of-the-light': 'keeper_of_the_light',
   kez: 'kez', kunkka: 'kunkka', largo: 'largo', 'legion-commander': 'legion_commander',
